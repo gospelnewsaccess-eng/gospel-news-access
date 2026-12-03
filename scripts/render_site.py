@@ -485,6 +485,39 @@ def render_music() -> None:
     g.write_text("music.html", "".join(html))
 
 
+def render_tech() -> None:
+    now = g.now_utc()
+    items = [s for s in stories()
+             if s.get("category") == "tech"]
+    crumbs = L.breadcrumbs([("Front Page", SITE + "/"), ("Faith & Tech", SITE + "/tech.html")])
+    schema = [crumbs]
+    if items:
+        schema.append(wire_itemlist_schema(items, "Faith and technology news", SITE + "/tech.html"))
+    html = [
+        L.head("Faith & Tech",
+               "AI, technology and the church: how new tools are changing worship, "
+               "ministry and faith communities.",
+               SITE + "/tech.html", 0, schema),
+        L.breaking_banner(stories(), 0),
+        L.header(0),
+        L.nav("tech", 0),
+        '<main id="main" class="wrap">',
+        '<h1 class="prose" style="font-family:var(--serif);font-size:34px;margin:22px 0 4px">Faith &amp; Tech</h1>',
+        '<p class="dateline">AI, technology and the church</p>',
+    ]
+    if items:
+        html.append(L.srule("Faith & Tech News", "news.html", "Full wire"))
+        html.append('<div class="grid">%s</div>' % "".join(L.card(s, now) for s in items[:30]))
+    else:
+        html.append(L.empty(
+            "No faith and tech stories on the wire yet",
+            "<p>Faith and technology coverage appears here automatically once the "
+            "new tech feeds pass their safety check.</p>"))
+    html.append("</main>")
+    html.append(L.footer(0))
+    g.write_text("tech.html", "".join(html))
+
+
 # ---------------------------------------------------------------------------
 # PAGE: video wall
 # ---------------------------------------------------------------------------
@@ -1694,6 +1727,7 @@ STATIC_PAGES = [
     ("index.html", "hourly", "1.0"),
     ("news.html", "hourly", "0.9"),
     ("music.html", "hourly", "0.8"),
+    ("tech.html", "hourly", "0.7"),
     ("charts.html", "weekly", "0.9"),
     ("charts/methodology.html", "monthly", "0.7"),
     ("charts/panel.html", "weekly", "0.6"),
@@ -1920,6 +1954,7 @@ def render_all() -> None:
     render_index()
     render_news()
     render_music()
+    render_tech()
     render_video()
     render_charts()
     render_methodology()

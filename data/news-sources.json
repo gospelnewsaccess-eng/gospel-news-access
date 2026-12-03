@@ -734,6 +734,58 @@
         "https://www.blackchristiannews.com/feed/"
       ],
       "quiet": false
+    },
+    {
+      "name": "Google News: faith and AI",
+      "url": "https://news.google.com/rss/search?q=faith+artificial+intelligence&hl=en-US&gl=US&ceid=US:en",
+      "tier": 1,
+      "category": "tech",
+      "status": "unverified",
+      "verified": null,
+      "verified_item_count": 0,
+      "verified_newest_item": null,
+      "last_error": null,
+      "quiet": false,
+      "last_checked": null
+    },
+    {
+      "name": "Google News: church technology",
+      "url": "https://news.google.com/rss/search?q=church+technology&hl=en-US&gl=US&ceid=US:en",
+      "tier": 1,
+      "category": "tech",
+      "status": "unverified",
+      "verified": null,
+      "verified_item_count": 0,
+      "verified_newest_item": null,
+      "last_error": null,
+      "quiet": false,
+      "last_checked": null
+    },
+    {
+      "name": "Google News: Christian AI ethics",
+      "url": "https://news.google.com/rss/search?q=christian+AI+ethics&hl=en-US&gl=US&ceid=US:en",
+      "tier": 1,
+      "category": "tech",
+      "status": "unverified",
+      "verified": null,
+      "verified_item_count": 0,
+      "verified_newest_item": null,
+      "last_error": null,
+      "quiet": false,
+      "last_checked": null
+    },
+    {
+      "name": "Google News: pastors and AI",
+      "url": "https://news.google.com/rss/search?q=pastors+AI&hl=en-US&gl=US&ceid=US:en",
+      "tier": 1,
+      "category": "tech",
+      "status": "unverified",
+      "verified": null,
+      "verified_item_count": 0,
+      "verified_newest_item": null,
+      "last_error": null,
+      "quiet": false,
+      "last_checked": null
     }
   ],
   "last_verification_run": "2026-11-30T19:23:21Z",

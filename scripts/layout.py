@@ -59,6 +59,7 @@ NAV = [
     ("Front Page", "index.html", "home"),
     ("News", "news.html", "news"),
     ("Music", "music.html", "music"),
+    ("Faith & Tech", "tech.html", "tech"),
     ("Charts", "charts.html", "charts"),
     ("Video", "video.html", "video"),
     ("CDC", "cdc/index.html", "cdc"),
