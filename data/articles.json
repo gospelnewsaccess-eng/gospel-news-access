@@ -1,8 +1,44 @@
 {
-  "generated_at": "2026-12-05T00:31:25Z",
+  "generated_at": "2026-12-05T02:12:07Z",
   "story_count": 600,
-  "with_photo": 398,
+  "with_photo": 399,
   "items": [
+    {
+      "id": "3514e4dcb055d411",
+      "title": "Grammy Award-winning artist Erica Campbell to perform at Prichard Christmas Extravaganza",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNT3lMZ0t0aFVacFZ2OE1MT3E2WUptaVBVYjlhbEtPanQ1ZkVjTEp6dFFLc3pmdGRSNk1mM3Z0Y2E1bWd0a0tyN2ppNDB5UGdnQVYwODlCUG9TT1pYZWV1Tzltd2RaMW9kMWFVenAyRldBRnE0anRpMU1maXhiWVpRYkFVOFQ5RlFMQmhKc284d3ZEOHU2NFptYTZQWWVrQXdQam5aTlU3S2llak1JcXgyVkMwdUdxdGFJcW5R?oc=5",
+      "summary": "Grammy Award-winning artist Erica Campbell to perform at Prichard Christmas Extravaganza NBC 15 WPMI",
+      "outlet": "NBC 15 WPMI",
+      "outlet_url": "https://mynbc15.com",
+      "source_feed": "Google News: gospel artist",
+      "tier": 1,
+      "category": "gospel",
+      "published": "2026-12-05T02:04:17Z",
+      "first_seen": "2026-12-05T02:12:07Z",
+      "image": null,
+      "breaking": true,
+      "breaking_expires_at": "2026-12-05T14:12:07Z",
+      "image_tried": "2026-12-05T02:12:07Z"
+    },
+    {
+      "id": "381044fc6fd5aaca",
+      "title": "Druski Matched His Netflix Megachurch Pastor to Real Viral Church Clips, Scene for Scene",
+      "link": "https://relevantmagazine.com/culture/tv/druski-matched-his-netflix-megachurch-pastor-to-real-viral-church-clips-scene-for-scene/",
+      "summary": "Druski has been playing a money-hungry megachurch pastor in viral skits for years. Now that the character has his own Netflix series, the comedian would like everyone to know how much of it he made up. Not much, apparently. The comedian posted a split-screen…",
+      "outlet": "Relevant",
+      "outlet_url": "",
+      "source_feed": "Relevant",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-05T00:40:08Z",
+      "first_seen": "2026-12-05T02:12:07Z",
+      "image": {
+        "url": "https://relevantmagazine.com/wp-content/uploads/2026/12/druskiclips.jpg",
+        "via": "og:image"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
     {
       "id": "9f142159fe6fe9ba",
       "title": "Forrest Frank’s Next Tour Won’t Be Arenas — It’ll Be Stadiums",
@@ -165,6 +201,23 @@
       },
       "breaking": false,
       "breaking_expires_at": null
+    },
+    {
+      "id": "b5b79ac1afc3344f",
+      "title": "Travis Malloy Reimagines Gospel Classic “Total Praise” With New “ATL Mix”",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNY2pGM0drczg4NTdJNDlVNXNONmM5Zks3ekw1cDBFOEh5NlpkcHozN1FQM3h6ZGNZWFhoUVRGbGoxUXdYc05zVDVqUkt1Ul9jd2UwOEg1NC1CMjZERWpwU2VTQk9fdE1xbWhIRl9raE0ycVlRbEY1WTAxMzZSaGxmem5Oa3draG5pQWs0Rk50bkRBWWY4dGh6Mw?oc=5",
+      "summary": "Travis Malloy Reimagines Gospel Classic “Total Praise” With New “ATL Mix” Album Talks",
+      "outlet": "Album Talks",
+      "outlet_url": "https://albumtalks.com",
+      "source_feed": "Google News: gospel artist",
+      "tier": 1,
+      "category": "gospel",
+      "published": "2026-12-04T22:13:11Z",
+      "first_seen": "2026-12-05T02:12:07Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-05T02:12:07Z"
     },
     {
       "id": "c578869e45f73cb1",
@@ -918,6 +971,23 @@
       "breaking": false,
       "breaking_expires_at": null,
       "image_tried": "2026-12-05T00:31:25Z"
+    },
+    {
+      "id": "a8660d5585e62f22",
+      "title": "Tickets to see Grammy Award-winning artist Fred Hammond go on sale Dec. 8",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORDR4VHhobzJXZEMzNWlvZXJock9yVzU2bVdHM0ZjUk1mTXVwRlMwQXp0SllHUEswR0doYVlfd2FnR0ZzSUN4QlEtWXJTTXF5Zk9lQnNVdk94TXk3RzNYbk5ybFBsWDNSaDBLSmVYcGhMS0hubzVqa085a1p0dXRkdVdwMzJSdllHb2FNa0EyS1REbzdjTnlKd01fSDlFbXl0OVNYY0NMNlRoYlBZcjlzM2ZEU2MwbmVic2dYSA?oc=5",
+      "summary": "Tickets to see Grammy Award-winning artist Fred Hammond go on sale Dec. 8 The Pennsylvania State University",
+      "outlet": "The Pennsylvania State University",
+      "outlet_url": "https://www.psu.edu",
+      "source_feed": "Google News: gospel artist",
+      "tier": 1,
+      "category": "gospel",
+      "published": "2026-12-04T17:14:00Z",
+      "first_seen": "2026-12-05T02:12:07Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-05T02:12:07Z"
     },
     {
       "id": "f9883679abb33390",
@@ -2600,6 +2670,23 @@
       "breaking_expires_at": null
     },
     {
+      "id": "74d25e90e7587010",
+      "title": "Kirk Franklin Releases New Holiday Single ‘A Better Christmas’: Listen",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ3JiOW1CQUp4R0lXQVBfZFVSNGljbGlUQ3VvR0E4TWU1bF96RUtPM3loVEVnN2lyd2ROQzBiQWR4LWRoZXd1M2ZhcXo3cmxBZ2VKT0xoRTE0SWxjNzVrUklEWjdUSjJ1NWRJRUJMa1ZzOVgzTnpmOWVDTkJZanljLXdGSXhlNkhZQWFQc3I5UUIzWTVQYjVZSHdPeEkwblZ2VnM4d213?oc=5",
+      "summary": "Kirk Franklin Releases New Holiday Single ‘A Better Christmas’: Listen That Grape Juice",
+      "outlet": "That Grape Juice",
+      "outlet_url": "https://thatgrapejuice.net",
+      "source_feed": "Google News: Kirk Franklin",
+      "tier": 1,
+      "category": "artist",
+      "published": "2026-12-04T04:38:46Z",
+      "first_seen": "2026-12-05T02:12:07Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-05T02:12:07Z"
+    },
+    {
       "id": "17761bfbdbf90841",
       "title": "North Carolina HBCU reversing course on Atlanta megachurch pastor as commencement speaker",
       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOWkVVQkw4a20xekI5RjFnYlA1eEd0TzlGQUs3U3h4bXNqYXYteWFreGQ2QVRmenNwS25LdzFmVVdpY1l4dzFmbmc4N1ZjZXoxblVneHYtSFpiX3NTdzNsWG56ZWdyc0F0NUZ5NjdmMjFtQWpjeldZRlhibXV6aUttVVNYYmpXMW1YSGlZckhBR1JRWjZPUVV4OFBhbElpRlVvVXRMbkwtTjEtWkZSRzNRQ2RKUHNGRWZVX0FhbE1rTkkwN2ktTkhCQ3R4VTZsYjNvaFpmMlZKQi1VMEROMFdPVDVwa09lN0FxekF5dnBCM1U4U2lvRGd5bmNPeGRiRFk?oc=5",
@@ -3097,6 +3184,23 @@
       "breaking": false,
       "breaking_expires_at": null,
       "image_tried": "2026-12-04T08:45:09Z"
+    },
+    {
+      "id": "80f61a9196d8347c",
+      "title": "Tiffany Virginia: Background Singer to Gospel Artist Faith, Music & Purpose | The Cobain Report S8E6",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE51V3hEX1JqdlFOcmQyaUwyMUplTkl2NVZWREQxc0gxaXpPUTJWdzlEUENQVVVfc2lmanFtU1dyczBlZw?oc=5",
+      "summary": "Tiffany Virginia: Background Singer to Gospel Artist Faith, Music & Purpose | The Cobain Report S8E6 YouTube",
+      "outlet": "YouTube",
+      "outlet_url": "https://youtu.be",
+      "source_feed": "Google News: gospel artist",
+      "tier": 1,
+      "category": "gospel",
+      "published": "2026-12-03T21:36:20Z",
+      "first_seen": "2026-12-05T02:12:07Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-05T02:12:07Z"
     },
     {
       "id": "55808276e55a56e4",
@@ -4859,6 +4963,23 @@
       },
       "breaking": false,
       "breaking_expires_at": null
+    },
+    {
+      "id": "8b972689d6a048bf",
+      "title": "Sherwin Gardner, the Christian artist making waves across the world",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeUVmakUyQ0JFTFktcGlwMmJqWlRLQm1vS2pkbE9SSm14V0NraVJWNWJXSFVzTVVxMG9wR0REM2s0ZnFpRkllYUgySGVOVTdCMWpIM3VnR2hrMi1ETF9vajhJWC11NE1TQm51OUxaNGY2QzRLZlJTSzhTUWFPN3p2TmVuUnV0VWxPSlJMZGs1STltYkhyOFAtTmZLX1ZQQXY0Q29ESm9YWDJ4bVJ1RmfSAbMBQVVfeXFMUHR1VUVlMHQ3a205UWJIb0s1aUhWVnAzcEk1Y0xiaTl3Z3RrMnNOWWpTU25SWjBTNUduRURlN28xUk9GNWJFaTRuaXJwcUp0YTZIeHlya3NtNDNIaEJfTEZIYVNhM19mZlAyVEtzb2FFb0RrY0J0Ym9TSnA4UUNkX0w2bjRCTEZ0NGVpeVRBWUVMNzVESTdsQjBYWnh0dnMwSjZ5dEllU0pmNVpsNUd1U0JMYzg?oc=5",
+      "summary": "Sherwin Gardner, the Christian artist making waves across the world Keep The Faith magazine",
+      "outlet": "Keep The Faith magazine",
+      "outlet_url": "https://www.keepthefaith.co.uk",
+      "source_feed": "Google News: gospel artist",
+      "tier": 1,
+      "category": "gospel",
+      "published": "2026-12-03T09:23:14Z",
+      "first_seen": "2026-12-05T02:12:07Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-05T02:12:07Z"
     },
     {
       "id": "1d71321b32689314",
@@ -9754,7 +9875,8 @@
       "first_seen": "2026-12-03T15:11:49Z",
       "image": null,
       "breaking": false,
-      "breaking_expires_at": null
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-05T02:12:07Z"
     },
     {
       "id": "48d6e0650bddf5f3",
@@ -9789,7 +9911,8 @@
       "first_seen": "2026-12-04T08:45:09Z",
       "image": null,
       "breaking": false,
-      "breaking_expires_at": null
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-05T02:12:07Z"
     },
     {
       "id": "035a98f14ecdc423",
@@ -9822,10 +9945,12 @@
       "category": "gospel-trade",
       "published": "2026-12-01T10:04:00Z",
       "first_seen": "2026-12-01T13:46:06Z",
-      "image": null,
+      "image": {
+        "url": "https://blackchristiannews.com/wp-content/uploads/2026/10/daniel-whyte-iii.webp",
+        "via": "og:image"
+      },
       "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-01T13:46:06Z"
+      "breaking_expires_at": null
     },
     {
       "id": "e24c3ca4dc74c76e",
@@ -10221,7 +10346,8 @@
       "first_seen": "2026-12-04T08:45:09Z",
       "image": null,
       "breaking": false,
-      "breaking_expires_at": null
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-05T02:12:07Z"
     },
     {
       "id": "745e5eb11f639d53",
@@ -10276,7 +10402,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-11-30T23:30:19Z"
+      "image_tried": "2026-12-05T02:12:07Z"
     },
     {
       "id": "105c4455875931f5",
@@ -10293,7 +10419,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-01T13:46:06Z"
+      "image_tried": "2026-12-05T02:12:07Z"
     },
     {
       "id": "9a86e86e727f7771",
@@ -10348,7 +10474,7 @@
       "image": null,
       "breaking": true,
       "breaking_expires_at": "2026-12-01T11:30:19Z",
-      "image_tried": "2026-11-30T23:30:19Z"
+      "image_tried": "2026-12-05T02:12:07Z"
     },
     {
       "id": "fd33826078c0033d",
@@ -10517,7 +10643,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-11-30T23:30:19Z"
+      "image_tried": "2026-12-05T02:12:07Z"
     },
     {
       "id": "49bdc007d3f75590",
@@ -10762,7 +10888,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-11-30T23:30:19Z"
+      "image_tried": "2026-12-05T02:12:07Z"
     },
     {
       "id": "c89724732c332c14",
@@ -10779,7 +10905,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-11-30T23:30:19Z"
+      "image_tried": "2026-12-05T02:12:07Z"
     },
     {
       "id": "2ef777ffcf753423",
@@ -10875,127 +11001,6 @@
       },
       "breaking": false,
       "breaking_expires_at": null
-    },
-    {
-      "id": "a8001a09b8326912",
-      "title": "Somali American Uber driver attacked near Minneapolis has died",
-      "link": "https://religionnews.com/2026/11/30/somali-american-uber-driver-attacked-near-minneapolis-has-died/",
-      "summary": "(AP) — Hennepin County Attorney Mary Moriarty said Saturday in a statement shared on social media that the charges would be upgraded to second-degree intentional murder.",
-      "outlet": "Religion News Service",
-      "outlet_url": "",
-      "source_feed": "Religion News Service",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-11-30T18:29:38Z",
-      "first_seen": "2026-11-30T23:30:19Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-11-30T23:30:19Z"
-    },
-    {
-      "id": "6f888b626fb5a028",
-      "title": "Bowie State University Choir to perform with Jonathan McReynolds in annual concert",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNM0MxX094cWYxODBaYlBlNWcxQVNHZjBGQ0dqSVhTaU9QbS03MUxKMDloalBpQlVMOC03MlpFNHRVbVNveS1sWXA5cGRzQnJnN29ZN1FhRnJSWXBnQklYZkxjOWFuekFJWVhKNGhWemtDZXJhU1lJN0xZaEY3b3ljS2tiajl5eEdBcFRIT2xLZDhoSmpza0FMZUxqM0dJWlB3SU04bzctNmJFeUVSQzBwT2NrYXRSWnVzaVZiOFU0UFliMHUzbndV?oc=5",
-      "summary": "Bowie State University Choir to perform with Jonathan McReynolds in annual concert WBFF",
-      "outlet": "WBFF",
-      "outlet_url": "https://foxbaltimore.com",
-      "source_feed": "Google News: Jonathan McReynolds",
-      "tier": 1,
-      "category": "artist",
-      "published": "2026-11-30T18:27:24Z",
-      "first_seen": "2026-11-30T23:30:19Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-11-30T23:30:19Z"
-    },
-    {
-      "id": "d89fe563d6ff265b",
-      "title": "Canada’s Supreme Court largely upholds a Quebec ban on religious symbols for public servants",
-      "link": "https://religionnews.com/2026/11/30/canadas-supreme-court-largely-upholds-a-quebec-ban-on-religious-symbols-for-public-servants/",
-      "summary": "TORONTO (AP) — The 2019 law, known as Bill 21, bans religious symbols — including Muslim headscarves, Sikh turbans, Jewish skullcaps and Christian crosses — for workers covered by it.",
-      "outlet": "Religion News Service",
-      "outlet_url": "",
-      "source_feed": "Religion News Service",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-11-30T18:27:03Z",
-      "first_seen": "2026-11-30T23:30:19Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-11-30T23:30:19Z"
-    },
-    {
-      "id": "b304287fa15b3a9e",
-      "title": "On Greece’s most glamorous island, faith and tradition endure with a celebration of its women",
-      "link": "https://religionnews.com/2026/11/30/on-greeces-most-glamorous-island-faith-and-tradition-endure-with-a-celebration-of-its-women/",
-      "summary": "MYKONOS, Greece (AP) — More than 17 centuries after her death, St. Catherine of Alexandria is celebrated here as a bond with that past.",
-      "outlet": "Religion News Service",
-      "outlet_url": "",
-      "source_feed": "Religion News Service",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-11-30T18:23:56Z",
-      "first_seen": "2026-11-30T23:30:19Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-11-30T23:30:19Z"
-    },
-    {
-      "id": "095d9c6ae8f7f960",
-      "title": "Pope Leo highlights importance of Eucharistic adoration and Corpus Christi processions",
-      "link": "https://www.ewtnnews.com/vatican/pope-leo-highlights-importance-of-eucharistic-adoration-and-corpus-christi-processions",
-      "summary": "The pontiff met with members of the Pontifical Committee for International Eucharistic Congresses, which is organizing the next congress in Australia in 2028.",
-      "outlet": "Catholic News Agency",
-      "outlet_url": "",
-      "source_feed": "Catholic News Agency",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-11-30T18:22:00Z",
-      "first_seen": "2026-11-30T23:30:19Z",
-      "image": {
-        "url": "https://cdn1.ewtn.com/image/upload/ewtn-news/es/_MAR3686_peioqi.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "42633ce31871693a",
-      "title": "Kenya cult leader found guilty of new assault and cruelty charges",
-      "link": "https://religionnews.com/2026/11/30/kenya-cult-leader-found-guilty-of-new-assault-and-cruelty-charges/",
-      "summary": "NAIROBI, Kenya (AP) — Mackenzie, who was sentenced to 200 years in prison on Nov. 7 over the murder of 190 children and one adult, will now be sentenced for the new charges on Dec. 17.",
-      "outlet": "Religion News Service",
-      "outlet_url": "",
-      "source_feed": "Religion News Service",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-11-30T18:21:24Z",
-      "first_seen": "2026-11-30T23:30:19Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-11-30T23:30:19Z"
-    },
-    {
-      "id": "7a6a1fd6b6029e72",
-      "title": "Pope creates new Vatican initiative to coordinate church’s prison ministry in sign it’s a priority",
-      "link": "https://religionnews.com/2026/11/30/pope-creates-new-vatican-initiative-to-coordinate-churchs-prison-ministry-in-sign-its-a-priority/",
-      "summary": "ROME (AP) — Leo named the archbishop of Buenos Aires, Jorge Ignacio García Cuerva, as the first coordinator of the service for prisoners’ pastoral care. The new entity reports to the Vatican’s development and charity office.",
-      "outlet": "Religion News Service",
-      "outlet_url": "",
-      "source_feed": "Religion News Service",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-11-30T18:16:20Z",
-      "first_seen": "2026-11-30T23:30:19Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-11-30T23:30:19Z"
     }
   ]
 }
