@@ -19,16 +19,16 @@
    "url": "index.html"
   },
   {
+   "label": "Shop Gospel News Access",
+   "url": "shop.html"
+  },
+  {
    "label": "Submit your music",
    "url": "submit-music.html"
   },
   {
    "label": "Advertise with us",
    "url": "advertise.html"
-  },
-  {
-   "label": "Books by Terry Bryant",
-   "url": "https://prstarpower.com/books.html"
   }
  ],
  "social": {
@@ -36,5 +36,28 @@
   "facebook": "https://www.facebook.com/profile.php?id=100069397881039",
   "youtube": "https://www.youtube.com/@gospelnewsaccesschannel"
  },
- "max": 24
+ "max": 24,
+ "shop": {
+  "out": "shop.html",
+  "pitch": "Wear the good news. Faith-forward apparel and Gospel News Access Publishing, coming soon.",
+  "coming": [
+   "Faith tees",
+   "Hoodies",
+   "Caps",
+   "Journals",
+   "Gospel News Access Publishing",
+   "Holiday collections"
+  ],
+  "now": [
+   {
+    "label": "Submit your music",
+    "url": "submit-music.html"
+   },
+   {
+    "label": "Advertise on Gospel News Access",
+    "url": "advertise.html"
+   }
+  ],
+  "alert": "https://www.instagram.com/gospelnewsaccess/"
+ }
 }
