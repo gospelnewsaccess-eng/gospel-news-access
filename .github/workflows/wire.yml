@@ -39,7 +39,7 @@ jobs:
       # so there is no dependency that can break six months from now.
 
       - name: Fetch the news and rebuild the pages
-        run: python3 scripts/wire.py
+        run: python3 scripts/wire.py && (python3 tools/linkinbio.py || true)
 
       - name: Commit to main
         run: |

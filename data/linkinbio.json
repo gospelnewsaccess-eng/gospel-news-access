@@ -1,0 +1,40 @@
+{
+ "name": "Gospel News Access",
+ "short": "GOSPEL NEWS ACCESS",
+ "mono": "GNA",
+ "domain": "gospelnewsaccess.com",
+ "logo": "",
+ "tagline": "Gospel music, faith and the church. Good news, every day.",
+ "colors": {
+  "bg": "#0B1530",
+  "ink": "#F5F1E6",
+  "muted": "#AEB4C6",
+  "line": "#25304F",
+  "accent": "#E3B341"
+ },
+ "out": "linkinbio.html",
+ "buttons": [
+  {
+   "label": "Today's gospel news",
+   "url": "index.html"
+  },
+  {
+   "label": "Submit your music",
+   "url": "submit-music.html"
+  },
+  {
+   "label": "Advertise with us",
+   "url": "advertise.html"
+  },
+  {
+   "label": "Books by Terry Bryant",
+   "url": "https://prstarpower.com/books.html"
+  }
+ ],
+ "social": {
+  "instagram": "https://www.instagram.com/gospelnewsaccess/",
+  "facebook": "https://www.facebook.com/profile.php?id=100069397881039",
+  "youtube": "https://www.youtube.com/@gospelnewsaccesschannel"
+ },
+ "max": 24
+}
