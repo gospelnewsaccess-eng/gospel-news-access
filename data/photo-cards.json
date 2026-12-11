@@ -15,7 +15,10 @@
     "data/originals.json"
    ],
    "done": true,
-   "credit": "Daniel Dimitrov, CC BY-SA 4.0"
+   "credit": "Daniel Dimitrov, CC BY-SA 4.0",
+   "out_web": "assets/img/christ-in-hanukkah-photo-web.jpg",
+   "web_done": false,
+   "web_focus_y": 0.45
   }
  ]
 }

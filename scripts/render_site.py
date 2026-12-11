@@ -1913,8 +1913,9 @@ def render_feed(arts: list[dict]) -> None:
                "".join("<p>%s</p>" % g.esc(p) for p in a.get("body", []))
                .replace("]]>", "]]&gt;"),
                # The story photo, so the social poster can put it on Instagram.
+               # Social gets the branded card; the site shows the clean photo (Dec 10 2026).
                ('<media:content url="%s/%s" medium="image"/>'
-                % (SITE, g.esc(a["image"].lstrip("/"))) if a.get("image") else "")))
+                % (SITE, g.esc((a.get("social_image") or a["image"]).lstrip("/"))) if a.get("image") else "")))
     g.write_text("feed.xml",
                  '<?xml version="1.0" encoding="UTF-8"?>\n'
                  '<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" '

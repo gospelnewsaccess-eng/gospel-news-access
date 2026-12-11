@@ -42,7 +42,7 @@
       "byline": "Gospel News Access Staff",
       "published": "2026-12-10T23:30:00Z",
       "updated": null,
-      "image": "assets/img/christ-in-hanukkah-photo-card.jpg",
+      "image": "assets/img/christ-in-hanukkah-photo-web.jpg",
       "image_alt": "A lit silver Hanukkah menorah on a window sill",
       "image_credit": "Photo: Daniel Dimitrov, CC BY-SA 4.0, via Wikimedia Commons",
       "body": [
@@ -69,7 +69,8 @@
       "corrections": [],
       "status": "published",
       "photo_licence": "Own graphic, Gospel News Access",
-      "feature": true
+      "feature": true,
+      "social_image": "assets/img/christ-in-hanukkah-photo-card.jpg"
     },
     {
       "slug": "freda-payne-motown-for-veterans-tempe-thank-god-still-working",
