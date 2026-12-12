@@ -54,7 +54,11 @@
     "data/originals.json"
    ],
    "out_web": "assets/img/zero-ad-gna-photo-web.jpg",
-   "web_focus_y": 0.2
+   "web_focus_y": 0.2,
+   "commons_file": "Deva Cassel attends the \"Stasera C'è Cattelan\" TV Show on March 04, 2025 in Milan, Italy.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "LuxAeternaa, CC BY 4.0"
   }
  ]
 }
