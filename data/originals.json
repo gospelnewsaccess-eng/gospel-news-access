@@ -61,10 +61,11 @@
     "Sources: Variety, Deadline, TheWrap, Catholic News Agency and JubileeCast. Written independently by Gospel News Access in our own words."
    ],
    "corrections": [],
-   "status": "draft",
+   "status": "published",
    "photo_licence": "Wikimedia Commons, free licence",
-   "feature": false,
-   "social_image": "assets/img/zero-ad-gna-photo-card.jpg"
+   "feature": true,
+   "social_image": "assets/img/zero-ad-gna-photo-card.jpg",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)"
   },
   {
    "slug": "kirk-franklin-a-better-christmas-rockefeller-center",
