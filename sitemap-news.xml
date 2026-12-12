@@ -5,6 +5,10 @@
      deliberately never listed here. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url><loc>https://gospelnewsaccess.com/story/the-chosen-three-kings-fox-taye-diggs-december-14.html</loc>
+    <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
+    <news:publication_date>2026-12-12T23:59:00Z</news:publication_date>
+    <news:title>‘The Chosen: The Three Kings’ Comes to FOX Monday Night With Taye Diggs as Balthasar</news:title></news:news></url>
   <url><loc>https://gospelnewsaccess.com/story/zero-ad-number-one-box-office-passion-of-the-christ-mary-herod.html</loc>
     <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
     <news:publication_date>2026-12-12T20:30:00Z</news:publication_date>
@@ -13,8 +17,4 @@
     <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
     <news:publication_date>2026-12-12T19:30:00Z</news:publication_date>
     <news:title>Kirk Franklin Releases ‘A Better Christmas’ and Sings It Live for the First Time at Rockefeller Center</news:title></news:news></url>
-  <url><loc>https://gospelnewsaccess.com/story/christ-in-hanukkah-jesus-feast-of-dedication-john-10.html</loc>
-    <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
-    <news:publication_date>2026-12-10T23:30:00Z</news:publication_date>
-    <news:title>Christ in Hanukkah: The Winter Night Jesus Walked the Temple at the Feast of Dedication</news:title></news:news></url>
 </urlset>
