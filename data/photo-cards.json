@@ -74,7 +74,11 @@
     "data/originals.json"
    ],
    "out_web": "assets/img/chosen-three-kings-gna-photo-web.jpg",
-   "web_focus_y": 0.2
+   "web_focus_y": 0.2,
+   "commons_file": "Taye Diggs (21783).jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Rhododendrites, CC BY-SA 4.0"
   }
  ]
 }
