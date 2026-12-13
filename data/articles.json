@@ -1,8 +1,27 @@
 {
-  "generated_at": "2026-12-13T20:10:36Z",
+  "generated_at": "2026-12-13T23:52:29Z",
   "story_count": 600,
-  "with_photo": 453,
+  "with_photo": 452,
   "items": [
+    {
+      "id": "3ddbb6ddbb024398",
+      "title": "Australian bishops welcome New York-born Archbishop Charles Brown as nuncio",
+      "link": "https://www.ewtnnews.com/world/asia-pacific/australian-bishops-welcome-new-york-born-archbishop-charles-brown-as-nuncio",
+      "summary": "The archbishop, a former Vatican doctrinal official, will oversee the search for new bishops in Australia, where appointments have waited on a nuncio since June.",
+      "outlet": "Catholic News Agency",
+      "outlet_url": "",
+      "source_feed": "Catholic News Agency",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-13T23:21:51Z",
+      "first_seen": "2026-12-13T23:52:29Z",
+      "image": {
+        "url": "https://cdn.ewtn.com/v1/55a85eb8-a2c2-4d42-b821-59ad96e13fb1?f=auto",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
     {
       "id": "4174dcdc15417eed",
       "title": "Journey’s Jonathan Cain Says Deen Castronovo Led the Band in Prayer Nearly Every Night Before Taking the Stage",
@@ -486,6 +505,23 @@
       "breaking": false,
       "breaking_expires_at": null,
       "image_tried": "2026-12-13T13:54:15Z"
+    },
+    {
+      "id": "311b14c698e0b87a",
+      "title": "HITTING THE HIGH NOTES - Kunjalo celebrates 25 years of gospel excellency",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdHRNMlpwNkZTNE5pY3ppTWpLNnBiQjdIWFo4eGEzSkV3eEpzdVhtSkZQeFEwNDF0eWlTdUVDcVBuYWJoRklicVpNeGNLY3hDNkV2RFgxR0ZSaDlkZS1EcVBhVGZ3dUZOdVJkRTdBVFlXSEw3ODNjTEQyOUFsQ1lDR0VRRzAwa1g0MU1zLXFnUWpaWklRTFZvQ0xUdU14QkRrMHl0LWprLTctSUg3czRQY2Zzbw?oc=5",
+      "summary": "HITTING THE HIGH NOTES - Kunjalo celebrates 25 years of gospel excellency Daily Voice",
+      "outlet": "Daily Voice",
+      "outlet_url": "https://dailyvoice.co.za",
+      "source_feed": "Google News: Hezekiah Walker",
+      "tier": 1,
+      "category": "artist",
+      "published": "2026-12-13T13:33:32Z",
+      "first_seen": "2026-12-13T23:52:29Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-13T23:52:29Z"
     },
     {
       "id": "65c580fe7969d183",
@@ -11068,44 +11104,6 @@
       "image": {
         "url": "https://relevantmagazine.com/wp-content/uploads/2026/12/ninja.jpg",
         "via": "og:image"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "852ce2d2a9e67fc0",
-      "title": "Tim Keller’s Sermons Are Being Translated Into 30 Languages, in His Own Voice",
-      "link": "https://relevantmagazine.com/faith/tim-kellers-sermons-are-being-translated-into-30-languages-in-his-own-voice/",
-      "summary": "Tim Keller died in 2023. His sermons are now being heard in Mandarin, Spanish and Bahasa Indonesia, and they still sound like him. Gospel in Life, the ministry that keeps Keller’s teaching in circulation, is working with the Keller family on what it calls the…",
-      "outlet": "Relevant",
-      "outlet_url": "",
-      "source_feed": "Relevant",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-08T16:32:37Z",
-      "first_seen": "2026-12-09T01:21:56Z",
-      "image": {
-        "url": "https://relevantmagazine.com/wp-content/uploads/2026/12/timkeller.jpg",
-        "via": "og:image"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "481f0217880ec1a6",
-      "title": "Episcopal Church creates trust funds for proceeds from pending NYC headquarters sale",
-      "link": "https://www.christianpost.com/news/episcopal-church-creates-trust-funds-for-nyc-hq-sale.html",
-      "summary": "The Episcopal Church’s Executive Council voted to create two trust funds to receive proceeds from the pending sale of the denomination’s New York City headquarters.",
-      "outlet": "The Christian Post",
-      "outlet_url": "",
-      "source_feed": "The Christian Post",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-08T16:27:00Z",
-      "first_seen": "2026-12-09T01:21:56Z",
-      "image": {
-        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273029_w_550_401.jpg?v=20261208112744",
-        "via": "media:content"
       },
       "breaking": false,
       "breaking_expires_at": null
