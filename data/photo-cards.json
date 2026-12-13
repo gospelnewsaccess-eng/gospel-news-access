@@ -160,14 +160,14 @@
    "kicker": "Faith · Tribute",
    "headline": "‘In the loving arms of Jesus’: Journey’s Deen Castronovo dies",
    "domain": "gospelnewsaccess.com",
-   "focus_y": 0.2,
+   "focus_y": 0.15,
    "pages": [],
    "out_web": "assets/img/castronovo-gna-photo-web.jpg",
    "web_focus_y": 0.25,
    "commons_file": "Journey band.JPG",
    "web_done": true,
-   "done": true,
-   "credit": "Matt Becker, CC BY 3.0"
+   "done": false,
+   "focus_x": 0.95
   }
  ]
 }
