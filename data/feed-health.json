@@ -386,13 +386,12 @@
     },
     "Black Christian News Network": {
       "consecutive_zero": 0,
-      "consecutive_error": 1,
+      "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-13T23:55:51Z",
-      "last_item_count": 0,
-      "last_status": "error",
-      "flagged_since": "2026-09-18T12:45:12Z",
-      "last_error": "URL error: [Errno 101] Network is unreachable"
+      "last_checked": "2026-12-13T23:57:59Z",
+      "last_item_count": 10,
+      "last_status": "ok",
+      "flagged_since": "2026-09-18T12:45:12Z"
     },
     "Google News: faith and AI": {
       "consecutive_zero": 0,
@@ -427,6 +426,6 @@
       "last_status": "ok"
     }
   },
-  "updated_at": "2026-12-13T23:52:29Z",
+  "updated_at": "2026-12-13T23:57:59Z",
   "flagged_feeds": []
 }
