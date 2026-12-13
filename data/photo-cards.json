@@ -115,7 +115,6 @@
    "credit": "Cliff from I now live in Arlington, VA (Outside Washington DC), USA, CC BY 2.0"
   },
   {
-   "commons_search": "Ronald Hicks bishop",
    "out": "assets/img/pope-leo-cardinals-gna-photo-card.jpg",
    "brand": "Gospel News Access",
    "accent": "#E3B341",
@@ -128,7 +127,8 @@
     "data/originals.json"
    ],
    "out_web": "assets/img/pope-leo-cardinals-gna-photo-web.jpg",
-   "web_focus_y": 0.25
+   "web_focus_y": 0.25,
+   "commons_file": "Pope Leo XIV 2.jpg"
   }
  ]
 }
