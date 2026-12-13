@@ -1,8 +1,361 @@
 {
-  "generated_at": "2026-12-13T08:02:19Z",
+  "generated_at": "2026-12-13T13:54:15Z",
   "story_count": 600,
-  "with_photo": 448,
+  "with_photo": 446,
   "items": [
+    {
+      "id": "abd190792c5fc0dc",
+      "title": "Pope Leo XIV names New York Archbishop Ronald Hicks among his first new cardinals",
+      "link": "https://religionnews.com/2026/12/13/pope-leo-xiv-announces-his-first-new-cardinals-including-new-york-archbishop-ronald-hicks/",
+      "summary": "ROME (AP) — Leo, who was elected in a conclave on May 8, 2025, had surprised many Vatican watchers by letting more than a year pass before naming new cardinals.",
+      "outlet": "Religion News Service",
+      "outlet_url": "",
+      "source_feed": "Religion News Service",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-13T13:44:48Z",
+      "first_seen": "2026-12-13T13:54:15Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-13T13:54:15Z"
+    },
+    {
+      "id": "75ac05f8d5b1a244",
+      "title": "Archbishop Ronald Hicks of New York to be created a cardinal, Pope Leo XIV announces",
+      "link": "https://www.ewtnnews.com/vatican/archbishop-ronald-hicks-to-be-created-a-cardinal-pope-leo-xiv-announces",
+      "summary": "Pope Leo XIV named the first seven cardinals of his pontificate, including New York’s archbishop, on Dec. 13.",
+      "outlet": "Catholic News Agency",
+      "outlet_url": "",
+      "source_feed": "Catholic News Agency",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-13T13:06:56Z",
+      "first_seen": "2026-12-13T13:54:15Z",
+      "image": {
+        "url": "https://cdn.ewtn.com/v1/2d6df0a0-94e2-47c7-a33a-3ce544e53c81?f=auto",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "36508b4e528c9202",
+      "title": "US Supreme Court Case: Can Cities Require a Permit to Pray with Friends in Your Own Home?",
+      "link": "https://mycharisma.com/news/us-supreme-court-case-can-cities-require-a-permit-to-pray-with-friends-in-your-own-home/",
+      "summary": "A Jewish man’s legal battle with an Ohio city has led to questions about whether homeowners must obtain government permission to host small religious gatherings. The U.S. Supreme Court heard oral arguments on Wednesday in the case of Grand v. City of…",
+      "outlet": "Charisma News",
+      "outlet_url": "",
+      "source_feed": "Charisma News",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-13T12:30:00Z",
+      "first_seen": "2026-12-13T13:54:15Z",
+      "image": {
+        "url": "https://mycharisma.com/wp-content/uploads/2026/10/Demon-Slayer-Devotional-428x600.jpg",
+        "via": "content:encoded"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "5fc6f71ba5e9f7a6",
+      "title": "Vatican advises eight Latin American episcopal conferences on liturgical abuses",
+      "link": "https://www.ewtnnews.com/vatican/vatican-warns-eight-latin-american-episcopal-conferences-about-liturgical-abuses",
+      "summary": "Topics of concern included the formation of the faithful, the proper celebration of the sacraments, and the need to avoid forms of syncretism, individualism, and the trivialization of the liturgy.",
+      "outlet": "Catholic News Agency",
+      "outlet_url": "",
+      "source_feed": "Catholic News Agency",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-13T12:30:00Z",
+      "first_seen": "2026-12-13T13:54:15Z",
+      "image": {
+        "url": "https://cdn.ewtn.com/v1/ewtn-news/es/imagespp/leonadliminaperu-191125-1763559342?f=auto",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "7b65dc304e91511a",
+      "title": "Silicon Valley is in spiritual crisis. These faith leaders are listening",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRFg5TXY2S0cwTVpCOUdjNm0yUExqdW5jMXJyMWRyWnZjNGlURkZMM2VQLXRyRGliZWMwa0NkdV96RXJFZW16R05iVURFOVg3dVVZTzhDUk9qUE1hTk16U3VMUHpxR3J0THVOeW95bVVmUDNvRE5ZeDVIQ0ZZNjZUQ1hIQQ?oc=5",
+      "summary": "Silicon Valley is in spiritual crisis. These faith leaders are listening San Francisco Chronicle",
+      "outlet": "San Francisco Chronicle",
+      "outlet_url": "https://www.sfchronicle.com",
+      "source_feed": "Google News: faith and AI",
+      "tier": 1,
+      "category": "tech",
+      "published": "2026-12-13T12:06:23Z",
+      "first_seen": "2026-12-13T13:54:15Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-13T13:54:15Z"
+    },
+    {
+      "id": "71571db582733a79",
+      "title": "Nine of top 10 Christian music chart songs are AI-generated",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMEFhT0dsVW00TG40TDhXbm53MnZfZ2FlVDFxeGwzN2U1ZEhGMjNoUDRWTWZDYmhmckZaN0xpaEtoQ0pCWmRVQTJMaEhJREVWekhNX3hJcTk3QTdUU2ltWi1yYUVzdTk1c3hqTXdsbHdneHlvSGhhOUR5MnhmVXFreVpVV2RmeFFpZ2RLS2ZwZjByNUM1c2pVZlZrWHVjS255aTAyMDFGeDA?oc=5",
+      "summary": "Nine of top 10 Christian music chart songs are AI-generated Premier Christian News",
+      "outlet": "Premier Christian News",
+      "outlet_url": "https://premierchristian.news",
+      "source_feed": "Google News: Christian music",
+      "tier": 1,
+      "category": "christian-music",
+      "published": "2026-12-13T11:51:42Z",
+      "first_seen": "2026-12-13T13:54:15Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-13T13:54:15Z"
+    },
+    {
+      "id": "b60a9814110938aa",
+      "title": "Is AI Taking Over Christian Music? What a Viral Chart Claim Means for Worship",
+      "link": "https://www.jubileecast.com/articles/41838/20261213/is-ai-taking-over-christian-music-viral-itunes-chart-claim-worship.htm",
+      "summary": "Is AI Taking Over Christian Music? What a Viral Chart Claim Means for Worship",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-13T11:51:42Z",
+      "first_seen": "2026-12-13T13:54:15Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/30980/ai-music.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "ce8d0da4a51d9457",
+      "title": "Who Were the Three Wise Men? What Matthew 2 Actually Says, and What It Doesn't Ahead of \"The Chosen: The Three Kings\"",
+      "link": "https://www.jubileecast.com/articles/41837/20261213/who-were-the-three-wise-men-what-matthew-2-says-the-chosen-the-three-kings.htm",
+      "summary": "Who Were the Three Wise Men? What Matthew 2 Actually Says, and What It Doesn't Ahead of \"The Chosen: The Three Kings\"",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-13T11:46:34Z",
+      "first_seen": "2026-12-13T13:54:15Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32715/the-chosen-the-three-kings.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "8f66ab2eb25791e9",
+      "title": "Pope names 7 new cardinals,  including Archbishop Hicks of New York",
+      "link": "https://www.ewtnnews.com/vatican/pope-names-7-new-cardinals-including-archbishop-hicks-of-new-york",
+      "summary": "A red hat will also go to Archbishop Richard Moth of Westminster.",
+      "outlet": "Catholic News Agency",
+      "outlet_url": "",
+      "source_feed": "Catholic News Agency",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-13T11:39:46Z",
+      "first_seen": "2026-12-13T13:54:15Z",
+      "image": {
+        "url": "https://cdn.ewtn.com/v1/Hicks.Feb.6.2026_y8jzqm?f=auto",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "3658c947b66c23e0",
+      "title": "Talent alone isn’t enough to succeed in gospel music — DrAjokesings",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNDNaZUVZbngtOFRfcFdfTXRJbjJFY3BWZ3BuQ3BQQ1FVeGxtaUJ3bTJvM0pITVVEaUl6NFdIYWRGS2VlWEl3WVkxMDVPMTRPaVRLdWdsbTFOVXRuSWZIY2xrY3liYUpGMk9tZDJ5S3prQzM1bFFxX2VwUWJiWXdYbW01RHZZYzNEZXotc1NB?oc=5",
+      "summary": "Talent alone isn’t enough to succeed in gospel music — DrAjokesings Punch Newspapers",
+      "outlet": "Punch Newspapers",
+      "outlet_url": "https://punchng.com",
+      "source_feed": "Google News: gospel music",
+      "tier": 1,
+      "category": "gospel",
+      "published": "2026-12-13T11:28:17Z",
+      "first_seen": "2026-12-13T13:54:15Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-13T13:54:15Z"
+    },
+    {
+      "id": "b5ce418c83d6e1e0",
+      "title": "Pope Leo: May our hearts be filled with God's light shining on our world",
+      "link": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-may-our-hearts-filled-with-god-s-light-shine-on-world.html",
+      "summary": "In his reflections before leading the Sunday Angelus, Pope Leo encourages us to open our hearts to the Lord to become \"rooms filled with light, illuminated by grace\" so that \"our words and actions\" may be \"windows\" through which the radiance of God's goodness…",
+      "outlet": "Vatican News",
+      "outlet_url": "",
+      "source_feed": "Vatican News",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-13T11:27:00Z",
+      "first_seen": "2026-12-13T13:54:15Z",
+      "image": {
+        "url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/13/2026-12-13-angelus/1797160611552.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "31718da6f5109467",
+      "title": "Pope prays for victims of floods in Latin America, blast in Serbia",
+      "link": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-angelus-appeal-serbia-latin-america-floods.html",
+      "summary": "Pope Leo XIV prays for the victims of an explosion in the Serbian capital of Belgrade and for those affected by heavy rains and flooding in Latin America. Read all",
+      "outlet": "Vatican News",
+      "outlet_url": "",
+      "source_feed": "Vatican News",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-13T11:21:00Z",
+      "first_seen": "2026-12-13T13:54:15Z",
+      "image": {
+        "url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/reuters/2026/12/11/22/1797025917090.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "fed47ce0a00911cf",
+      "title": "Pope Leo XIV to create 7 new Cardinals in February",
+      "link": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-announces-7-new-cardinals.html",
+      "summary": "Pope Leo XIV announces that he will create seven new Cardinals on February 22 at the start of the Consistory of Cardinals. Read all",
+      "outlet": "Vatican News",
+      "outlet_url": "",
+      "source_feed": "Vatican News",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-13T11:19:00Z",
+      "first_seen": "2026-12-13T13:54:15Z",
+      "image": {
+        "url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/13/2026-12-13-angelus/1797160313435.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "d578c70edbe931aa",
+      "title": "Pope appoints Archbishop Brown as new Apostolic Nuncio to Australia",
+      "link": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-appoints-john-brown-apostolic-nuncio-australia.html",
+      "summary": "Pope Leo XIV appoints Archbishop Charles John Brown as the new Apostolic Nuncio to Australia. Read all",
+      "outlet": "Vatican News",
+      "outlet_url": "",
+      "source_feed": "Vatican News",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-13T11:04:26Z",
+      "first_seen": "2026-12-13T13:54:15Z",
+      "image": {
+        "url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2018/12/20/Nunzio%20Apostolico%20in%20Albania%20Mons%20Charles%20John%20Brown3aem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "ac25f79903b72f4a",
+      "title": "The AI Hackpocalypse Is Here: There Have Been ‘Thousands Of AI-Assisted Cyberattacks In Recent Months’",
+      "link": "https://mycharisma.com/news/the-ai-hackpocalypse-is-here-there-have-been-thousands-of-ai-assisted-cyberattacks-in-recent-months/",
+      "summary": "We were warned that a time would come when AI cyberattacks would start overwhelming the system. Unfortunately, that time has arrived. Government agencies and major financial institutions are under constant attack as thieves attempt to make a big score. Many…",
+      "outlet": "Charisma News",
+      "outlet_url": "",
+      "source_feed": "Charisma News",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-13T11:00:00Z",
+      "first_seen": "2026-12-13T13:54:15Z",
+      "image": {
+        "url": "https://mycharisma.com/wp-content/uploads/2026/10/Demon-Slayer-Devotional-428x600.jpg",
+        "via": "content:encoded"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "6c9178da5b6bff95",
+      "title": "‘The Chosen’ creator hopes Christmas special reminds viewers of enduring hope in Christ",
+      "link": "https://www.ewtnnews.com/world/us/the-chosen-creator-hopes-christmas-special-reminds-viewers-of-enduring-hope-in-christ",
+      "summary": "“The Chosen” creator Dallas Jenkins discussed the faith, hope, and timeless message behind the Christmas special “The Chosen: The Three Kings” and what the Magi’s journey teaches us today.",
+      "outlet": "Catholic News Agency",
+      "outlet_url": "",
+      "source_feed": "Catholic News Agency",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-13T11:00:00Z",
+      "first_seen": "2026-12-13T13:54:15Z",
+      "image": {
+        "url": "https://cdn.ewtn.com/v1/47133be2-a8ef-42eb-8692-d8baf4456951?f=auto",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "422ab78da75d03ad",
+      "title": "Will Taylor Swift Announce \"Reputation (Taylor’s Version)\" on Her 37th Birthday?",
+      "link": "https://www.jubileecast.com/articles/41836/20261213/will-taylor-swift-announce-reputation-taylor-s-version-on-her-37th-birthday.htm",
+      "summary": "Will Taylor Swift Announce Reputation (Taylor’s Version) on Her 37th Birthday?",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-13T09:00:47Z",
+      "first_seen": "2026-12-13T13:54:15Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32838/taylor-swift.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "a33e91564278f729",
+      "title": "Jeff & Sheri Easter Set January 15 Release for ‘Love Looks Good on You,’ Share Songs on Gaither Shop LIVE",
+      "link": "https://www.jubileecast.com/articles/41835/20261213/jeff-sheri-easter-set-january-15-release-for-love-looks-good-on-you-share-songs-on-gaither-shop-live.htm",
+      "summary": "Jeff & Sheri Easter Set January 15 Release for ‘Love Looks Good on You,’ Share Songs on Gaither Shop LIVE",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-13T08:46:18Z",
+      "first_seen": "2026-12-13T13:54:15Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33041/jeff-and-sheri-easter.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "6be5718b1e0aa1f7",
+      "title": "Jamie Newton, ‘Survivor: Guatemala’ Contestant, Dies at 45",
+      "link": "https://www.jubileecast.com/articles/41834/20261213/jamie-newton-survivor-guatemala-contestant-dies-at-45.htm",
+      "summary": "Jamie Newton, ‘Survivor: Guatemala’ Contestant, Dies at 45",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-13T08:37:22Z",
+      "first_seen": "2026-12-13T13:54:15Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33040/jamie-newton.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
     {
       "id": "61d54c5c4368c701",
       "title": "‘Zero A.D.’ Movie Review: A Striking Nativity Drama That Buckles Under Its Own Weight",
@@ -18,6 +371,25 @@
       "image": {
         "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32283/zero-a-d.jpeg",
         "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "459542675dec7fe1",
+      "title": "Candles and cookies: A saint’s day tradition in Sweden",
+      "link": "https://religionnews.com/2026/12/13/candles-and-cookies-a-saints-day-tradition-in-sweden/",
+      "summary": "PORTLAND, Ore. (RNS and NPR) — Santa Lucia, or Saint Lucy, was a martyr who gouged out her eyes rather than marry against her faith. Families now celebrate her with breakfast in bed.",
+      "outlet": "Religion News Service",
+      "outlet_url": "",
+      "source_feed": "Religion News Service",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-13T08:05:36Z",
+      "first_seen": "2026-12-13T13:54:15Z",
+      "image": {
+        "url": "https://media.religionnews.com/uploads/2026/12/webRNS-Lucia-Day4.jpg/",
+        "via": "content:encoded"
       },
       "breaking": false,
       "breaking_expires_at": null
@@ -97,6 +469,23 @@
       },
       "breaking": true,
       "breaking_expires_at": "2026-12-13T20:02:19Z"
+    },
+    {
+      "id": "53671c55ef7d1069",
+      "title": "Saviour's Day: the Christian song that beat Vanilla Ice to Christmas number one",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iaUNtT2NFQU40eDlpSDNmNngwSWJhUUNYdUtHeDk5eWkwQXkxRlFZTUFfZF9LRm1PWmhKSWJxQjhHaXU2S3ZFWUJsaTFINkZyVlZraTVKeGZxQUk?oc=5",
+      "summary": "Saviour's Day: the Christian song that beat Vanilla Ice to Christmas number one BBC",
+      "outlet": "BBC",
+      "outlet_url": "https://www.bbc.com",
+      "source_feed": "Google News: Christian music",
+      "tier": 1,
+      "category": "christian-music",
+      "published": "2026-12-13T07:23:45Z",
+      "first_seen": "2026-12-13T13:54:15Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-13T13:54:15Z"
     },
     {
       "id": "b12d57018b87c8b0",
@@ -2232,6 +2621,23 @@
       "breaking": false,
       "breaking_expires_at": null,
       "image_tried": "2026-12-12T03:33:24Z"
+    },
+    {
+      "id": "c80aca97dc3f4952",
+      "title": "Great Hill-backed Vanco acquires church management software firm ACS Technologies",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOblpHVi1TOVNqVHJsamMzQ2hZT3lYeDZuU01JY2J1T0Z3eTg0VGZaaWhNNEtXM1Zqbkg2TmwxUDloQTNVdG42V2x1Y0pDUGNQeS1Kem40Yk5Oa1VrLWNHeFBMT3lSRjFOYVZ0Zmhfa3duZDNHRDFTRHU4QW01SW1iRjFYalp2eUpSMXBVd0o1andmN1RaM0ZZN0hMbUo4WTFMMzdVR09QTXM2djlOcEhybG9XbVRJeDZXeTM5aHV2YVQzYkE?oc=5",
+      "summary": "Great Hill-backed Vanco acquires church management software firm ACS Technologies PEI Private Equity",
+      "outlet": "PEI Private Equity",
+      "outlet_url": "https://www.privateequityinternational.com",
+      "source_feed": "Google News: church technology",
+      "tier": 1,
+      "category": "tech",
+      "published": "2026-12-11T20:26:14Z",
+      "first_seen": "2026-12-13T13:54:15Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-13T13:54:15Z"
     },
     {
       "id": "6db8245aae71e8d8",
@@ -10689,416 +11095,6 @@
       },
       "breaking": false,
       "breaking_expires_at": null
-    },
-    {
-      "id": "178dc43735ef1d34",
-      "title": "Timothy Keller’s Sermons to Reach 30 Languages Through New Translation Project",
-      "link": "https://blackchristiannews.com/timothy-kellers-sermons-to-reach-30-languages-through-new-translation-project/?utm_source=rss&utm_medium=rss&utm_campaign=timothy-kellers-sermons-to-reach-30-languages-through-new-translation-project",
-      "summary": "(BCNN1) — People around the world will soon be able to hear the sermons of the late Dr. Timothy Keller The post Timothy Keller’s Sermons to Reach 30 Languages Through New Translation Project appeared first on Black Christian News Network One (BCNN1) .",
-      "outlet": "Black Christian News Network",
-      "outlet_url": "",
-      "source_feed": "Black Christian News Network",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-08T10:10:24Z",
-      "first_seen": "2026-12-08T15:11:03Z",
-      "image": {
-        "url": "https://blackchristiannews.com/wp-content/uploads/2026/12/timothy-keller.jpg",
-        "via": "content:encoded"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "67a7edf812a63914",
-      "title": "Christians Unite Against AI’s Potential Threats to Humanity",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tRE9sR0hIZWJyX1NnbzZ0dVJCcVVuTlJqVVI1VDBzeHdJUlpZLVRuNjJoaVJtYmlZMmFuUTRLclF1d1ZuZVZUc3ZJbmJpZU5vejdzajZuNXdFQmVIa25BX0g4NHNBN2ZaMzI0UUp4Nzc4bEJFVEE?oc=5",
-      "summary": "Christians Unite Against AI’s Potential Threats to Humanity The New York Times",
-      "outlet": "The New York Times",
-      "outlet_url": "https://www.nytimes.com",
-      "source_feed": "Google News: faith and AI",
-      "tier": 1,
-      "category": "tech",
-      "published": "2026-12-08T10:04:44Z",
-      "first_seen": "2026-12-09T01:21:56Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-12T19:11:52Z"
-    },
-    {
-      "id": "ff4e93f21d4de673",
-      "title": "Dr. David Jeremiah's YouTube Channel Surpasses 1 Million Subscribers, Expanding Its Global Faith Reach",
-      "link": "https://www.jubileecast.com/articles/41681/20261208/dr-david-jeremiah-youtube-one-million-subscribers.htm",
-      "summary": "Dr. David Jeremiah's YouTube Channel Surpasses 1 Million Subscribers, Expanding Its Global Faith Reach",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-08T10:04:41Z",
-      "first_seen": "2026-12-08T15:11:03Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32967/david-jeremiah.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "8111cb2b4b485776",
-      "title": "Clifton Loo Explores Faith, Forgiveness and Spiritual Growth in New Book \"Presence\"",
-      "link": "https://www.jubileecast.com/articles/41680/20261208/clifton-loo-presence-essays-on-the-human-heart.htm",
-      "summary": "Clifton Loo Explores Faith, Forgiveness and Spiritual Growth in New Book \"Presence\"",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-08T10:00:51Z",
-      "first_seen": "2026-12-08T15:11:03Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32966/clifton-loo.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "3cfc021fb0e4ec07",
-      "title": "Golden Globes 2027 Snubs: \"Michael,\" \"The Hunger Games,\" Mahershala Ali and Christopher Nolan Left Out of Major Categories",
-      "link": "https://www.jubileecast.com/articles/41678/20261208/golden-globes-2027-snubs-michael-hunger-games-mahershala-ali-christopher-nolan.htm",
-      "summary": "Golden Globes 2027 Snubs: \"Michael,\" \"The Hunger Games,\" Mahershala Ali and Christopher Nolan Left Out of Major Categories",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-08T09:53:50Z",
-      "first_seen": "2026-12-08T15:11:03Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32957/golden-globes.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "a9c74d962833e4d6",
-      "title": "How to Vote on \"The Voice\" Season 30 Finale: Text Number, TikTok Rules, Start Time and What the Winner Gets",
-      "link": "https://www.jubileecast.com/articles/41676/20261208/the-voice-season-30-finale-how-to-vote-text-tiktok-start-time-winner-prize.htm",
-      "summary": "How to Vote on \"The Voice\" Season 30 Finale: Text Number, TikTok Rules, Start Time and What the Winner Gets",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-08T09:53:43Z",
-      "first_seen": "2026-12-08T15:11:03Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32879/the-voice-top-6.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "80f5a979e40a2640",
-      "title": "\"Avengers: Doomsday\" Cast Guide for Christian Families: Who Is in It, Who Isn't, and When It Opens",
-      "link": "https://www.jubileecast.com/articles/41679/20261208/avengers-doomsday-cast-guide-christian-families-who-is-in-it-who-isnt-when-it-opens.htm",
-      "summary": "\"Avengers: Doomsday\" Cast Guide for Christian Families: Who Is in It, Who Isn't, and When It Opens",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-08T09:53:35Z",
-      "first_seen": "2026-12-08T15:11:03Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/31876/avengers-doomsday.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "5c1b64be43cdbc50",
-      "title": "Religious freedom advocates urge US to pressure Egypt, Nigeria, Ethiopia over Christian persecution",
-      "link": "https://www.christianpost.com/news/us-urged-to-pressure-egypt-nigeria-ethiopia-over-persecution.html",
-      "summary": "Religious freedom advocates are urging the U.S. government to use its economic and political leverage over Egypt, Nigeria and Ethiopia, where they say Christians face widespread persecution.",
-      "outlet": "The Christian Post",
-      "outlet_url": "",
-      "source_feed": "The Christian Post",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-08T09:48:05Z",
-      "first_seen": "2026-12-08T15:11:03Z",
-      "image": {
-        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273023_w_550_413_619_332.jpg?v=20261208093529",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "93d783d263e8b3d2",
-      "title": "The miracle that made the Immaculate Virgin patroness of Spain and its infantry",
-      "link": "https://www.ewtnnews.com/world/europe/the-miracle-that-made-the-immaculate-virgin-patroness-of-spain-and-its-infantry",
-      "summary": "In 1585 a miracle attributed to the Immaculate Conception allowed the Spanish troops to win the Battle of Empel in Holland.",
-      "outlet": "Catholic News Agency",
-      "outlet_url": "",
-      "source_feed": "Catholic News Agency",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-08T09:00:00Z",
-      "first_seen": "2026-12-08T15:11:03Z",
-      "image": {
-        "url": "https://cdn1.ewtn.com/image/upload/images/Immaculate_Conception_by_Peter_Paul_Rubens_CNA",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "59206c7c7ea0df00",
-      "title": "Faith-AI Covenant Singapore Roundtable Advances Global Dialogue on Human Dignity and Responsible AI",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbTktX1AxMVRXQTZzcFAxZmtzSkRCZ0dTUWFabDBmX3JzcGxHZFZfckY2Wkt5dXdDdFo4S0VvLUZ6SGQtX1c0cXdSUmxJbWUwMGZMdUpSZldEeWh0aXhSU3RSZ3Jnc3NhN19VQjJzbXkzWjNuSlh2Zms1QV9WR3NySzBNSVkwcE8yYm1qWmhkR3dOc2ZjQjF6ZTQwdWZUdzJuNW5qa0s2Zjg1WU41bWJxQktSRkk1cmN6d0JsdmFxZ0RtdTBTUzUyTk5KTGhEX3c3Q3FWSEN4aWUwaDNBUThWS0dEN2RLazJqMGc?oc=5",
-      "summary": "Faith-AI Covenant Singapore Roundtable Advances Global Dialogue on Human Dignity and Responsible AI Cincinnati Enquirer",
-      "outlet": "Cincinnati Enquirer",
-      "outlet_url": "https://www.cincinnati.com",
-      "source_feed": "Google News: faith and AI",
-      "tier": 1,
-      "category": "tech",
-      "published": "2026-12-08T08:48:02Z",
-      "first_seen": "2026-12-08T15:11:03Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-12T19:11:52Z"
-    },
-    {
-      "id": "7ae5dd2341a37251",
-      "title": "St. Turibius of Mogrovejo: A shepherd with vision",
-      "link": "https://www.vaticannews.va/en/church/news/2026-12/saint-turibius-mogrovejo-gregorian-university-conference.html",
-      "summary": "St. Turibius of Mogrovejo defended the rights of Indigenous peoples, recognized how the technology of his day could serve evangelization, and combined rigour in canon law with pastoral prudence. Now, 300 years after his canonization, the Pontifical Gregorian…",
-      "outlet": "Vatican News",
-      "outlet_url": "",
-      "source_feed": "Vatican News",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-08T08:17:00Z",
-      "first_seen": "2026-12-08T15:11:03Z",
-      "image": {
-        "url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/novembre/04/toribio-de-mogrovejo.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "a05f6b140f30be87",
-      "title": "Promise Keepers Reveals Additional Misconduct by Former CEO Shane Winnings, Names Interim CEO",
-      "link": "https://www.jubileecast.com/articles/41677/20261208/promise-keepers-reveals-additional-misconduct-by-former-ceo-shane-winnings-names-interim-ceo.htm",
-      "summary": "Promise Keepers Reveals Additional Misconduct by Former CEO Shane Winnings, Names Interim CEO",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-08T08:08:24Z",
-      "first_seen": "2026-12-08T15:11:03Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32950/shane-winnings.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "f87a838ebf50b308",
-      "title": "Jim Caviezel, Who Played Jesus in ‘The Passion of the Christ,’ Plays King Herod in ‘Zero A.D.’",
-      "link": "https://www.jubileecast.com/articles/41675/20261208/jim-caviezel-who-played-jesus-in-the-passion-of-the-christ-plays-king-herod-in-zero-a-d.htm",
-      "summary": "Jim Caviezel, Who Played Jesus in ‘The Passion of the Christ,’ Plays King Herod in ‘Zero A.D.’",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-08T08:03:22Z",
-      "first_seen": "2026-12-08T15:11:03Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/29932/jim-caviezel.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "8edfaa5222e1c558",
-      "title": "Sonoma Valley voices lifting spirits through music",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1PemtPN1Vhcl83cE5CbWhYdUNNeWJvcjUzSnRTVG9rU09nbDMwVFhrV3VQeVQzbEJEbUx2VnYzNWlaUFJPRk5HLWlBS2dnLWJNR01jNk5VaFA5TDNNQUxqaWlraE10M2dyTEdBamFHaGNidmFhb3UtVQ?oc=5",
-      "summary": "Sonoma Valley voices lifting spirits through music The Press Democrat",
-      "outlet": "The Press Democrat",
-      "outlet_url": "https://www.pressdemocrat.com",
-      "source_feed": "Google News: gospel music",
-      "tier": 1,
-      "category": "gospel",
-      "published": "2026-12-08T08:00:00Z",
-      "first_seen": "2026-12-12T03:33:24Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-12T19:11:52Z"
-    },
-    {
-      "id": "ca45bac3250a273c",
-      "title": "Francis Chan’s ‘A Call to Unity’ Goes Viral After the Murder of Chef Jacky Liang",
-      "link": "https://www.jubileecast.com/articles/41674/20261208/francis-chan-s-a-call-to-unity-goes-viral-after-the-murder-of-chef-jacky-liang.htm",
-      "summary": "Francis Chan’s ‘A Call to Unity’ Goes Viral After the Murder of Chef Jacky Liang",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-08T06:40:19Z",
-      "first_seen": "2026-12-08T15:11:03Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/14937/francis-chan.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "445228e6f44cdca7",
-      "title": "Brianna Cameron Eliminated on ‘The Voice’ as Kelly Clarkson Sends Two Singers to the Season 30 Finale",
-      "link": "https://www.jubileecast.com/articles/41673/20261208/brianna-cameron-eliminated-on-the-voice-as-kelly-clarkson-sends-two-singers-to-the-season-30-finale.htm",
-      "summary": "Brianna Cameron Eliminated on ‘The Voice’ as Kelly Clarkson Sends Two Singers to the Season 30 Finale",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-08T06:15:04Z",
-      "first_seen": "2026-12-08T15:11:03Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/31908/the-voice.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "511b9d3abdf8470a",
-      "title": "Mike Todd’s Transformation Church Pledges $250,000 to Help Keep LA Dream Center Open",
-      "link": "https://www.jubileecast.com/articles/41672/20261208/mike-todd-s-transformation-church-pledges-250-000-to-help-keep-la-dream-center-open.htm",
-      "summary": "Mike Todd’s Transformation Church Pledges $250,000 to Help Keep LA Dream Center Open",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-08T06:11:23Z",
-      "first_seen": "2026-12-08T15:11:03Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32718/mike-todd.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "f03e2fd3b85d9abe",
-      "title": "Druski Reveals How Marvin Sapp’s $40,000 Offering Appeal Inspired Netflix’s ‘Collect & Praise’",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUi1qQWVENFdORE4tU05PQU5hYWYwSkRsSzM0YTJoN2ZPakFMMVM2S1VaTHpnbmVfN3gzOHp2dl9mNVZ4N3BMN29TV1FzREt0VVBSbEZMWDR0bGdPUXV6SGFhZ0d3bGxNOWdZWnM0X0w2SGxUNkJWWUQ2M2xtNy11eGdleVBjSk9aYjhOTDZPNnhLQ0lRZ0w2UldNbkJvVkJFMFhVOVBnUTl0ck1aWTFPck9CbzlFUDhBM3drMXRtajZLczRMSUlKT1BPaENSMllaUzlKN0RDb1UzbERWYnc?oc=5",
-      "summary": "Druski Reveals How Marvin Sapp’s $40,000 Offering Appeal Inspired Netflix’s ‘Collect & Praise’ JubileeCast",
-      "outlet": "JubileeCast",
-      "outlet_url": "https://www.jubileecast.com",
-      "source_feed": "Google News: Marvin Sapp",
-      "tier": 1,
-      "category": "artist",
-      "published": "2026-12-08T06:08:00Z",
-      "first_seen": "2026-12-08T15:11:03Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32780/druski.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "52ff0b2109dda063",
-      "title": "Dallas Jenkins Says ‘The Chosen’ Season 6, Episode 6 Would Be Rated R in Theaters, Urges Parents to Watch First",
-      "link": "https://www.jubileecast.com/articles/41670/20261208/dallas-jenkins-urges-parents-to-preview-the-chosen-season-6-episode-6-for-its-graphic-portrayal-of-jesus-scourging.htm",
-      "summary": "Dallas Jenkins Urges Parents to Preview ‘The Chosen’ Season 6, Episode 6 for Its Graphic Portrayal of Jesus’ Scourging",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-08T06:04:45Z",
-      "first_seen": "2026-12-08T15:11:03Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/27886/dallas-jenkins.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "804388981b8c5c33",
-      "title": "Mariah Carey to Sing Super Bowl National Anthem Again After 25 Years, With Jay-Z Headlining Halftime",
-      "link": "https://www.jubileecast.com/articles/41669/20261208/mariah-carey-to-sing-super-bowl-national-anthem-again-after-25-years-with-jay-z-headlining-halftime.htm",
-      "summary": "Mariah Carey to Sing Super Bowl National Anthem Again After 25 Years, With Jay-Z Headlining Halftime",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-08T06:00:52Z",
-      "first_seen": "2026-12-08T15:11:03Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32229/mariah-carey.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "04b270956b0aa1bd",
-      "title": "Daniel Whyte III calls for the shutting down of Promise Keepers, as it has been wrong-headed and a Farce since its beginning, in light of Shane Winnings’ shocking resignation over pornography and adultery",
-      "link": "https://blackchristiannews.com/daniel-whyte-iii-calls-for-the-shutting-down-of-promise-keepers-as-it-has-been-wrong-headed-and-a-farce-since-its-beginning-in-light-of-shane-winnings-shocking-resignation-over-pornography-and-adu/?utm_source=rss&utm_medium=rss&utm_campaign=daniel-whyte-iii-calls-for-the-shutting-down-of-promise-keepers-as-it-has-been-wrong-headed-and-a-farce-since-its-beginning-in-light-of-shane-winnings-shocking-resignation-over-pornography-and-adu",
-      "summary": "(BCNN1) — Shane Winnings, the chairman and CEO of the men’s ministry Promise Keepers, has stepped down from the ministry, The post Daniel Whyte III calls for the shutting down of Promise Keepers, as it has been wrong-headed and a Farce since its beginning, in…",
-      "outlet": "Black Christian News Network",
-      "outlet_url": "",
-      "source_feed": "Black Christian News Network",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-08T05:29:52Z",
-      "first_seen": "2026-12-08T15:11:03Z",
-      "image": {
-        "url": "https://blackchristiannews.com/wp-content/uploads/2026/12/Shane-Winnings.jpeg",
-        "via": "og:image"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "09179d2f94a9ae20",
-      "title": "Kirk Franklin Releases New Holiday Single 'A Better Christmas'",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUEN3RlJBVG83Z21VSGJDdVRlczN4MEtrNnlpQ2tCVEdQVzMyNUVTTXlVT1pfTGduUTN6RURoQ3hHcjdkUVlLdGp4aEI3NG9IWmZaRTlJaklNSVNVUXNBaE1aNEJSaF9qVFZrRktxUGpqcXpvVG5fcUxqRGV1Sm16WVVOYllzVmhHNmFfa3hlOThkSkhkOEwwUnYtQ1ItMEotT1E?oc=5",
-      "summary": "Kirk Franklin Releases New Holiday Single 'A Better Christmas' GodTube.com",
-      "outlet": "GodTube.com",
-      "outlet_url": "https://www.godtube.com",
-      "source_feed": "Google News: Kirk Franklin",
-      "tier": 1,
-      "category": "artist",
-      "published": "2026-12-08T05:18:39Z",
-      "first_seen": "2026-12-12T23:55:31Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-12T23:55:31Z"
     }
   ]
 }
