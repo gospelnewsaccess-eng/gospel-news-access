@@ -94,7 +94,11 @@
     "data/originals.json"
    ],
    "out_web": "assets/img/pope-leo-guadalupe-gna-photo-web.jpg",
-   "web_focus_y": 0.25
+   "web_focus_y": 0.25,
+   "commons_file": "Pope Leo XIV 2.jpg",
+   "web_done": true,
+   "done": true,
+   "credit": "Edgar Beltrán / The Pillar, CC BY-SA 4.0"
   }
  ]
 }
