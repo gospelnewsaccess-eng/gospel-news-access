@@ -132,6 +132,20 @@
    "web_done": true,
    "done": true,
    "credit": "Edgar Beltrán / The Pillar, CC BY-SA 4.0"
+  },
+  {
+   "commons_search": "worship concert crowd",
+   "out": "assets/img/ai-christian-chart-gna-photo-card.jpg",
+   "brand": "Gospel News Access",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "kicker": "Music · AI Alarm",
+   "headline": "9 of top 10 iTunes Christian songs are AI, singer warns",
+   "domain": "gospelnewsaccess.com",
+   "focus_y": 0.35,
+   "pages": [],
+   "out_web": "assets/img/ai-christian-chart-gna-photo-web.jpg",
+   "web_focus_y": 0.35
   }
  ]
 }
