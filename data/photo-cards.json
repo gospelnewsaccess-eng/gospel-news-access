@@ -101,7 +101,7 @@
    "credit": "Edgar Beltrán / The Pillar, CC BY-SA 4.0"
   },
   {
-   "commons_file": "LAPD_Dodge_Charger_Police_Package.jpg",
+   "commons_file": "LAPD_Police_Car.jpg",
    "out": "assets/img/no-more-victims-photo-card.jpg",
    "brand": "Gospel News Access",
    "accent": "#E3B341",
@@ -111,8 +111,8 @@
    "domain": "gospelnewsaccess.com",
    "focus_y": 0.5,
    "pages": [],
-   "done": true,
-   "credit": "Akino601, CC BY-SA 4.0"
+   "done": false,
+   "credit": null
   }
  ]
 }
