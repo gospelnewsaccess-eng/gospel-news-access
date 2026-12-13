@@ -1328,10 +1328,11 @@
     "Sources: OSV News (via The Catholic Sun and The Catholic Telegraph) and EWTN News (from ACI Stampa). Written independently by Gospel News Access in our own words."
    ],
    "corrections": [],
-   "status": "draft",
+   "status": "published",
    "photo_licence": "Wikimedia Commons, free licence",
    "feature": true,
-   "social_image": "assets/img/pope-leo-guadalupe-gna-photo-card.jpg"
+   "social_image": "assets/img/pope-leo-guadalupe-gna-photo-card.jpg",
+   "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)"
   }
  ]
 }
