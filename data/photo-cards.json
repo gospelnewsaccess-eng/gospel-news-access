@@ -79,6 +79,22 @@
    "web_done": true,
    "done": true,
    "credit": "Rhododendrites, CC BY-SA 4.0"
+  },
+  {
+   "commons_search": "Pope Leo XIV",
+   "out": "assets/img/pope-leo-guadalupe-gna-photo-card.jpg",
+   "brand": "Gospel News Access",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "kicker": "Faith · Our Lady of Guadalupe",
+   "headline": "Pope Leo honors Guadalupe: ‘The mission needs each one of us’",
+   "domain": "gospelnewsaccess.com",
+   "focus_y": 0.25,
+   "pages": [
+    "data/originals.json"
+   ],
+   "out_web": "assets/img/pope-leo-guadalupe-gna-photo-web.jpg",
+   "web_focus_y": 0.25
   }
  ]
 }
