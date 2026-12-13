@@ -163,7 +163,11 @@
    "focus_y": 0.2,
    "pages": [],
    "out_web": "assets/img/castronovo-gna-photo-web.jpg",
-   "web_focus_y": 0.25
+   "web_focus_y": 0.25,
+   "commons_file": "Journey band.JPG",
+   "web_done": true,
+   "done": true,
+   "credit": "Matt Becker, CC BY 3.0"
   }
  ]
 }
