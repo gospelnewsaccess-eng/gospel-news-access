@@ -186,6 +186,20 @@
    "web_done": true,
    "done": true,
    "credit": "Gerald England, CC BY-SA 2.0"
+  },
+  {
+   "commons_file": "Carrie Underwood (48916399782).jpg",
+   "out": "assets/img/underwood-church-gna-photo-card.jpg",
+   "out_web": "assets/img/underwood-church-gna-photo-web.jpg",
+   "brand": "Gospel News Access",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "kicker": "Faith · Worship",
+   "headline": "Carrie Underwood surprises her church with a Christmas solo",
+   "domain": "gospelnewsaccess.com",
+   "focus_y": 0.4,
+   "web_focus_y": 0.4,
+   "pages": []
   }
  ]
 }
