@@ -203,6 +203,21 @@
    "web_done": true,
    "done": true,
    "credit": "jenniferlinneaphotography from Denver, CO, USA, CC BY 2.0"
+  },
+  {
+   "commons_file": "Kurt Carr Ministering At the Fountain of Praise In Houston, TX.png",
+   "out": "assets/img/kurt-carr-gna-photo-card.jpg",
+   "out_web": "assets/img/kurt-carr-gna-photo-web.jpg",
+   "brand": "Gospel News Access",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "kicker": "Gospel · New Music",
+   "headline": "Kurt Carr signs for his first album in 5 years",
+   "domain": "gospelnewsaccess.com",
+   "focus_x": 0.52,
+   "focus_y": 0.5,
+   "web_focus_y": 0.5,
+   "pages": []
   }
  ]
 }
