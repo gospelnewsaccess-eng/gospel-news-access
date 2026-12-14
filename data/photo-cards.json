@@ -182,7 +182,10 @@
    "domain": "gospelnewsaccess.com",
    "focus_y": 0.4,
    "web_focus_y": 0.4,
-   "pages": []
+   "pages": [],
+   "web_done": true,
+   "done": true,
+   "credit": "Gerald England, CC BY-SA 2.0"
   }
  ]
 }
