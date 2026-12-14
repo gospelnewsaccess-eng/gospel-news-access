@@ -217,7 +217,10 @@
    "focus_x": 0.52,
    "focus_y": 0.5,
    "web_focus_y": 0.5,
-   "pages": []
+   "pages": [],
+   "web_done": true,
+   "done": true,
+   "credit": "Ethanant, CC BY-SA 4.0"
   }
  ]
 }
