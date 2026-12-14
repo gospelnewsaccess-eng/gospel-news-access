@@ -5,6 +5,10 @@
      deliberately never listed here. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url><loc>https://gospelnewsaccess.com/story/carrie-underwood-surprise-solo-rolling-hills-church-manger-to-the-cross.html</loc>
+    <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
+    <news:publication_date>2026-12-14T19:55:00Z</news:publication_date>
+    <news:title>Carrie Underwood Surprises Her Tennessee Church With ‘The Manger to the Cross,’ and Chris Tomlin Says He Was ‘Blown Away’</news:title></news:news></url>
   <url><loc>https://gospelnewsaccess.com/story/revelation-ministry-tenor-thomas-mccalmont-dies-ballymena-crash.html</loc>
     <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
     <news:publication_date>2026-12-14T13:54:00Z</news:publication_date>
@@ -33,8 +37,4 @@
     <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
     <news:publication_date>2026-12-12T20:30:00Z</news:publication_date>
     <news:title>‘Zero A.D.’ Takes No. 1 at the Box Office, and Its Cast Carries Echoes of ‘The Passion of the Christ’</news:title></news:news></url>
-  <url><loc>https://gospelnewsaccess.com/story/kirk-franklin-a-better-christmas-rockefeller-center.html</loc>
-    <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
-    <news:publication_date>2026-12-12T19:30:00Z</news:publication_date>
-    <news:title>Kirk Franklin Releases ‘A Better Christmas’ and Sings It Live for the First Time at Rockefeller Center</news:title></news:news></url>
 </urlset>
