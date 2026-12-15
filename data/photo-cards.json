@@ -234,7 +234,10 @@
    "domain": "gospelnewsaccess.com",
    "focus_y": 0.35,
    "web_focus_y": 0.5,
-   "pages": []
+   "pages": [],
+   "web_done": true,
+   "done": true,
+   "credit": "Greater Ukraine, CC0"
   }
  ]
 }
