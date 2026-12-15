@@ -251,7 +251,10 @@
    "domain": "gospelnewsaccess.com",
    "focus_y": 0.3,
    "web_focus_y": 0.5,
-   "pages": []
+   "pages": [],
+   "web_done": true,
+   "done": true,
+   "credit": "Pfc. Henry Benson, Public domain"
   }
  ]
 }
