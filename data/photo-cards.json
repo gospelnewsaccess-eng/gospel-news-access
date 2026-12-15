@@ -268,7 +268,10 @@
    "domain": "gospelnewsaccess.com",
    "focus_y": 0.3,
    "web_focus_y": 0.3,
-   "pages": []
+   "pages": [],
+   "web_done": true,
+   "done": true,
+   "credit": "Montclair Film, CC BY 2.0"
   }
  ]
 }
