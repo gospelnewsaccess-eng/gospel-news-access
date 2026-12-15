@@ -272,6 +272,20 @@
    "web_done": true,
    "done": true,
    "credit": "Montclair Film, CC BY 2.0"
+  },
+  {
+   "commons_file": "Atlanta skyline from Jackson Street Bridge 2020.jpg",
+   "out": "assets/img/william-murphy-gna-photo-card.jpg",
+   "out_web": "assets/img/william-murphy-gna-photo-web.jpg",
+   "brand": "Gospel News Access",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "kicker": "Church · Atlanta",
+   "headline": "Bishop William Murphy sorry for $20K ask",
+   "focus_y": 0.5,
+   "web_focus_y": 0.5,
+   "pages": []
   }
  ]
 }
