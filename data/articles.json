@@ -1,8 +1,414 @@
 {
-  "generated_at": "2026-12-15T10:42:26Z",
+  "generated_at": "2026-12-15T13:51:47Z",
   "story_count": 600,
-  "with_photo": 440,
+  "with_photo": 439,
   "items": [
+    {
+      "id": "061e6c2818da166d",
+      "title": "Pope Leo XIV praises musicians at Vatican Christmas concert",
+      "link": "https://www.ewtnnews.com/vatican/pope-leo-xiv-praises-santa-cecilia-musicians-at-vatican-christmas-concert",
+      "summary": "The pontiff reflected on silence and \"the quiet of the heart\" as essential antidotes to modern conflict.",
+      "outlet": "Catholic News Agency",
+      "outlet_url": "",
+      "source_feed": "Catholic News Agency",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-15T13:45:20Z",
+      "first_seen": "2026-12-15T13:51:47Z",
+      "image": {
+        "url": "https://cdn.ewtn.com/v1/706e3b02-434d-41ba-9089-3bd9a68c11b2?f=auto",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "37db1c020cc113de",
+      "title": "The six-time Grammy Award winner said she is retiring from live performances after 66 years on stage.",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTGlNd25xb1hTcjRqUVJObThEWGdacmpDOWF1clhRVS1ndTh2R2FNWXRTcTFVbVljNllmNVpoRDRxQmVSMVVmNVNOVUhycjNHS1ozZWZJc25kMWV5dVVKTTVEekQ5UWtyX3YtbXFiYTlVdlNjOXFFVGZyeUl2OGtuQ2J1NHRHcXpLQmEwaW8wRDl2MEZkMDBXSW5MRnpVN29rY0NHQVFHejBNV2pjeXhEazJUVTRVZk5SeFJaUGUxLUVfdGNBNHgyQjNNYVJLNDNyeHN3NUFaR3BqRm8?oc=5",
+      "summary": "The six-time Grammy Award winner said she is retiring from live performances after 66 years on stage. Facebook",
+      "outlet": "Facebook",
+      "outlet_url": "https://www.facebook.com",
+      "source_feed": "Google News: gospel music",
+      "tier": 1,
+      "category": "gospel",
+      "published": "2026-12-15T13:34:27Z",
+      "first_seen": "2026-12-15T13:51:47Z",
+      "image": null,
+      "breaking": true,
+      "breaking_expires_at": "2026-12-16T01:51:47Z",
+      "image_tried": "2026-12-15T13:51:47Z"
+    },
+    {
+      "id": "20d9ad4fa4c6d0b7",
+      "title": "Whose Values Should Shape AI? Doha Debates Releases Town Hall on Faith and Artificial Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPWTl0REdhTWVHWUJjSkYyMFV2MEQyNXhWZHRZX1lMeVVRbHA1eFRISWpRZmRJMUNSTXpITngxM1ZTUDcwT3k1M1FrbjFFNTJNTlpxRUJ4UEFsdDdXN2dLQ2dtZFp4NHpKc1ZHTEpKdVQwdkJCanNwVVk5X0p0dldRTVhNanprUlFILTlKVE1qc1hidWJuMjl4azJOa2dIa2RxQ2ZzSmtQZTVRcVROUVlNLS1NdzdpUUtnOHJ5SHBEWktSZUJOM1ZpNXR5M1RxNmNuQXc2RUdtSnBkRkhGZFFpdUZSNkxyY1ItN2w3VndIbjZWRFVFbEZyb3hTdzJralVHbUJhU3ZLZ0FfMEVwakFHSkZBTng5SzNZVFlzbnY3UkllQXdBRUlr?oc=5",
+      "summary": "Whose Values Should Shape AI? Doha Debates Releases Town Hall on Faith and Artificial Intelligence The Joplin Globe",
+      "outlet": "The Joplin Globe",
+      "outlet_url": "https://www.joplinglobe.com",
+      "source_feed": "Google News: faith and AI",
+      "tier": 1,
+      "category": "tech",
+      "published": "2026-12-15T13:31:11Z",
+      "first_seen": "2026-12-15T13:51:47Z",
+      "image": null,
+      "breaking": true,
+      "breaking_expires_at": "2026-12-16T01:51:47Z",
+      "image_tried": "2026-12-15T13:51:47Z"
+    },
+    {
+      "id": "4dadff8718cc6e4f",
+      "title": "The alGODrithm Charter and Framework — Daniel Whyte III",
+      "link": "https://blackchristiannews.com/algodrithm-charter-and-framework-daniel-whyte-iii/?utm_source=rss&utm_medium=rss&utm_campaign=algodrithm-charter-and-framework-daniel-whyte-iii",
+      "summary": "A Bible-based AI governance framework built on the Ten Commandments — plus a proposal for an American AI Consortium. By Daniel Whyte III, author of over 100 books. E-book $9.99. The post The alGODrithm Charter and Framework — Daniel Whyte III appeared first…",
+      "outlet": "Black Christian News Network",
+      "outlet_url": "",
+      "source_feed": "Black Christian News Network",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-15T13:21:02Z",
+      "first_seen": "2026-12-15T13:51:47Z",
+      "image": {
+        "url": "https://blackchristiannews.com/wp-content/uploads/2026/12/the-algodrithm-cover.jpg",
+        "via": "content:encoded"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "7ace2253015cc967",
+      "title": "Avengers: Doomsday Release Dates by Country, Runtime and Why the Russos Are Begging Fans for Silence",
+      "link": "https://www.jubileecast.com/articles/41901/20261215/when-does-avengers-doomsday-come-out-release-dates-by-country-runtime-russo-spoiler-request.htm",
+      "summary": "Avengers: Doomsday Release Dates by Country, Runtime and Why the Russos Are Begging Fans for Silence",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-15T12:50:28Z",
+      "first_seen": "2026-12-15T13:51:47Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32798/avengers-doomsday.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "3eb2d2ed1dfb8790",
+      "title": "Michael Shannon, Jonathan Levine on the heart of ‘Mr. Irrelevant’",
+      "link": "https://www.christianpost.com/video/michael-shannon-jonathan-levine-on-the-heart-of-mr-irrelevant.html",
+      "summary": "Director Jonathan Levine and actor Michael Shannon discuss bringing the remarkable true story of New York Giants running back John Tuggle to the big screen in “Mr. Irrelevant,” exploring how his resilience, generosity and unwavering optimism left an impact…",
+      "outlet": "The Christian Post",
+      "outlet_url": "",
+      "source_feed": "The Christian Post",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-15T12:45:45Z",
+      "first_seen": "2026-12-15T13:51:47Z",
+      "image": {
+        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273120_w_550_372.jpg?v=20261215074556",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "0b7667ca1eec304b",
+      "title": "English village launches restoration fund after fire guts 13th-century church: 'This loss is felt keenly'",
+      "link": "https://www.christianpost.com/news/english-village-launches-fund-after-fire-guts-historic-church.html",
+      "summary": "A small English village outside Oxford has launched a fund to restore its 13th-century church after it went up in flames over the weekend.",
+      "outlet": "The Christian Post",
+      "outlet_url": "",
+      "source_feed": "The Christian Post",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-15T12:32:59Z",
+      "first_seen": "2026-12-15T13:51:47Z",
+      "image": {
+        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273119_w_550_309.jpg?v=20261215073422",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "b7fb7dab1cc95452",
+      "title": "JC Chasez Surprises \"The Voice\" Fans With NSYNC's \"Merry Christmas, Happy Holidays\" at the Season 30 Finale",
+      "link": "https://www.jubileecast.com/articles/41900/20261215/jc-chasez-the-voice-finale-nsync-merry-christmas-happy-holidays.htm",
+      "summary": "JC Chasez Surprises \"The Voice\" Fans With NSYNC's \"Merry Christmas, Happy Holidays\" at the Season 30 Finale",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-15T12:23:54Z",
+      "first_seen": "2026-12-15T13:51:47Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33067/jc-chasez.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "103659072a99c830",
+      "title": "How to Clear a Sample: Lessons From the Gotye & Doechii Lawsuit",
+      "link": "https://rapzilla.com/2026-12-how-to-clear-a-sample-gotye-doechii-lawsuit/",
+      "summary": "Back in February, Doechii stood backstage at the GRAMMYs and thanked Gotye for clearing the sample on “Anxiety.” On Friday, Gotye sued her and said he never did. The Australian singer is asking for at least $10 million, and the whole mess is a free…",
+      "outlet": "Rapzilla",
+      "outlet_url": "",
+      "source_feed": "Rapzilla",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-15T12:12:21Z",
+      "first_seen": "2026-12-15T13:51:47Z",
+      "image": {
+        "url": "https://cdn.rapzilla.com/wp-content/uploads/2026/12/15071202/Header-1000x600-1.jpg",
+        "via": "og:image"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "3bb1964b57e424b0",
+      "title": "Did plantation preaching leave a lasting mark on the Black church? - The Atlanta Journal-Constitution",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObDdma0YyOFlpVTNpRkk0MGFlUENVUmphQlNBWXlFMVJkQURyanpWQUhYMmF5TXZPRjQza0xlM1BHNG9xaGRzaFEzTlN3RUJDeTlMTGN0Q19sLUVHRTN2RXpfTm5VWlBsMzczMC1LOGNVcWd4TmhWd09uM2dHWWZYVW1VOGRWUVlmS0NnY3FZbHpXV3VKVmNtN25EXzBaQUVOdV9NT0Fscl8?oc=5",
+      "summary": "Did plantation preaching leave a lasting mark on the Black church? The Atlanta Journal-Constitution",
+      "outlet": "The Atlanta Journal-Constitution",
+      "outlet_url": "https://www.ajc.com",
+      "source_feed": "Google News: Black church",
+      "tier": 1,
+      "category": "church",
+      "published": "2026-12-15T12:06:40Z",
+      "first_seen": "2026-12-15T13:51:47Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-15T13:51:47Z"
+    },
+    {
+      "id": "db0b9c1ceaa780de",
+      "title": "7 faith-filled Christmas movies, specials to watch this holiday season",
+      "link": "https://www.christianpost.com/news/7-faith-filled-christmas-movies-and-specials-to-watch.html",
+      "summary": "From biblical epics exploring the birth of Jesus Christ to heartwarming stories of redemption, forgiveness and the transformative power of faith, here are seven Christmas movies and specials to watch this holiday season.",
+      "outlet": "The Christian Post",
+      "outlet_url": "",
+      "source_feed": "The Christian Post",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-15T11:58:20Z",
+      "first_seen": "2026-12-15T13:51:47Z",
+      "image": {
+        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/29/272927_w_550_384.jpg?v=20261215065849",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "db3d9fbe66e3ed93",
+      "title": "Are NSYNC and Justin Timberlake Feuding? Joey Fatone Responds to Rift Reports After the Apple TV Docuseries",
+      "link": "https://www.jubileecast.com/articles/41899/20261215/nsync-justin-timberlake-rift-joey-fatone-responds-apple-tv-docuseries.htm",
+      "summary": "Are NSYNC and Justin Timberlake Feuding? Joey Fatone Responds to Rift Reports After the Apple TV Docuseries",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-15T11:57:43Z",
+      "first_seen": "2026-12-15T13:51:47Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33066/nsync.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "befca70f937a25a1",
+      "title": "Is NF Really on the ‘Beyond the Spider-Verse’ Soundtrack?",
+      "link": "https://rapzilla.com/2026-12-nf-spider-verse-soundtrack-viral-post/",
+      "summary": "NF isn’t on the Beyond the Spider-Verse soundtrack, no matter what your Facebook feed says. A viral post claims Metro Boomin dropped out of the project and that NF, Logic, Eminem, Dax, Hopsin, Joyner Lucas, Jelly Roll, Tom MacDonald, and AJR are in. However…",
+      "outlet": "Rapzilla",
+      "outlet_url": "",
+      "source_feed": "Rapzilla",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-15T11:20:07Z",
+      "first_seen": "2026-12-15T13:51:47Z",
+      "image": {
+        "url": "https://cdn.rapzilla.com/wp-content/uploads/2026/12/15061919/NF-Spider-Verse-header-1000x600-1.jpg",
+        "via": "og:image"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "e8d0b6c0dfa7dad0",
+      "title": "Baltimore and the architecture of Black collective life",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZGxsQUxOXzVqbFZDbnZyTElvNGlzUVF1dVFGOEdteEJhVW1Ud0RXRjRHRWc0c0xCVHhEc0oxMWd3R1hvZzlXRWRCQWxQZHFPSFZMOW41bkxEaE1UcGp0bjl4Z1JLVE1XVkJXS292R1I5S0pSUjNJUEt6aGpJWTk1NHZhMlNTOTZFY01rdlRzdDU?oc=5",
+      "summary": "Baltimore and the architecture of Black collective life Nonprofit Quarterly",
+      "outlet": "Nonprofit Quarterly",
+      "outlet_url": "https://nonprofitquarterly.org",
+      "source_feed": "Google News: Black church",
+      "tier": 1,
+      "category": "church",
+      "published": "2026-12-15T11:19:11Z",
+      "first_seen": "2026-12-15T13:51:47Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-15T13:51:47Z"
+    },
+    {
+      "id": "2a205003ae73ca18",
+      "title": "\"I Play Rocky\" Leaves Some Theaters as Digital Release Arrives: Here's How to Watch at Home",
+      "link": "https://www.jubileecast.com/articles/41898/20261215/was-i-play-rocky-pulled-from-theaters-digital-release-dec-15.htm",
+      "summary": "\"I Play Rocky\" Leaves Some Theaters as Digital Release Arrives: Here's How to Watch at Home",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-15T11:07:30Z",
+      "first_seen": "2026-12-15T13:51:47Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32489/i-play-rocky.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "f093d897570d1ed7",
+      "title": "What happens when the ‘Korean’ in K-pop turns to ‘Kingdom’?",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZmN3TnQ4ekxaMG85ZG9nUkdiblV4S1hLX25xRWYwR3p4YTNNbUc4dDdnWWhHNGl6Um53VlZGRExxV1dTMUlLVkNLUGY0THdLaDJndzZFdXlaT2llMlNRR0tVMTZjRkhWaktJSktybUdEZC16aTJtYnlISFU2WXF2aQ?oc=5",
+      "summary": "What happens when the ‘Korean’ in K-pop turns to ‘Kingdom’? Rapzilla",
+      "outlet": "Rapzilla",
+      "outlet_url": "https://rapzilla.com",
+      "source_feed": "Google News: gospel music",
+      "tier": 1,
+      "category": "gospel",
+      "published": "2026-12-15T11:05:46Z",
+      "first_seen": "2026-12-15T13:51:47Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-15T13:51:47Z"
+    },
+    {
+      "id": "6ae2e99cc0492cf5",
+      "title": "PEtER: What Happens When the ‘Korean’ in K-Pop Turns to ‘Kingdom’?",
+      "link": "https://rapzilla.com/2026-12-peter-what-happens-korean-k-pop-turns-kingdom/",
+      "summary": "If you didn’t know, Mr. International has had his finger on the pulse of Korean Pop (K-pop) since roughly 1999, before it was cool in America. As I grew up and became stronger in the faith, the lyrics became less appealing. I only followed a few artists. With…",
+      "outlet": "Rapzilla",
+      "outlet_url": "",
+      "source_feed": "Rapzilla",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-15T11:05:46Z",
+      "first_seen": "2026-12-15T13:51:47Z",
+      "image": {
+        "url": "https://cdn.rapzilla.com/wp-content/uploads/2026/12/15055848/%E2%9D%A4%EF%B8%8F-%F0%9F%93%B8-%E2%9D%A4-%EF%B8%8F%EA%B8%B0%EB%8F%85%EA%B5%90-%ED%81%AC%EB%A6%AC%EC%8A%A4%EC%B2%9C-%ED%94%84%EB%A1%9C%ED%95%84-%EB%AA%A8%EB%8D%B8-%ED%8B%B0%ED%9E%88%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4-e1797332647561.jpg",
+        "via": "og:image"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "6c2cdd53b69de239",
+      "title": "Is \"Avengers: Doomsday\" Family-Friendly? PG-13 for \"Bloody Images,\" Violence and Language: What Christian Parents Should Know",
+      "link": "https://www.jubileecast.com/articles/41897/20261215/is-avengers-doomsday-family-friendly-pg-13-bloody-images-christian-parents.htm",
+      "summary": "Is \"Avengers: Doomsday\" Family-Friendly? PG-13 for \"Bloody Images,\" Violence and Language: What Christian Parents Should Know",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-15T11:01:56Z",
+      "first_seen": "2026-12-15T13:51:47Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32707/avengers-doomsday.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "a3f0fb345db91a13",
+      "title": "Pope’s World Peace Day Message: Politics must disarm technology to serve peace",
+      "link": "https://www.vaticannews.va/en/pope/news/2026-12/peace-message-politics-must-disarm-technology-to-serve-peace.html",
+      "summary": "In his Message for the 60th World Day of Peace, Pope Leo XIV warns that the military use of artificial intelligence could allow it to “make decisions in our place,” and calls on governments and civil society to “guide technological development in good time”…",
+      "outlet": "Vatican News",
+      "outlet_url": "",
+      "source_feed": "Vatican News",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-15T11:01:00Z",
+      "first_seen": "2026-12-15T13:51:47Z",
+      "image": {
+        "url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/10/28/2026-10-28-udienza-generale/1793183415843.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "8951355115c0210c",
+      "title": "When Doubt Strikes, Eat, Sleep and Pray",
+      "link": "https://www.christianitytoday.com/2026/12/when-doubt-strikes-eat-sleep-and-pray/",
+      "summary": "Often, when I’m desperate for answers, I’m really looking for control. I don’t really want “the truth”; I want to soothe my anxiety. It’s like when I’m lying awake at 3 a.m. Googling “red splotches on my finger am I dying????” I want it to either say, “No…",
+      "outlet": "Christianity Today",
+      "outlet_url": "",
+      "source_feed": "Christianity Today",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-15T11:00:00Z",
+      "first_seen": "2026-12-15T13:51:47Z",
+      "image": {
+        "url": "https://www.christianitytoday.com/wp-content/uploads/2026/12/room-for-doubt-excerpt-dark-green.jpg?resize=1200,628",
+        "via": "og:image"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "d4af48f4e7cc15c0",
+      "title": "As ‘It’s a Wonderful Life’ turns 80, Hallow reflects on what makes a life wonderful",
+      "link": "https://www.ewtnnews.com/world/us/as-it-s-a-wonderful-life-turns-80-hallow-reflects-on-what-makes-a-life-wonderful",
+      "summary": "As “It’s a Wonderful Life” turns 80, Hallow’s Advent Pray25 challenge revisits the Christmas classic and invites participants to discover how faith, gratitude, and God’s presence give life meaning.",
+      "outlet": "Catholic News Agency",
+      "outlet_url": "",
+      "source_feed": "Catholic News Agency",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-15T11:00:00Z",
+      "first_seen": "2026-12-15T13:51:47Z",
+      "image": {
+        "url": "https://cdn.ewtn.com/v1/e6eb7e31-f503-414c-861d-dfdd366c8f1c?f=auto",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "c7a22b4435d7fc02",
+      "title": "Innovative flood prevention technology to protect Flint Church",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQb0lGUjZBNXRsX2FJRWtXbUtvcVoyV1R5TGVSZHRkZWo1UGFYRTFVQ2w1WVlhVzVzNnhKUFlDMlk3ZVhYa2hnT2tBdk1nOVhLQnpidUhfbU1GT21aT25IV1pGMHRUenpMenFGb2pReDdkY3NDSTZucEFERy1tcVVDWnRhRFdKcVZZdU8xMUNrSzJYeS1tQ0d2bFp3SQ?oc=5",
+      "summary": "Innovative flood prevention technology to protect Flint Church Wrexham and Flintshire News, Sport, Events | The Leader",
+      "outlet": "Wrexham and Flintshire News, Sport, Events | The Leader",
+      "outlet_url": "https://www.leaderlive.co.uk",
+      "source_feed": "Google News: church technology",
+      "tier": 1,
+      "category": "tech",
+      "published": "2026-12-15T10:59:31Z",
+      "first_seen": "2026-12-15T13:51:47Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-15T13:51:47Z"
+    },
     {
       "id": "7d74dad7e911be86",
       "title": "Pastor William Murphy III of the dRream Center Church of Atlanta apologizes after viral video shows him asking congregants for $20K",
@@ -18,6 +424,25 @@
       "image": {
         "url": "https://blackchristiannews.com/wp-content/uploads/2026/12/atlanta-skyline.jpg",
         "via": "og:image"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "93282a3dddce4321",
+      "title": "Mozambican Bishops demand end to conflict in Cabo Delgado",
+      "link": "https://www.vaticannews.va/en/church/news/2026-12/mozambique-bishops-appeal-cabo-delgado-violence.html",
+      "summary": "The Catholic Bishops of the Ecclesiastical Province of Nampula in Mozambique condemn the massacres of civilians in Cabo Delgado and call for an immediate end to the armed conflict, which has affected the region since 2017. Read all",
+      "outlet": "Vatican News",
+      "outlet_url": "",
+      "source_feed": "Vatican News",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-15T10:45:00Z",
+      "first_seen": "2026-12-15T13:51:47Z",
+      "image": {
+        "url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2022/10/04/19/1664905683596.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+        "via": "media:content"
       },
       "breaking": false,
       "breaking_expires_at": null
@@ -10657,433 +11082,6 @@
       },
       "breaking": false,
       "breaking_expires_at": null
-    },
-    {
-      "id": "b2991145b605fa62",
-      "title": "Half of young Americans see Israel as an 'enemy' amid war in Iran, poll finds",
-      "link": "https://www.christianpost.com/news/nearly-half-of-young-americans-see-israel-as-an-enemy-poll-finds.html",
-      "summary": "Nearly half of Americans under 30 now view Israel as an \"enemy\" rather than an ally, according to a new national survey released as the war in Iran continues to dominate headlines at home and abroad.",
-      "outlet": "The Christian Post",
-      "outlet_url": "",
-      "source_feed": "The Christian Post",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-10T05:04:13Z",
-      "first_seen": "2026-12-10T19:58:13Z",
-      "image": {
-        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273035_w_550_367_612_353.jpg?v=20261210001021",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "bcaa08652bb78535",
-      "title": "Is Jesus God?",
-      "link": "https://www.christianpost.com/voices/is-jesus-god.html",
-      "summary": "Is Jesus God? Scripture answers yes again and again, but Hebrews 1:1–4 puts it in especially clear terms. At its center is one verse: the Son is \"the radiance of the glory of God and the exact imprint of his nature.\"",
-      "outlet": "The Christian Post",
-      "outlet_url": "",
-      "source_feed": "The Christian Post",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-10T05:02:46Z",
-      "first_seen": "2026-12-10T19:58:13Z",
-      "image": {
-        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273058_w_550_367_676_314.jpg?v=20261209230022",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "c40d428fd63fd4ba",
-      "title": "Assisted suicide: Why aren't pro-lifers fighting it too?",
-      "link": "https://www.christianpost.com/voices/assisted-suicide-why-arent-pro-lifers-fighting-it-too.html",
-      "summary": "How have nations with deep Christian roots come to accept a practice that intentionally ends innocent human life?",
-      "outlet": "The Christian Post",
-      "outlet_url": "",
-      "source_feed": "The Christian Post",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-10T05:01:49Z",
-      "first_seen": "2026-12-10T19:58:13Z",
-      "image": {
-        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273060_w_550_374.jpg?v=20261209225718",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "7f138f8eb2784ae9",
-      "title": "Why is being a Christian so hard?",
-      "link": "https://www.christianpost.com/voices/why-is-being-a-christian-so-hard.html",
-      "summary": "Have you ever found yourself wondering, “I'm disappointed with God. Why is being a Christian so difficult?” If so, you're not alone.",
-      "outlet": "The Christian Post",
-      "outlet_url": "",
-      "source_feed": "The Christian Post",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-10T05:00:00Z",
-      "first_seen": "2026-12-10T19:58:13Z",
-      "image": {
-        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273056_w_550_367_535_162.jpg?v=20261209225621",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "2296c983d8ce4897",
-      "title": "Breaking! THE EVANGELICAL FILES: Southeastern Baptist Theological Seminary Board Chair, Carlos Goodrich, was Arrested and Charged with 5 felony sex charges involving a 14-year-old boy.",
-      "link": "https://blackchristiannews.com/breaking-the-evangelical-files-southeastern-baptist-theological-seminary-board-chair-carlos-goodrich-was-arrested-and-charged-with-5-felony-sex-charges-involving-a-14-year-old-boy/?utm_source=rss&utm_medium=rss&utm_campaign=breaking-the-evangelical-files-southeastern-baptist-theological-seminary-board-chair-carlos-goodrich-was-arrested-and-charged-with-5-felony-sex-charges-involving-a-14-year-old-boy",
-      "summary": "Daniel Whyte III, president of Gospel Light Society International, says that when he had the joy and privilege of meeting The post Breaking! THE EVANGELICAL FILES: Southeastern Baptist Theological Seminary Board Chair, Carlos Goodrich, was Arrested and…",
-      "outlet": "Black Christian News Network",
-      "outlet_url": "",
-      "source_feed": "Black Christian News Network",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-10T04:15:37Z",
-      "first_seen": "2026-12-10T19:58:13Z",
-      "image": {
-        "url": "https://blackchristiannews.com/wp-content/uploads/2026/12/image-3498b226.png",
-        "via": "og:image"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "896b4c75ab16d7dd",
-      "title": "Marvel Movies in Order Before \"Avengers: Doomsday\" Opens Dec. 18: What Christian Families Should Know About the Ratings",
-      "link": "https://www.jubileecast.com/articles/41731/20261209/marvel-movies-to-watch-before-avengers-doomsday-full-list-in-order.htm",
-      "summary": "Marvel Movies in Order Before \"Avengers: Doomsday\" Opens Dec. 18: What Christian Families Should Know About the Ratings",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-10T03:45:07Z",
-      "first_seen": "2026-12-10T04:22:31Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32709/avengers-doomsday.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "ddaf86bc5dde7d43",
-      "title": "Cardi B Responds After Jamaica Festival Organizer Files $10 Million Lawsuit: Both Sides of the Dispute",
-      "link": "https://www.jubileecast.com/articles/41730/20261209/cardi-b-sued-10-million-canceled-jamaica-concert-v12-group-bzr-wknd.htm",
-      "summary": "Cardi B Responds After Jamaica Festival Organizer Files $10 Million Lawsuit: Both Sides of the Dispute",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-10T03:36:39Z",
-      "first_seen": "2026-12-10T04:22:31Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32994/cardi-b.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "34c500c8ecc5aa5e",
-      "title": "Texas UMC Conference Asks Court to Declare Three Highland Park Methodist Properties Held in Trust for Denomination",
-      "link": "https://www.jubileecast.com/articles/41729/20261209/texas-umc-conference-asks-court-to-declare-three-highland-park-methodist-properties-held-in-trust-for-denomination.htm",
-      "summary": "Texas UMC Conference Asks Court to Declare Three Highland Park Methodist Properties Held in Trust for Denomination",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-10T03:26:12Z",
-      "first_seen": "2026-12-10T04:22:31Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32383/highland-park-united-methodist-church.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "40b149f7f28d62eb",
-      "title": "Church Unites Multi-Site Worship with Sennheiser Spectera",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRHlGYXJ4bHNnajRpZTFvUUp3ZWJZTldNWmFkYkFWeXBlZG8tZjRtMjl2eHhoT25kRDNmeFBRNVY0Q2o5c25yRXh5X185bFF2Ny0wQTV0b1Z2dnRFLXdBUmVFbEJUVC15QWxjV09vNFZialJTd1lBcVBSYTZGX0JMbGlmZ1lJeTBSU2xYZFBKUDFLclB0UUllMzFkSkQwWWRtNmRlSHBFc2hSNXc?oc=5",
-      "summary": "Church Unites Multi-Site Worship with Sennheiser Spectera Content + Technology",
-      "outlet": "Content + Technology",
-      "outlet_url": "https://content-technology.com",
-      "source_feed": "Google News: church technology",
-      "tier": 1,
-      "category": "tech",
-      "published": "2026-12-10T03:00:17Z",
-      "first_seen": "2026-12-10T04:22:31Z",
-      "image": null,
-      "breaking": true,
-      "breaking_expires_at": "2026-12-10T16:22:31Z",
-      "image_tried": "2026-12-13T08:02:19Z"
-    },
-    {
-      "id": "d45b97c2ac616ad6",
-      "title": "Watch or Listen: Philip Anthony Mitchell Cancelled by his own Alma Mater: When the Woke cancel the almost Woke — BCNN1’s Black Coffee #37, with Daniel Whyte III",
-      "link": "https://blackchristiannews.com/philip-anthony-mitchell-cancelled-by-his-own-alma-mater-when-the-woke-cancel-the-almost-woke-bcnn1s-black-coffee-37-with-daniel-whyte-iii/?utm_source=rss&utm_medium=rss&utm_campaign=philip-anthony-mitchell-cancelled-by-his-own-alma-mater-when-the-woke-cancel-the-almost-woke-bcnn1s-black-coffee-37-with-daniel-whyte-iii",
-      "summary": "BCNN1’s Black Coffee #37, with Daniel Whyte III — comments straight, with no sugar or cream. Pastor Whyte takes up The post Watch or Listen: Philip Anthony Mitchell Cancelled by his own Alma Mater: When the Woke cancel the almost Woke — BCNN1’s Black Coffee…",
-      "outlet": "Black Christian News Network",
-      "outlet_url": "",
-      "source_feed": "Black Christian News Network",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-10T02:40:41Z",
-      "first_seen": "2026-12-10T19:58:13Z",
-      "image": {
-        "url": "https://blackchristiannews.com/wp-content/uploads/2026/12/black-coffee-37-cover.jpg",
-        "via": "content:encoded"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "eeffb90792be537c",
-      "title": "George Michael’s 1988 Paris Concerts Hit U.S. Theaters December 11 in New \"Faith Tour\" Film",
-      "link": "https://www.jubileecast.com/articles/41728/20261209/george-michael-s-1988-paris-concerts-hit-u-s-theaters-december-11-in-new-faith-tour-film.htm",
-      "summary": "George Michael’s 1988 Paris Concerts Hit U.S. Theaters December 11 in \"New Faith Tour\" Film",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-10T01:34:28Z",
-      "first_seen": "2026-12-10T04:22:31Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/31645/george-michael.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "cb52698e81715475",
-      "title": "Sarah Kroger and Matt Maher bring ‘Adventide’ to St. Patrick’s Cathedral",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUjlVRXd3ZzFWZ1NNcS13cEdlTzAzd2lsb0pYZjVYWDFlanRudllhd0xkV0dXM3AyZWZ5b1QzVXlNQTcxTU9lUUhTcVk1UmtOMnZJblNmMTI0cW1hWVY4dkYyVjk3R3dydXI1ZTE3dGZ0R1VCaFhTY21wRVdjc3hjRDlZalZHbXluOF9EUXQ1dWYwUW1NN0pQQzV2eG54M0VxSEtwNlZST3N4OGxYLXAxQ3ZfSHVzR1U?oc=5",
-      "summary": "Sarah Kroger and Matt Maher bring ‘Adventide’ to St. Patrick’s Cathedral Catholic World Report",
-      "outlet": "Catholic World Report",
-      "outlet_url": "https://www.catholicworldreport.com",
-      "source_feed": "Google News: Christian music",
-      "tier": 1,
-      "category": "christian-music",
-      "published": "2026-12-10T01:08:38Z",
-      "first_seen": "2026-12-10T04:22:31Z",
-      "image": {
-        "url": "https://cdn1.ewtn.com/image/upload/48b9b4b8-f03c-4fa5-a44b-f42caca218c3",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "c68b1bfd0360dd36",
-      "title": "U.S. Supreme Court justices press lawyer over Ohio city’s threat to halt prayer gathering",
-      "link": "https://www.ewtnnews.com/world/us/supreme-court-justices-press-lawyer-over-city-threat-to-halt-prayer-gathering",
-      "summary": "The U.S. Supreme Court will determine whether a Jewish man can sue a city for allegedly halting a prayer gathering. America’s Catholic bishops have asked the court to rule in favor of a right to sue.",
-      "outlet": "Catholic News Agency",
-      "outlet_url": "",
-      "source_feed": "Catholic News Agency",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-09T23:37:22Z",
-      "first_seen": "2026-12-10T04:22:31Z",
-      "image": {
-        "url": "https://cdn1.ewtn.com/image/upload/images/size680/Outside_25_of_the_Supreme_Court_in_Washington_DC_during_the_courts_ruling_in_favor_of_legalizing_gay_marriage_on_June_26_2015_Credit_Addie_Mena_CNA_6_26_15",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "667c2f951d42b3c2",
-      "title": "Andy Mineo Responds to Fan Criticism Over Seattle and San Diego Shows With Forrest Frank",
-      "link": "https://www.jubileecast.com/articles/41727/20261209/andy-mineo-responds-to-fan-criticism-over-seattle-and-san-diego-shows-with-forrest-frank.htm",
-      "summary": "Andy Mineo Responds to Fan Criticism Over Seattle and San Diego Shows With Forrest Frank",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-09T23:12:10Z",
-      "first_seen": "2026-12-10T04:22:31Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/27302/andy-mineo.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "bb4546d4a34d05de",
-      "title": "Kirk Franklin Responds to Druski’s Megachurch Parody: “Let’s Stop Giving Him Content”",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcjZDbEFUSlh4Y2EteEVrN1RYaS10eW5ZV013OG1BU05Qbl9qcEhma0lCZXFpRC1KaWFsYnRIdDE3SERsWVVzMW1ZS0M5QUxxZUFQbXF3dWlJeE9iVHphZXZxQUd3Ny1VRWVldUVKRUxvN2dwYk15d3Q0Y2tTU1pGWXhfY3hFUVVWdVQ3dlpvZG4xdm96R1RuRXRUdm1tanA4SHVuSWUwa1FnQnV1SUNhUGVpNnlSVGUtUFByaTdTbmR1U0FGMDJJZ3ljNTF1WEY5LVZlVQ?oc=5",
-      "summary": "Kirk Franklin Responds to Druski’s Megachurch Parody: “Let’s Stop Giving Him Content” JubileeCast",
-      "outlet": "JubileeCast",
-      "outlet_url": "https://www.jubileecast.com",
-      "source_feed": "Google News: megachurch",
-      "tier": 1,
-      "category": "church",
-      "published": "2026-12-09T23:08:00Z",
-      "first_seen": "2026-12-10T04:22:31Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/28327/kirk-franklin.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "ac9b8d8efef25eb8",
-      "title": "German parliament votes for opt-out organ donation over Church’s objections",
-      "link": "https://www.ewtnnews.com/world/europe/german-parliament-votes-for-opt-out-organ-donation-over-church-s-objections",
-      "summary": "Relatives will no longer decide for the dead, according to the new law, which comes into effect in 2030. The Church is suggesting a different solution.",
-      "outlet": "Catholic News Agency",
-      "outlet_url": "",
-      "source_feed": "Catholic News Agency",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-09T22:44:33Z",
-      "first_seen": "2026-12-10T04:22:31Z",
-      "image": {
-        "url": "https://cdn1.ewtn.com/image/upload/6dd8bd63-3bb6-4c09-b741-e6c0edaf7588",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "1022f902ea7df5fd",
-      "title": "Church’s Keeps Qu at Heart of Tech Stack With 5-Year Extension",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTE9NcTRhU1RqRWdoaTJ1d0JMYlYyb2lubFRNUDkwR1QteHliOXJTQllOUDBTQU00X25MOFFJLXpZMENlYVJ5U0J6ZmluVVRzTTIxckYyR290NWl0VTNLbWhGSmxxY0h4enpuNllTQVpyVUg5b2NNRHBQQnJSNXkwRDViN3FVbUJwdG9GYmdwZ3JMaC1ETDNLMzlmMnI?oc=5",
-      "summary": "Church’s Keeps Qu at Heart of Tech Stack With 5-Year Extension Food On Demand",
-      "outlet": "Food On Demand",
-      "outlet_url": "https://foodondemand.com",
-      "source_feed": "Google News: church technology",
-      "tier": 1,
-      "category": "tech",
-      "published": "2026-12-09T22:33:17Z",
-      "first_seen": "2026-12-10T04:22:31Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-13T08:02:19Z"
-    },
-    {
-      "id": "5ee2b0565b10753b",
-      "title": "Virginia church, disaster relief group to give away 1,000 Christmas food boxes",
-      "link": "https://www.christianpost.com/news/gods-pit-crew-va-church-give-away-1000-christmas-food-boxes.html",
-      "summary": "A Virginia church and a disaster relief organization are teaming up to help distribute 1,000 boxes of food to families in need ahead of Christmas.",
-      "outlet": "The Christian Post",
-      "outlet_url": "",
-      "source_feed": "The Christian Post",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-09T22:20:52Z",
-      "first_seen": "2026-12-10T04:22:31Z",
-      "image": {
-        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273048_w_550_366_448_218.jpg?v=20261209172350",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "54cce4ab62e7e149",
-      "title": "LET’S BURY DIVISIONS WITHIN OUR CHRISTIAN FAMILY, SAYS GOSPEL ARTIST",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOczNOYmIxMnN0czBLZU81cUNJeElrUXkxUjJiaG9nbVpzNkNNMG45a1hDZm0wVTJ2TVRuMmxQYjZFZFhtaFpKc2ZQa0hFVjU4U0xvaTdOMWdwUG9uS3hqYzNOQ3FvcDJHMEpYay1CbzRMckplUzBYdDhkNnZiNFptS1RCNVpfTEh0TzhVV2lmWFY0cEFBbTUwR0FKckJpYU0?oc=5",
-      "summary": "LET’S BURY DIVISIONS WITHIN OUR CHRISTIAN FAMILY, SAYS GOSPEL ARTIST Herald.co.zw",
-      "outlet": "Herald.co.zw",
-      "outlet_url": "https://www.heraldonline.co.zw",
-      "source_feed": "Google News: gospel artist",
-      "tier": 1,
-      "category": "gospel",
-      "published": "2026-12-09T22:01:05Z",
-      "first_seen": "2026-12-15T03:54:30Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-15T10:42:26Z"
-    },
-    {
-      "id": "887d8d3c143b2b84",
-      "title": "Alabama student pastor Ethan Blackwell dies of rare bacterial infection after struggle",
-      "link": "https://www.christianpost.com/news/alabama-student-pastor-ethan-blackwell-dies-of-rare-infection.html",
-      "summary": "Ethan Blackwell, a beloved student pastor at Shiloh Baptist Church in Saraland, Alabama, died from a rare bacterial infection Monday after a monthslong struggle to beat it. He was 24.",
-      "outlet": "The Christian Post",
-      "outlet_url": "",
-      "source_feed": "The Christian Post",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-09T21:45:00Z",
-      "first_seen": "2026-12-10T04:22:31Z",
-      "image": {
-        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273054_w_550_347.jpg?v=20261209165230",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "e4eaf5e5642df64f",
-      "title": "Son kills father after they both went to a strip club together",
-      "link": "https://blackchristiannews.com/son-kills-father-after-they-both-went-to-a-strip-club-together/?utm_source=rss&utm_medium=rss&utm_campaign=son-kills-father-after-they-both-went-to-a-strip-club-together",
-      "summary": "Daniel Whyte III, president of Gospel Light Society International, says he has dealt with this tragic matter many times. Please The post Son kills father after they both went to a strip club together appeared first on Black Christian News Network One (BCNN1) .",
-      "outlet": "Black Christian News Network",
-      "outlet_url": "",
-      "source_feed": "Black Christian News Network",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-09T21:42:54Z",
-      "first_seen": "2026-12-10T19:58:13Z",
-      "image": {
-        "url": "https://blackchristiannews.com/wp-content/uploads/2026/12/msonkillfather.webp",
-        "via": "og:image"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "31c40cb6e8bbd231",
-      "title": "Tim Timmons: Worshiping God 25 Years Beyond His Cancer Diagnosis",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNa2V5SDkweFd3dWFlQmFldzBOWWpBUzZ3MFJ6azV1OVozUHVJV0tIY1BJZGJMVXZOcks2YVRiUlRPOFA3NU1rQUc3T2tiaGNLcXRKYVBfcERQdEV2QmJyeHRIelBXb2NSZFV2WFBuekNNSWZjanpQVEZuWW04eTJmREN1TW4wQVlHWDB5dlVDMFB4R2lPeGI5cmJpV2stRWdTSUlhQ0RidllVT2E2bzVZcHIzLUFXYldiVXBVMmEwOTByNTVCQm9zTWt4OXZCV25aUGFBMmlnNEMxRTd5MERPU25YNWI0dlprT3NMLQ?oc=5",
-      "summary": "Tim Timmons: Worshiping God 25 Years Beyond His Cancer Diagnosis Billy Graham Evangelistic Association",
-      "outlet": "Billy Graham Evangelistic Association",
-      "outlet_url": "https://billygraham.org",
-      "source_feed": "Google News: Christian music",
-      "tier": 1,
-      "category": "christian-music",
-      "published": "2026-12-09T21:42:26Z",
-      "first_seen": "2026-12-10T19:58:13Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-13T20:10:36Z"
-    },
-    {
-      "id": "6b31f68c76d37278",
-      "title": "‘Let’s Stop Giving Him Content’—Kirk Franklin Responds to People Offended by Druski’s Megachurch Parody",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQVF5OUVqWFpUcy0yaW1IRnJvTFRwOXhHbTdWRElDLWZmd09YQXN1bjVkYUdjUXJGSm5Ubkk1bk0zaWVpd1FoQ1BqU0FfTWJ5ajlPRFgwYkJlR2FQRHcwVE1OUFZvMEhOWkxIc1hCbFFhcXdFWlI0dGpkMDQwWmtNZk1kVUNGRDYySi1hanZlQzR6ZEJtZ3c?oc=5",
-      "summary": "‘Let’s Stop Giving Him Content’—Kirk Franklin Responds to People Offended by Druski’s Megachurch Parody ChurchLeaders",
-      "outlet": "ChurchLeaders",
-      "outlet_url": "https://churchleaders.com",
-      "source_feed": "Google News: megachurch",
-      "tier": 1,
-      "category": "church",
-      "published": "2026-12-09T21:24:06Z",
-      "first_seen": "2026-12-10T04:22:31Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-13T08:02:19Z"
     }
   ]
 }
