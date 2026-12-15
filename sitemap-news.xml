@@ -5,6 +5,10 @@
      deliberately never listed here. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url><loc>https://gospelnewsaccess.com/story/christmas-ceasefire-russia-ukraine-december-24-26-trump-g20.html</loc>
+    <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
+    <news:publication_date>2026-12-15T03:50:00Z</news:publication_date>
+    <news:title>A Christmas Truce for Ukraine: Trump Says Russia Agreed to Silence the Guns Dec. 24 to 26</news:title></news:news></url>
   <url><loc>https://gospelnewsaccess.com/story/kurt-carr-signs-srg-ils-group-first-album-in-five-years-2027.html</loc>
     <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
     <news:publication_date>2026-12-14T23:50:00Z</news:publication_date>
@@ -33,8 +37,4 @@
     <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
     <news:publication_date>2026-12-13T04:30:00Z</news:publication_date>
     <news:title>Pope Leo XIV Honors Our Lady of Guadalupe in Rome: ‘The Mission Needs Each One of Us’</news:title></news:news></url>
-  <url><loc>https://gospelnewsaccess.com/story/the-chosen-three-kings-fox-taye-diggs-december-14.html</loc>
-    <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
-    <news:publication_date>2026-12-12T23:59:00Z</news:publication_date>
-    <news:title>‘The Chosen: The Three Kings’ Comes to FOX Monday Night With Taye Diggs as Balthasar</news:title></news:news></url>
 </urlset>
