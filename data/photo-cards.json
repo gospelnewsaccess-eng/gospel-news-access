@@ -324,6 +324,20 @@
    "web_done": true,
    "done": true,
    "credit": "Kevin Payravi, CC BY-SA 4.0"
+  },
+  {
+   "commons_file": "St. Vincent Archabbey Basilica.jpg",
+   "out": "assets/img/acna-conclave-gna-photo-card.jpg",
+   "out_web": "assets/img/acna-conclave-gna-photo-web.jpg",
+   "brand": "Gospel News Access",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "kicker": "Church · Anglican",
+   "headline": "Anglican bishops to elect a new archbishop",
+   "focus_y": 0.3,
+   "web_focus_y": 0.3,
+   "pages": []
   }
  ]
 }
