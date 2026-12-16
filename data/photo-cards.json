@@ -320,7 +320,10 @@
    "focus_y": 0.15,
    "focus_x": 0.0,
    "web_focus_y": 0.2,
-   "pages": []
+   "pages": [],
+   "web_done": true,
+   "done": true,
+   "credit": "Kevin Payravi, CC BY-SA 4.0"
   }
  ]
 }
