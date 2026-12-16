@@ -306,6 +306,21 @@
    "web_done": true,
    "done": true,
    "credit": "Sea Cow, CC BY-SA 4.0"
+  },
+  {
+   "commons_file": "Meryl Streep interview at Festival de Cannes 2024.jpg",
+   "out": "assets/img/narnia-aslan-gna-photo-card.jpg",
+   "out_web": "assets/img/narnia-aslan-gna-photo-web.jpg",
+   "brand": "Gospel News Access",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "kicker": "Faith · Film",
+   "headline": "Meryl Streep’s Aslan speaks in new Narnia trailer",
+   "focus_y": 0.15,
+   "focus_x": 0.0,
+   "web_focus_y": 0.2,
+   "pages": []
   }
  ]
 }
