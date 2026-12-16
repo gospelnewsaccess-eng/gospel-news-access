@@ -5,6 +5,10 @@
      deliberately never listed here. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url><loc>https://gospelnewsaccess.com/story/acna-conclave-elect-fourth-archbishop-after-steve-wood-resigns.html</loc>
+    <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
+    <news:publication_date>2026-12-16T19:50:00Z</news:publication_date>
+    <news:title>Anglican Church in North America Calls Its Bishops to Elect a New Archbishop in January After Steve Wood’s Resignation</news:title></news:news></url>
   <url><loc>https://gospelnewsaccess.com/story/narnia-magicians-nephew-trailer-meryl-streep-aslan-greta-gerwig.html</loc>
     <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
     <news:publication_date>2026-12-16T14:01:00Z</news:publication_date>
@@ -33,8 +37,4 @@
     <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
     <news:publication_date>2026-12-14T23:50:00Z</news:publication_date>
     <news:title>Kurt Carr, the Voice Behind ‘In the Sanctuary,’ Signs With SRG/ILS and Promises His First New Music in Five Years</news:title></news:news></url>
-  <url><loc>https://gospelnewsaccess.com/story/carrie-underwood-surprise-solo-rolling-hills-church-manger-to-the-cross.html</loc>
-    <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
-    <news:publication_date>2026-12-14T19:55:00Z</news:publication_date>
-    <news:title>Carrie Underwood Surprises Her Tennessee Church With ‘The Manger to the Cross,’ and Chris Tomlin Says He Was ‘Blown Away’</news:title></news:news></url>
 </urlset>
