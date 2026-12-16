@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T03:58:02Z",
+  "generated_at": "2026-12-16T04:54:55Z",
   "story_count": 600,
-  "with_photo": 435,
+  "with_photo": 433,
   "items": [
     {
       "id": "81b22e6fbd45bd39",
@@ -541,6 +541,23 @@
       "breaking_expires_at": null
     },
     {
+      "id": "31a16b6f1aaa80c9",
+      "title": "Arlington Celebrates 150 Voices with AISD and Kirk Franklin - YouTube",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE11WVdFVFpOUGY0TmpZZkZzY1dGS2tKc1UwZjBySEtyUHY1QUtlV2VpRDA5b0lORVpWazZR?oc=5",
+      "summary": "Arlington Celebrates 150 Voices with AISD and Kirk Franklin - YouTube Howl.Link",
+      "outlet": "Howl.Link",
+      "outlet_url": "https://t.co",
+      "source_feed": "Google News: Kirk Franklin",
+      "tier": 1,
+      "category": "artist",
+      "published": "2026-12-15T20:26:13Z",
+      "first_seen": "2026-12-16T04:54:55Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-16T04:54:55Z"
+    },
+    {
       "id": "2eb095c2d8e8285f",
       "title": "‘Apocalyptic’: Evangelical Church Leaders Call for Prayer After Factory Blasts Kill 14",
       "link": "https://mycharisma.com/news/apocalyptic-evangelical-church-leaders-call-for-prayer-after-factory-blasts-kill-14/",
@@ -628,6 +645,23 @@
       },
       "breaking": false,
       "breaking_expires_at": null
+    },
+    {
+      "id": "633c37b0e1659dbd",
+      "title": "Falls Church Girls JV Basketball @ TJST",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOV1B4UDVRaC1ndGlEeXZDeWZjek1uVzdENXVFUjhNQ0xMZ1pjMFZmMkVpMDVjMGZOWWhyUlFvZjd6c19ENU5mNnRDS3VqWUlkNkZMalZrWHk1RllzX0c5YjFDby0wWWI3WXpWcTd4clBfY2hzcFVES3BBVmFxZWNWZDdRbS1zcjVZbmRabDFFM3A3Nk5TS096aUdfdTlyYXZhY0dTckZFYzlWMTYyYzRyLXhTYlJLV0NHSi1lZGdNX0RBTW1oVEdwSFhfbl9RdnEzRUJIc2phOE1QR0NjV0x4TkpZWElhbmtoeWJOTDRoWFZCRzRwZGhwX2NMYVRPbnoxNEtJ?oc=5",
+      "summary": "Falls Church Girls JV Basketball @ TJST MaxPreps",
+      "outlet": "MaxPreps",
+      "outlet_url": "https://www.maxpreps.com",
+      "source_feed": "Google News: church technology",
+      "tier": 1,
+      "category": "tech",
+      "published": "2026-12-15T19:51:44Z",
+      "first_seen": "2026-12-16T04:54:55Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-16T04:54:55Z"
     },
     {
       "id": "781e122f393b06aa",
@@ -11033,44 +11067,6 @@
       "image": {
         "url": "https://relevantmagazine.com/wp-content/uploads/2026/12/andyforrest.jpg",
         "via": "og:image"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "be91521525d49ab9",
-      "title": "Gadi Eisenkot becomes Israel’s new prime minister, forcing Netanyahu into the opposition",
-      "link": "https://www.christianpost.com/news/gadi-eisenkot-becomes-israels-new-prime-minister.html",
-      "summary": "Yashar party leader Gadi Eisenkot was confirmed as Israel’s next prime minister and head of the Jewish State’s 38th government late Thursday evening, after winning a Knesset vote 58 to 50. 12 Knesset members abstained.",
-      "outlet": "The Christian Post",
-      "outlet_url": "",
-      "source_feed": "The Christian Post",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-10T20:59:23Z",
-      "first_seen": "2026-12-11T10:00:13Z",
-      "image": {
-        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273076_w_550_367_750_281.jpg?v=20261210171129",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "52e85329189c2ce9",
-      "title": "Russell Moore leaves Christianity Today for Belmont University, Dispatch gigs",
-      "link": "https://religionnews.com/2026/12/10/russell-moore-former-ct-editor-named-professor-at-belmont-joins-the-dispatch/",
-      "summary": "(RNS) — Moore, an author and theologian, has been one of the most prominent evangelical critics of President Donald Trump.",
-      "outlet": "Religion News Service",
-      "outlet_url": "",
-      "source_feed": "Religion News Service",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-10T20:53:26Z",
-      "first_seen": "2026-12-11T10:00:13Z",
-      "image": {
-        "url": "http://religionnews.com/wp-content/uploads/2023/07/webRNS-Russell-Moore1-263x369.jpg",
-        "via": "content:encoded"
       },
       "breaking": false,
       "breaking_expires_at": null
