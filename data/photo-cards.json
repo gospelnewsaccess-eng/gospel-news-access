@@ -341,6 +341,20 @@
    "web_done": true,
    "done": true,
    "credit": "Jcs7708, CC BY-SA 3.0"
+  },
+  {
+   "commons_file": "James Talarico Open Congress Austin 2023.jpg",
+   "out": "assets/img/talarico-rice-gna-photo-card.jpg",
+   "out_web": "assets/img/talarico-rice-gna-photo-web.jpg",
+   "brand": "Gospel News Access",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "kicker": "Faith · Politics",
+   "headline": "SBC president rebukes Talarico",
+   "focus_y": 0.2,
+   "web_focus_y": 0.3,
+   "pages": []
   }
  ]
 }
