@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17T02:57:11Z",
+  "generated_at": "2026-12-17T03:53:56Z",
   "story_count": 600,
-  "with_photo": 420,
+  "with_photo": 419,
   "items": [
     {
       "id": "b4857709a6a8a317",
@@ -607,6 +607,23 @@
       "breaking": true,
       "breaking_expires_at": "2026-12-17T08:08:26Z",
       "image_tried": "2026-12-16T20:08:26Z"
+    },
+    {
+      "id": "947c56108c7066ff",
+      "title": "Megachurch Pastor Bolaji Idowu Accused of Intimate…",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWnBfQUpHVTE1OGtWTWVXUnlSQk55dUxUbF9rY1R4djFkaGc0eFFHVEJ3VU1aVHJTRG80Um5UdmRNODlDdUdQeFFKaWctU01JWldmVGF2ajQ1VXpVWUxEb3lhLTlETEFWRlEwMUlNYThKNE1EeUNlcmhKVFE3WFFXNmc3RV9QRk9Xcm9KWmp2VUh3Rmdzc245bUkxTnpHU0JRMlV0bkZUOENEOU9BWVcyalpLVkpvZW56Y25zeWNoZlF6cDdHVVhMV2RCbDVUeV94bVFzbDlJYXJDVkE?oc=5",
+      "summary": "Megachurch Pastor Bolaji Idowu Accused of Intimate… inkl",
+      "outlet": "inkl",
+      "outlet_url": "https://www.inkl.com",
+      "source_feed": "Google News: megachurch",
+      "tier": 1,
+      "category": "church",
+      "published": "2026-12-16T19:23:59Z",
+      "first_seen": "2026-12-17T03:53:56Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-17T03:53:56Z"
     },
     {
       "id": "7a2b8a537a1da8ed",
@@ -4725,6 +4742,23 @@
       },
       "breaking": false,
       "breaking_expires_at": null
+    },
+    {
+      "id": "65debbf2462cb066",
+      "title": "\"It thought it was AI\": Tosin Silvadam on Pastor Bolaji Idowu controversy",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcmJSNE9zd0FFZllmb1hpWmhCT1IwQ2xxbG5PY0FTZi1FUDF6bnpvM0Z2WXF2UnJYdU9WV3llY0FlQ2diNTVnWHNCWm5xNDlmNkdTS0FzN3lMbkF3bUJ5ZTJGSE1Ca21sNnBWUm1hOGFic285bkpzc2hIMkNNT2E4SHVuY2lJTXRzWGFHcHRnQjkxSG5PaVU2czB1Szd0SWZiUTVUVWtkLXdGOGxVY2kwa0VqSnJ4S2l1d1Fobm15SjlhWEVQeG9zdVMzUEpMZnVrV1E?oc=5",
+      "summary": "\"It thought it was AI\": Tosin Silvadam on Pastor Bolaji Idowu controversy Legit.ng",
+      "outlet": "Legit.ng",
+      "outlet_url": "https://www.legit.ng",
+      "source_feed": "Google News: pastors and AI",
+      "tier": 1,
+      "category": "tech",
+      "published": "2026-12-15T07:29:40Z",
+      "first_seen": "2026-12-17T03:53:56Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-17T03:53:56Z"
     },
     {
       "id": "fe18ce3cfdde93a4",
@@ -11002,42 +11036,6 @@
       "tier": 2,
       "category": "faith",
       "published": "2026-12-11T21:06:59Z",
-      "first_seen": "2026-12-12T03:33:24Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-15T03:54:30Z"
-    },
-    {
-      "id": "30f284ee19b7b928",
-      "title": "Bishop Robert Barron defends JD Vance against claims of communism: 'The world is not ours'",
-      "link": "https://www.christianpost.com/news/bishop-robert-barron-defends-jd-vance-against-claims-of-communism.html",
-      "summary": "Bishop Robert Barron recently defended Vice President JD Vance against claims that he promoted socialism when he cited Roman Catholic political philosophy during an address about the growing economic disparity in the U.S.",
-      "outlet": "The Christian Post",
-      "outlet_url": "",
-      "source_feed": "The Christian Post",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-11T20:58:00Z",
-      "first_seen": "2026-12-12T03:33:24Z",
-      "image": {
-        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273092_w_550_309.jpg?v=20261211155817",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "ef3542fa117f69da",
-      "title": "Before now, few dared to publicly scrutinize the Christian radio network K-LOVE",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaHAySURFSVVodXcwM2NQalRUWTRFZnFQZExFeVBhVUNVamxaNW1MbEVfbVBoRjNCd01JWTFGNkdibzFqLUYwWk5NcFBFVkZUQUxSR21INEFkamExUlpOaklEdUlQOGpqSXJLSnl3ME11VTBMVjN1a0ZRV0FNb0lqTDZ0VldjVDJGUV9CRlQ0dlctYnhwWXdiMXNURUloVVhFb0Jr?oc=5",
-      "summary": "Before now, few dared to publicly scrutinize the Christian radio network K-LOVE WPLN News",
-      "outlet": "WPLN News",
-      "outlet_url": "https://wpln.org",
-      "source_feed": "Google News: Christian music",
-      "tier": 1,
-      "category": "christian-music",
-      "published": "2026-12-11T20:30:50Z",
       "first_seen": "2026-12-12T03:33:24Z",
       "image": null,
       "breaking": false,
