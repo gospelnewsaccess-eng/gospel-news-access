@@ -5,6 +5,10 @@
      deliberately never listed here. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url><loc>https://gospelnewsaccess.com/story/southern-baptist-baptisms-up-70-percent-since-2021-membership-still-falling-lifeway.html</loc>
+    <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
+    <news:publication_date>2026-12-17T14:00:00Z</news:publication_date>
+    <news:title>Southern Baptist Baptisms Are Up 70% Since 2021 and Rose Again in 2025, Even as the Convention Keeps Losing Members</news:title></news:news></url>
   <url><loc>https://gospelnewsaccess.com/story/meryl-streep-aslan-narnia-trailer-christian-backlash-petition-gerwig.html</loc>
     <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
     <news:publication_date>2026-12-17T03:53:00Z</news:publication_date>
@@ -33,8 +37,4 @@
     <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
     <news:publication_date>2026-12-15T19:49:00Z</news:publication_date>
     <news:title>Before the Hits, There Was the Choir Loft: Dionne Warwick, 86, Retires From the Stage After 66 Years</news:title></news:news></url>
-  <url><loc>https://gospelnewsaccess.com/story/joe-henley-worship-leader-truck-stop-ministry-wins-the-voice.html</loc>
-    <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
-    <news:publication_date>2026-12-15T13:51:00Z</news:publication_date>
-    <news:title>From Leading Worship at His Grandparents’ Truck Stop Ministry to Winning ‘The Voice’: Joe Henley, 19, Takes Season 30</news:title></news:news></url>
 </urlset>
