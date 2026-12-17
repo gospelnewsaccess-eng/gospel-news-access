@@ -1,8 +1,44 @@
 {
-  "generated_at": "2026-12-16T23:57:28Z",
+  "generated_at": "2026-12-17T02:57:11Z",
   "story_count": 600,
   "with_photo": 420,
   "items": [
+    {
+      "id": "b4857709a6a8a317",
+      "title": "Beyoncé Reportedly Set to Join Jay-Z for Surprise Valentine’s Day Super Bowl Halftime Performance",
+      "link": "https://www.jubileecast.com/articles/41950/20261216/beyoncé-reportedly-set-to-join-jay-z-for-surprise-valentine-s-day-super-bowl-halftime-performance.htm",
+      "summary": "Beyoncé Reportedly Set to Join Jay-Z for Surprise Valentine’s Day Super Bowl Halftime Performance",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-17T01:17:30Z",
+      "first_seen": "2026-12-17T02:57:11Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/29827/beyonc.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "133fb2e3f045fabf",
+      "title": "\"O Holy Night\" #christianmusic #classic #christmas - YouTube",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5NZmdWV19OTS11V0RzdldGSlhzRWEwNFQ3N05ESU9fcUlwM0l3Q0VReWMtWjdaU1I3UDhj?oc=5",
+      "summary": "\"O Holy Night\" #christianmusic #classic #christmas - YouTube Howl.Link",
+      "outlet": "Howl.Link",
+      "outlet_url": "https://t.co",
+      "source_feed": "Google News: Christian music",
+      "tier": 1,
+      "category": "christian-music",
+      "published": "2026-12-17T00:36:55Z",
+      "first_seen": "2026-12-17T02:57:11Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-17T02:57:11Z"
+    },
     {
       "id": "2b6b3b7cadbb4fe6",
       "title": "How the burning of Black churches shaped the laws meant to protect American mosques today",
@@ -11007,42 +11043,6 @@
       "breaking": false,
       "breaking_expires_at": null,
       "image_tried": "2026-12-15T03:54:30Z"
-    },
-    {
-      "id": "c80aca97dc3f4952",
-      "title": "Great Hill-backed Vanco acquires church management software firm ACS Technologies",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOblpHVi1TOVNqVHJsamMzQ2hZT3lYeDZuU01JY2J1T0Z3eTg0VGZaaWhNNEtXM1Zqbkg2TmwxUDloQTNVdG42V2x1Y0pDUGNQeS1Kem40Yk5Oa1VrLWNHeFBMT3lSRjFOYVZ0Zmhfa3duZDNHRDFTRHU4QW01SW1iRjFYalp2eUpSMXBVd0o1andmN1RaM0ZZN0hMbUo4WTFMMzdVR09QTXM2djlOcEhybG9XbVRJeDZXeTM5aHV2YVQzYkE?oc=5",
-      "summary": "Great Hill-backed Vanco acquires church management software firm ACS Technologies PEI Private Equity",
-      "outlet": "PEI Private Equity",
-      "outlet_url": "https://www.privateequityinternational.com",
-      "source_feed": "Google News: church technology",
-      "tier": 1,
-      "category": "tech",
-      "published": "2026-12-11T20:26:14Z",
-      "first_seen": "2026-12-13T13:54:15Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-16T14:01:13Z"
-    },
-    {
-      "id": "6db8245aae71e8d8",
-      "title": "Trump extends Religious Liberty Commission for another year",
-      "link": "https://www.christianpost.com/news/trump-extends-religious-liberty-commission-for-another-year.html",
-      "summary": "President Donald Trump has extended the United States Department of Justice’s Religious Liberty Commission for another year as concerns about religious liberty persist in the U.S.",
-      "outlet": "The Christian Post",
-      "outlet_url": "",
-      "source_feed": "The Christian Post",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-11T19:45:00Z",
-      "first_seen": "2026-12-12T03:33:24Z",
-      "image": {
-        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273090_w_550_367_580_464.jpg?v=20261211144720",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
     }
   ]
 }
