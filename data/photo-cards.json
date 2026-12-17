@@ -376,6 +376,20 @@
    "web_done": true,
    "done": true,
    "credit": "Kevin Payravi, CC BY-SA 4.0"
+  },
+  {
+   "commons_search": "Southern Baptist Convention building Nashville",
+   "out": "assets/img/sbc-baptisms-gna-photo-card.jpg",
+   "out_web": "assets/img/sbc-baptisms-gna-photo-web.jpg",
+   "brand": "Gospel News Access",
+   "accent": "#E3B341",
+   "bg": "#0E1A3A",
+   "domain": "gospelnewsaccess.com",
+   "kicker": "Church · Southern Baptists",
+   "headline": "SBC baptisms up 70% since 2021",
+   "focus_y": 0.4,
+   "web_focus_y": 0.4,
+   "pages": []
   }
  ]
 }
