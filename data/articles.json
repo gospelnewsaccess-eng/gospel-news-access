@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T23:44:52Z",
+  "generated_at": "2026-12-17T23:52:13Z",
   "story_count": 600,
   "with_photo": 425,
   "items": [
@@ -223,6 +223,44 @@
       "image": {
         "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33096/hillary-duff.jpeg",
         "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "a4fd06779cf6954c",
+      "title": "Gallup: America’s Mental Health Never Bounced Back From COVID, and Young Adults Are Among the Hardest Hit",
+      "link": "https://relevantmagazine.com/life5/wellness/mentalhealth/gallup-americas-mental-health-never-bounced-back-from-covid-and-young-adults-are-among-the-hardest-hit/",
+      "summary": "For almost 20 years, Americans gave Gallup about the same answer. Asked every November to describe their mental health, more than four in 10 said “excellent.” Then came 2020. The number dropped nine points that fall, and it has stayed down ever since. In…",
+      "outlet": "Relevant",
+      "outlet_url": "",
+      "source_feed": "Relevant",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-17T21:00:48Z",
+      "first_seen": "2026-12-17T23:52:13Z",
+      "image": {
+        "url": "https://relevantmagazine.com/wp-content/uploads/2026/12/mentalhealthstudy.jpg",
+        "via": "og:image"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "8e1657f7135ccdbf",
+      "title": "Gen Z Is Still Lonely, Even When You Account for Social Media",
+      "link": "https://relevantmagazine.com/current/oped19/gen-z-is-still-lonely-even-when-you-account-for-social-media/",
+      "summary": "By now, the conversation about Gen Z’s mental health has a fairly predictable script. Young adults are spending too much time on their phones, they’re entering adulthood in an unforgiving economy and the pandemic disrupted their social development at a…",
+      "outlet": "Relevant",
+      "outlet_url": "",
+      "source_feed": "Relevant",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-17T20:46:38Z",
+      "first_seen": "2026-12-17T23:52:13Z",
+      "image": {
+        "url": "https://relevantmagazine.com/wp-content/uploads/2026/12/lonely.jpg",
+        "via": "og:image"
       },
       "breaking": false,
       "breaking_expires_at": null
@@ -11011,44 +11049,6 @@
       "first_seen": "2026-12-13T08:02:19Z",
       "image": {
         "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/30/273091_w_550_377.jpg?v=20261212233626",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "8d96a7ec184ab293",
-      "title": "Jumanji: Open World Cast Reunites in Paris and Honors Robin Williams Before the Final Film",
-      "link": "https://www.jubileecast.com/articles/41822/20261212/jumanji-open-world-paris-premiere-cast-release-date-robin-williams-tribute.htm",
-      "summary": "Jumanji: Open World Cast Reunites in Paris and Honors Robin Williams Before the Final Film",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-13T02:21:14Z",
-      "first_seen": "2026-12-13T03:54:31Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32399/jumanji.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "89fad3f7af4b2ead",
-      "title": "Four Seasons Singer Frankie Valli, 92, Taken to Hospital by Ambulance: What His Rep Says About His Condition",
-      "link": "https://www.jubileecast.com/articles/41821/20261212/frankie-valli-92-taken-to-hospital-ambulance-cedars-sinai-rep-update.htm",
-      "summary": "Four Seasons Singer Frankie Valli, 92, Taken to Hospital by Ambulance: What His Rep Says About His Condition",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-13T01:58:55Z",
-      "first_seen": "2026-12-13T03:54:31Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33038/frankie-valli.jpeg",
         "via": "media:content"
       },
       "breaking": false,

@@ -114,12 +114,11 @@
     },
     "Google News: Maverick City Music": {
       "consecutive_zero": 0,
-      "consecutive_error": 1,
+      "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-17T23:46:01Z",
-      "last_item_count": 0,
-      "last_status": "error",
-      "last_error": "HTTP 429"
+      "last_checked": "2026-12-17T23:52:14Z",
+      "last_item_count": 100,
+      "last_status": "ok"
     },
     "Google News: Donald Lawrence": {
       "consecutive_zero": 0,
@@ -131,12 +130,11 @@
     },
     "Google News: Erica Campbell": {
       "consecutive_zero": 0,
-      "consecutive_error": 1,
+      "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-17T23:46:07Z",
-      "last_item_count": 0,
-      "last_status": "error",
-      "last_error": "HTTP 429"
+      "last_checked": "2026-12-17T23:52:18Z",
+      "last_item_count": 100,
+      "last_status": "ok"
     },
     "Google News: Koryn Hawthorne": {
       "consecutive_zero": 0,
@@ -321,13 +319,12 @@
     },
     "Relevant": {
       "consecutive_zero": 0,
-      "consecutive_error": 1,
+      "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-17T23:47:27Z",
-      "last_item_count": 0,
-      "last_status": "error",
-      "flagged_since": "2026-09-20T09:11:20Z",
-      "last_error": "HTTP 415"
+      "last_checked": "2026-12-17T23:52:25Z",
+      "last_item_count": 50,
+      "last_status": "ok",
+      "flagged_since": "2026-09-20T09:11:20Z"
     },
     "Charisma News": {
       "consecutive_zero": 0,
@@ -356,13 +353,12 @@
     },
     "Path MEGAzine": {
       "consecutive_zero": 0,
-      "consecutive_error": 1,
+      "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-17T23:47:28Z",
-      "last_item_count": 0,
-      "last_status": "error",
-      "flagged_since": "2026-09-20T09:11:20Z",
-      "last_error": "HTTP 415"
+      "last_checked": "2026-12-17T23:52:28Z",
+      "last_item_count": 10,
+      "last_status": "ok",
+      "flagged_since": "2026-09-20T09:11:20Z"
     },
     "Rapzilla": {
       "consecutive_zero": 0,
@@ -390,13 +386,12 @@
     },
     "Black Christian News Network": {
       "consecutive_zero": 0,
-      "consecutive_error": 1,
+      "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-17T23:48:22Z",
-      "last_item_count": 0,
-      "last_status": "error",
-      "flagged_since": "2026-09-18T12:45:12Z",
-      "last_error": "URL error: [Errno 101] Network is unreachable"
+      "last_checked": "2026-12-17T23:52:33Z",
+      "last_item_count": 10,
+      "last_status": "ok",
+      "flagged_since": "2026-09-18T12:45:12Z"
     },
     "Google News: faith and AI": {
       "consecutive_zero": 0,
@@ -431,6 +426,6 @@
       "last_status": "ok"
     }
   },
-  "updated_at": "2026-12-17T23:44:52Z",
+  "updated_at": "2026-12-17T23:52:13Z",
   "flagged_feeds": []
 }
