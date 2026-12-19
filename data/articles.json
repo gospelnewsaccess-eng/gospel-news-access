@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T03:50:46Z",
+  "generated_at": "2026-12-19T05:33:18Z",
   "story_count": 600,
   "with_photo": 417,
   "items": [
@@ -201,6 +201,23 @@
       },
       "breaking": false,
       "breaking_expires_at": null
+    },
+    {
+      "id": "12f6fa14044b126e",
+      "title": "Gospel Artist Claims She Was Called by God to Use AI in Her Music",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc200czJZTFRvRlR6cXRRTVNpZjB4Q3ZTSEs4aEplRlhXU0d1Zlh5T1lfUGNXSzAzVmxVcXVTZlY2QkhxRlZkeU42dl9HX09EXzJGVUtsaVF6bkQ5SHdtN1Ffek1kR2hoOHEzal8ySUxsMGl6bUY1b1FDWkhtN1A1ZmRHYzc1UW4xYURNYmU4R1Q1Q1ZnOGFZQ3YtS1VrcUU?oc=5",
+      "summary": "Gospel Artist Claims She Was Called by God to Use AI in Her Music VICE",
+      "outlet": "VICE",
+      "outlet_url": "https://www.vice.com",
+      "source_feed": "Google News: gospel music",
+      "tier": 1,
+      "category": "gospel",
+      "published": "2026-12-18T21:56:33Z",
+      "first_seen": "2026-12-19T05:33:18Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-19T05:33:18Z"
     },
     {
       "id": "2f23cd183bf2dc65",
@@ -6749,7 +6766,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-16T03:58:02Z"
+      "image_tried": "2026-12-19T05:33:18Z"
     },
     {
       "id": "d55fd572952942f1",
@@ -6819,7 +6836,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-16T03:58:02Z"
+      "image_tried": "2026-12-19T05:33:18Z"
     },
     {
       "id": "128ed0fa4f8a3140",
@@ -7001,7 +7018,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-16T03:58:02Z"
+      "image_tried": "2026-12-19T05:33:18Z"
     },
     {
       "id": "54829acbd15bbdb2",
@@ -7073,7 +7090,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-16T03:58:02Z"
+      "image_tried": "2026-12-19T05:33:18Z"
     },
     {
       "id": "26850a33b65d50f1",
@@ -7278,7 +7295,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-16T04:54:55Z"
+      "image_tried": "2026-12-19T05:33:18Z"
     },
     {
       "id": "2eb095c2d8e8285f",
@@ -7384,7 +7401,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-16T04:54:55Z"
+      "image_tried": "2026-12-19T05:33:18Z"
     },
     {
       "id": "781e122f393b06aa",
@@ -11022,23 +11039,6 @@
       },
       "breaking": false,
       "breaking_expires_at": null
-    },
-    {
-      "id": "741bd2717133a836",
-      "title": "What happens when faith and AI collide? - Pittsburgh Post-Gazette",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMUtfbTdOTEtfSk5USkxucWN0TVdNNGw1dG5QcHJxUFRrZjIzcVhheTNxVWdrWkh0Zy04QjJ2ODdjUC1jOHlmT1RWUG9UODFvM182Z2NYbFRCVEtjWFh5LWZITGsxNDYzSmZsbFFSRmdBeG1fNFFPWWtsb0NfcVQ0RS1QbXp2aVZ4ejVzcnlOVjQwZzctOHdOMjVsT2RHaUVtV0lVeTNGMF9EMVY4c3dYX2FqTQ?oc=5",
-      "summary": "What happens when faith and AI collide? Pittsburgh Post-Gazette",
-      "outlet": "Pittsburgh Post-Gazette",
-      "outlet_url": "https://www.post-gazette.com",
-      "source_feed": "Google News: faith and AI",
-      "tier": 1,
-      "category": "tech",
-      "published": "2026-12-14T15:00:00Z",
-      "first_seen": "2026-12-14T19:53:47Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-17T19:56:35Z"
     }
   ]
 }
