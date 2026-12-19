@@ -2157,11 +2157,11 @@
       "standfirst": "The 46-year-old lead pastor, a former Southern Baptist church-planting leader, stepped down after elders say they learned of a ‘serious moral failure.’ How should a church care for its people, and its pastor’s family, after news like this?",
       "dateline": "NEW ALBANY, Ind.",
       "byline": "Gospel News Access Staff",
-      "published": "2026-12-19T13:55:00Z",
+      "published": "2026-12-19T13:50:00Z",
       "updated": null,
       "image": "assets/img/millican-graceland-gna-photo-web.jpg",
-      "image_alt": "IMG_ALT",
-      "image_credit": "PHOTO_CREDIT",
+      "image_alt": "The Old State Bank building, a Greek Revival landmark on East Main Street in downtown New Albany, Indiana",
+      "image_credit": "Photo: Bedford at en.wikipedia, public domain, via Wikimedia Commons (Old State Bank, downtown New Albany, Indiana; file photo)",
       "body": [
         "The church announcement came by video, and it was hard to watch: the man who had led Graceland Church for nearly four years was gone.",
         "Nate Millican has resigned as lead pastor of Graceland Church in New Albany, Indiana, after what the church’s elders described as “marital unfaithfulness,” The Christian Post reports. JubileeCast also reported the resignation, citing the elders’ announcement.",
@@ -2181,9 +2181,11 @@
         "Sources: The Christian Post (christianpost.com), JubileeCast (jubileecast.com), Graceland Church elders’ announcement. Written independently by Gospel News Access in our own words."
       ],
       "corrections": [],
-      "status": "draft",
+      "status": "published",
       "photo_licence": "Wikimedia Commons, free licence",
-      "social_image": "assets/img/millican-graceland-gna-photo-card.jpg"
+      "social_image": "assets/img/millican-graceland-gna-photo-card.jpg",
+      "feature": true,
+      "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)"
     }
   ]
 }
