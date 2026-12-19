@@ -2231,8 +2231,8 @@
       "published": "2026-12-19T23:50:00Z",
       "updated": null,
       "image": "assets/img/new-martyrs-gna-photo-web.jpg",
-      "image_alt": "ALT_PENDING",
-      "image_credit": "CREDIT_PENDING",
+      "image_alt": "A marble memorial plaque in German honoring Fr. Rudolf Lunkenbein, killed in Meruri, Brazil, in 1976",
+      "image_credit": "Photo: Stefan-Xp, CC BY-SA 3.0, via Wikimedia Commons (memorial plaque to Fr. Rudolf Lunkenbein; file photo)",
       "body": [
         "Two men died side by side in a Brazilian mission village 50 years ago. On Saturday, the Church called them martyrs.",
         "Pope Leo XIV approved decrees recognizing the martyrdom of Salesian missionary Fr. Rudolf Lunkenbein, Indigenous layman Simão Bororo and Lithuanian priest Fr. Alfonsas Lipniūnas on Saturday, Dec. 19, during an audience with Cardinal Marcello Semeraro, who leads the Dicastery for the Causes of Saints, Vatican News reports (https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-authorizes-beatification-of-three-martyrs.html). EWTN News (ACI Prensa) also reported the decrees (https://www.ewtnnews.com/es/vaticano/nuevos-venerables-martires-iglesia-brasil). A martyrdom decree clears the way for beatification without a miracle; no dates have been set.",
@@ -2251,10 +2251,11 @@
         "Sources: Vatican News (vaticannews.va), EWTN News / ACI Prensa (ewtnnews.com), ANSA Brasil (ansabrasil.com.br). Written independently by Gospel News Access in our own words."
       ],
       "corrections": [],
-      "status": "draft",
+      "status": "published",
       "photo_licence": "Wikimedia Commons, free licence",
       "social_image": "assets/img/new-martyrs-gna-photo-card.jpg",
-      "feature": true
+      "feature": true,
+      "signed_off_by": "Terry Bryant (Breaking News Desk standing sign-off)"
     }
   ]
 }
