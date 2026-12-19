@@ -1,8 +1,42 @@
 {
-  "generated_at": "2026-12-19T22:42:59Z",
+  "generated_at": "2026-12-19T23:51:08Z",
   "story_count": 600,
-  "with_photo": 433,
+  "with_photo": 432,
   "items": [
+    {
+      "id": "e52f175b4f1ca8fb",
+      "title": "Rice University brings together scholars to discuss morality and AI",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTEFKMC1PSkIwSG1kanhnMnZrSGxudFVyS2xuTEFTNGt5SlNMTHJCQjVVTXBiakExNEVSOUZES01uYXJGcDZ5NWNZM2x3Y2t1bWVsY0JqNGtJX01VbTNqcHdvZDl6c19UblNUSzl2aHJwY2UzU3diQVplcTNHdEdqVFFR?oc=5",
+      "summary": "Rice University brings together scholars to discuss morality and AI Lutheran Alliance for Faith, Science and Technology",
+      "outlet": "Lutheran Alliance for Faith, Science and Technology",
+      "outlet_url": "https://www.luthscitech.org",
+      "source_feed": "Google News: faith and AI",
+      "tier": 1,
+      "category": "tech",
+      "published": "2026-12-19T23:17:27Z",
+      "first_seen": "2026-12-19T23:51:08Z",
+      "image": null,
+      "breaking": true,
+      "breaking_expires_at": "2026-12-20T11:51:08Z",
+      "image_tried": "2026-12-19T23:51:08Z"
+    },
+    {
+      "id": "6200e9e5261da70d",
+      "title": "Stop Anti-Muslim Hate – A Rallying Cry with Haris Tarin of the Muslim Public Affairs Council",
+      "link": "https://religionnews.com/2026/12/19/stop-anti-muslim-hate-a-rallying-cry-with-haris-tarin-of-the-muslim-public-affairs-council/",
+      "summary": "The Muslim Public Affairs Council’s Haris Tarin joins Rev. Paul Brandeis Raushenbush to share a new anti-hate campaign, and highlights from a solidarity gathering on Capitol Hill",
+      "outlet": "Religion News Service",
+      "outlet_url": "",
+      "source_feed": "Religion News Service",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-19T23:08:29Z",
+      "first_seen": "2026-12-19T23:51:08Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-19T23:51:08Z"
+    },
     {
       "id": "cd78d14c063427f2",
       "title": "Mom wins parental rights victory in Australia over child’s exposure to disturbing sex content",
@@ -5806,7 +5840,7 @@
       "image": null,
       "breaking": true,
       "breaking_expires_at": "2026-12-17T10:50:59Z",
-      "image_tried": "2026-12-16T22:50:59Z"
+      "image_tried": "2026-12-19T23:51:08Z"
     },
     {
       "id": "7ee2cebcb1b9f480",
@@ -5861,7 +5895,7 @@
       "image": null,
       "breaking": true,
       "breaking_expires_at": "2026-12-17T10:50:59Z",
-      "image_tried": "2026-12-16T22:50:59Z"
+      "image_tried": "2026-12-19T23:51:08Z"
     },
     {
       "id": "1569ee219f0e74dd",
@@ -5897,7 +5931,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-16T22:50:59Z"
+      "image_tried": "2026-12-19T23:51:08Z"
     },
     {
       "id": "e67127842518db8c",
@@ -5914,7 +5948,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-16T22:50:59Z"
+      "image_tried": "2026-12-19T23:51:08Z"
     },
     {
       "id": "ebc940a28bb6b8b1",
@@ -5931,7 +5965,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-16T22:50:59Z"
+      "image_tried": "2026-12-19T23:51:08Z"
     },
     {
       "id": "539045d803915e28",
@@ -5986,7 +6020,7 @@
       "image": null,
       "breaking": true,
       "breaking_expires_at": "2026-12-17T10:50:59Z",
-      "image_tried": "2026-12-16T22:50:59Z"
+      "image_tried": "2026-12-19T23:51:08Z"
     },
     {
       "id": "5fbc0d7587878d1a",
@@ -6060,7 +6094,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-16T22:50:59Z"
+      "image_tried": "2026-12-19T23:51:08Z"
     },
     {
       "id": "dd6c4756fd47fbf3",
@@ -11035,42 +11069,6 @@
       "breaking": false,
       "breaking_expires_at": null,
       "image_tried": "2026-12-14T23:54:04Z"
-    },
-    {
-      "id": "9db5e7da1e1e2835",
-      "title": "Fitchburg Church Fire Leaves 130-Year-Old Landmark in Ruins Ahead of Christmas",
-      "link": "https://mycharisma.com/news/fitchburg-church-fire-leaves-130-year-old-landmark-in-ruins-ahead-of-christmas/",
-      "summary": "A Fitchburg, Massachusetts, congregation gathered for worship Sunday, five days after a four-alarm fire gutted its historic church. State and local investigators say they have found no evidence that someone deliberately set the fire. The cause remains under…",
-      "outlet": "Charisma News",
-      "outlet_url": "",
-      "source_feed": "Charisma News",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-14T21:26:02Z",
-      "first_seen": "2026-12-14T23:54:04Z",
-      "image": {
-        "url": "https://mycharisma.com/wp-content/uploads/2026/10/Demon-Slayer-Devotional-428x600.jpg",
-        "via": "content:encoded"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "91f21a8514ea56da",
-      "title": "Supreme Court rebuffs challenges to laws in 2 states requiring Ten Commandments in public schools",
-      "link": "https://religionnews.com/2026/12/14/supreme-court-rebuffs-challenges-to-laws-in-2-states-requiring-ten-commandments-in-public-schools/",
-      "summary": "WASHINGTON (AP) — The decision from the conservative-majority court doesn't set a new nationwide precedent, but comes after a series of recent rulings in favor of plaintiffs bringing religious liberty claims.",
-      "outlet": "Religion News Service",
-      "outlet_url": "",
-      "source_feed": "Religion News Service",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-14T21:25:33Z",
-      "first_seen": "2026-12-14T23:54:04Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-18T03:39:11Z"
     }
   ]
 }

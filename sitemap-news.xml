@@ -5,6 +5,10 @@
      deliberately never listed here. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url><loc>https://gospelnewsaccess.com/story/pope-leo-new-martyrs-lunkenbein-simao-bororo-lipniunas-beatification.html</loc>
+    <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
+    <news:publication_date>2026-12-19T23:50:00Z</news:publication_date>
+    <news:title>Pope Leo XIV Declares Three New Martyrs: a Missionary, the Indigenous Man Who Died Shielding Him, and a Priest Lost on the Nazi Death March</news:title></news:news></url>
   <url><loc>https://gospelnewsaccess.com/story/pope-leo-ratzinger-prize-john-cavadini-notre-dame-theology-way-of-life.html</loc>
     <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
     <news:publication_date>2026-12-19T19:49:00Z</news:publication_date>
@@ -33,8 +37,4 @@
     <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
     <news:publication_date>2026-12-18T03:50:00Z</news:publication_date>
     <news:title>Texas Sen.-Elect James Talarico Meets and Prays With Pope Leo XIV at the Vatican, Days After Saying ICE Would Detain the Holy Family</news:title></news:news></url>
-  <url><loc>https://gospelnewsaccess.com/story/cardinal-pizzaballa-gaza-christmas-visit-holy-family-parish-first-communion.html</loc>
-    <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
-    <news:publication_date>2026-12-17T23:50:00Z</news:publication_date>
-    <news:title>Cardinal Pizzaballa Goes Back Into Gaza for Christmas, Bringing Mother Teresa’s Sisters and First Communion for the Parish Children</news:title></news:news></url>
 </urlset>
