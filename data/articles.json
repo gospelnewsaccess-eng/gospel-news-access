@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T23:51:08Z",
+  "generated_at": "2026-12-20T01:38:20Z",
   "story_count": 600,
-  "with_photo": 432,
+  "with_photo": 431,
   "items": [
     {
       "id": "e52f175b4f1ca8fb",
@@ -5804,7 +5804,7 @@
       "image": null,
       "breaking": true,
       "breaking_expires_at": "2026-12-17T11:57:28Z",
-      "image_tried": "2026-12-16T23:57:28Z"
+      "image_tried": "2026-12-20T01:38:20Z"
     },
     {
       "id": "6cc46bac32af9b1d",
@@ -9031,6 +9031,23 @@
       "breaking_expires_at": null
     },
     {
+      "id": "d05fff8e06c7e8c9",
+      "title": "Young Kenyans find hope and a sense of belonging at a gospel street party",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaGFsTFdIcWpuZV9uc3lhOFJ1d1l3eVBFNnVtbGFQUGZZaXRUUDlaV2ItWUxjUWROcmt0OS12VjlFbXpidmpWWlNrWndjdjh3c1UwT3pZdXdmb2tnWjJwdF9qckY2cXFWSGFubVItVjhOd0ZTOGNGVllDamdnRm94VlpLa3FZUjNGU3dVLTB4UXJIUGs2X0c2aHBSa0lqZ3lMZUNwWUpGc3VJUmRzeG1z?oc=5",
+      "summary": "Young Kenyans find hope and a sense of belonging at a gospel street party Religion News Service",
+      "outlet": "Religion News Service",
+      "outlet_url": "https://religionnews.com",
+      "source_feed": "Google News: gospel music",
+      "tier": 1,
+      "category": "gospel",
+      "published": "2026-12-15T19:11:17Z",
+      "first_seen": "2026-12-20T01:38:20Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-20T01:38:20Z"
+    },
+    {
       "id": "11b2142dbbdbe9d1",
       "title": "Fear is dictatorship’s strategy, says author of ‘Nicaragua: A Persecuted Church’ report",
       "link": "https://www.ewtnnews.com/world/americas/fear-is-dictatorship-s-strategy-says-author-of-nicaragua-a-persecuted-church-report",
@@ -11049,26 +11066,6 @@
       },
       "breaking": false,
       "breaking_expires_at": null
-    },
-    {
-      "id": "38499679e2a43023",
-      "title": "Jason Kelce Got Choked Up Reading the Christmas Story at EPCOT",
-      "link": "https://relevantmagazine.com/culture/jason-kelce-got-choked-up-reading-the-christmas-story-at-epcot/",
-      "summary": "Fans started lining up outside EPCOT’s America Gardens Theatre before 10 a.m. for a show that didn’t start until 4:45 p.m. The draw was Jason Kelce, the retired Philadelphia Eagles center and New Heights co-host, in his debut as a celebrity narrator for…",
-      "outlet": "Relevant",
-      "outlet_url": "",
-      "source_feed": "Relevant",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-14T21:27:48Z",
-      "first_seen": "2026-12-14T23:54:04Z",
-      "image": {
-        "url": "https://relevantmagazine.com/wp-content/uploads/2026/12/kelce.jpg",
-        "via": "og:image"
-      },
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-14T23:54:04Z"
     }
   ]
 }
