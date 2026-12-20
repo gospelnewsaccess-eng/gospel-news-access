@@ -5,6 +5,10 @@
      deliberately never listed here. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url><loc>https://gospelnewsaccess.com/story/jordan-to-execute-three-men-karak-greek-orthodox-church-attack-hamoud.html</loc>
+    <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
+    <news:publication_date>2026-12-20T03:50:00Z</news:publication_date>
+    <news:title>Jordan Says It Will Execute Three Men for the Funeral Massacre at a Greek Orthodox Church That Killed Nine Christians</news:title></news:news></url>
   <url><loc>https://gospelnewsaccess.com/story/pope-leo-new-martyrs-lunkenbein-simao-bororo-lipniunas-beatification.html</loc>
     <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
     <news:publication_date>2026-12-19T23:50:00Z</news:publication_date>
@@ -33,8 +37,4 @@
     <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
     <news:publication_date>2026-12-18T13:47:00Z</news:publication_date>
     <news:title>Ex-Priest Chris Brain Jailed for 16 Years for Raping and Abusing Women in Sheffield’s Nine O’Clock Service: ‘You Simply Had No Moral Compass’</news:title></news:news></url>
-  <url><loc>https://gospelnewsaccess.com/story/james-talarico-meets-pope-leo-vatican-after-ice-holy-family-sermon.html</loc>
-    <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
-    <news:publication_date>2026-12-18T03:50:00Z</news:publication_date>
-    <news:title>Texas Sen.-Elect James Talarico Meets and Prays With Pope Leo XIV at the Vatican, Days After Saying ICE Would Detain the Holy Family</news:title></news:news></url>
 </urlset>

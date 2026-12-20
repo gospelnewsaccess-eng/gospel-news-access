@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-20T01:38:20Z",
+  "generated_at": "2026-12-20T03:53:31Z",
   "story_count": 600,
   "with_photo": 431,
   "items": [
+    {
+      "id": "c86fa6409a7f8d3a",
+      "title": "‘They don’t share our faith’: Turning Point’s AmFest speakers take aim at immigration, Islam",
+      "link": "https://religionnews.com/2026/12/19/they-dont-share-our-faith-turning-points-amfest-speakers-take-aim-at-immigration-islam/",
+      "summary": "(RNS) — Vice President JD Vance, who spoke on Saturday, invoked Charlie Kirk as hecklers disrupted his speech, highlighting divisions within the crowd over potential Republican candidates ahead of the 2028 presidential race.",
+      "outlet": "Religion News Service",
+      "outlet_url": "",
+      "source_feed": "Religion News Service",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-20T03:46:30Z",
+      "first_seen": "2026-12-20T03:53:31Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-20T03:53:31Z"
+    },
+    {
+      "id": "32c53732bb43f6ae",
+      "title": "Hank Williams Jr. Mourns Dick Willey, the Friend Who Kept Him Alive in 1975: Fans Send Prayers",
+      "link": "https://www.jubileecast.com/articles/42047/20261219/hank-williams-jr-fans-prayers-dick-willey-saved-life-1975.htm",
+      "summary": "Hank Williams Jr. Mourns Dick Willey, the Friend Who Kept Him Alive in 1975: Fans Send Prayers",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-20T03:37:12Z",
+      "first_seen": "2026-12-20T03:53:31Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33135/hank-williams-jr.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "5f3fa353f44a8d01",
+      "title": "Gospel music finds its live voice again",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeFMtcjdJUFRGZ0p4bzIxYUI1cGxXMjU4c1Jya1o5WGpuMHhEenhVTWxIVV9lWXNzaW9XbUNlZlJKYWVxTkJiZ01ZdnlEdXBCN0R5N3hzZF9xOEpmc1RUN0NuY2tSeEJvelJyRlU0VjFZYjhSUkN0MnhzQ0JYbjZZak1yRE43TmRjRjVxZ2k0a0JDNGFKb3NRcXZGUkQzeUUwd0tXbA?oc=5",
+      "summary": "Gospel music finds its live voice again Daily Nation",
+      "outlet": "Daily Nation",
+      "outlet_url": "https://nation.africa",
+      "source_feed": "Google News: gospel music",
+      "tier": 1,
+      "category": "gospel",
+      "published": "2026-12-20T03:00:00Z",
+      "first_seen": "2026-12-20T03:53:31Z",
+      "image": null,
+      "breaking": true,
+      "breaking_expires_at": "2026-12-20T15:53:31Z",
+      "image_tried": "2026-12-20T03:53:31Z"
+    },
+    {
+      "id": "0788edfbc8c92262",
+      "title": "Ex-Anglican priest imprisoned 16 years for abusing women in 'cult'-like church mov't",
+      "link": "https://www.christianpost.com/news/chris-brain-ex-cofe-priest-jailed-16-years-for-sex-abuse.html",
+      "summary": "A former Church of England priest who led a once-celebrated Christian movement has been jailed for 16 years for sexually abusing women in his congregation, in a case in which prosecutors said he had exploited his position of spiritual authority to manipulate…",
+      "outlet": "The Christian Post",
+      "outlet_url": "",
+      "source_feed": "The Christian Post",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-20T02:39:09Z",
+      "first_seen": "2026-12-20T03:53:31Z",
+      "image": {
+        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273191_w_550_318_129_82.jpg?v=20261219214013",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
     {
       "id": "e52f175b4f1ca8fb",
       "title": "Rice University brings together scholars to discuss morality and AI",
@@ -5712,7 +5784,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-17T02:57:11Z"
+      "image_tried": "2026-12-20T03:53:31Z"
     },
     {
       "id": "22cdc5ae1fb027bb",
@@ -10991,78 +11063,6 @@
       "image": {
         "url": "https://media.religionnews.com/uploads/2025/12/webRNS-Nativity-Ice2-807x606.jpg/",
         "via": "content:encoded"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "aeddfde734f277e9",
-      "title": "Kevin Hart Defends Druski’s Netflix Megachurch Parody",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVzlzeVl5QnUxTjl3bHpUd1REcjRnZnk2c1NCTzlBREtEMGItcnh0ZVQ3LWc5WGVKNW5KLXlxWFN6ZnM1el9uWEk5MWJjbzJCY045NlpkTy1mZmpaTFdvdlYzTHJLUi1uTXJpaVdKQjRnMm9pdW85U1FfTFRNSGJleVhCZEhtX0hORGlHQTFaVFNZdTBhMkE?oc=5",
-      "summary": "Kevin Hart Defends Druski’s Netflix Megachurch Parody Yahoo",
-      "outlet": "Yahoo",
-      "outlet_url": "https://www.yahoo.com",
-      "source_feed": "Google News: megachurch",
-      "tier": 1,
-      "category": "church",
-      "published": "2026-12-14T22:56:24Z",
-      "first_seen": "2026-12-15T03:54:30Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-18T10:15:10Z"
-    },
-    {
-      "id": "37a35a3bdb2b2423",
-      "title": "Josiah Queen Featured in Amazon Music’s Songline Series",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMHFkb05hdDBGTjRrTEdwY2h6d214cGRoSU5VMndrYm1FNUszSXNaNDB6SVRQQ3ViWjd4Ml9tMm5hQ2F2RXpha1RpeFp1Y3E4X0hpYk8tVHhwUU4tN1RvQ0NmY2ZlRk1XVzN1a2R6UDRYRHgyQ3h2WUlNUzR0Z19yV1BURTJKVTNLSC1Z?oc=5",
-      "summary": "Josiah Queen Featured in Amazon Music’s Songline Series Gospel Music Association",
-      "outlet": "Gospel Music Association",
-      "outlet_url": "https://gospelmusic.org",
-      "source_feed": "Google News: gospel music",
-      "tier": 1,
-      "category": "gospel",
-      "published": "2026-12-14T22:41:15Z",
-      "first_seen": "2026-12-14T23:54:04Z",
-      "image": null,
-      "breaking": true,
-      "breaking_expires_at": "2026-12-15T11:54:04Z",
-      "image_tried": "2026-12-18T03:39:11Z"
-    },
-    {
-      "id": "13340b6145465823",
-      "title": "Christian man challenges 'looksmaxxer' Braden Peters to find self-worth in Christ",
-      "link": "https://www.christianpost.com/news/looksmaxxer-braden-peters-urged-to-find-self-worth-in-christ.html",
-      "summary": "A young Christian man pressed \"looksmaxxer\" Braden Peters, better known as \"Clavicular,\" to find his value in Jesus Christ instead of his appearance during an episode of \"Surrounded\" that aired Sunday.",
-      "outlet": "The Christian Post",
-      "outlet_url": "",
-      "source_feed": "The Christian Post",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-14T22:22:00Z",
-      "first_seen": "2026-12-14T23:54:04Z",
-      "image": {
-        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273115_w_550_309.jpg?v=20261214172349",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "b68538c3be6debc2",
-      "title": "‘Cuba is sick’: Cuba’s bishops call for urgent changes in their 2026 Christmas message",
-      "link": "https://www.ewtnnews.com/world/americas/cuba-is-sick-bishops-call-for-urgent-changes-in-their-2026-christmas-message",
-      "summary": "While the bishops warned of the serious crisis facing the island nation and called for urgent changes, they encouraged Cubans to have hope amid the difficulties.",
-      "outlet": "Catholic News Agency",
-      "outlet_url": "",
-      "source_feed": "Catholic News Agency",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-14T21:55:47Z",
-      "first_seen": "2026-12-14T23:54:04Z",
-      "image": {
-        "url": "https://cdn.ewtn.com/v1/9db51821-d824-4c12-8b78-f6428545ba17?f=auto",
-        "via": "media:content"
       },
       "breaking": false,
       "breaking_expires_at": null
