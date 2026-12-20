@@ -1,8 +1,82 @@
 {
-  "generated_at": "2026-12-20T19:53:12Z",
+  "generated_at": "2026-12-20T21:50:01Z",
   "story_count": 600,
-  "with_photo": 440,
+  "with_photo": 442,
   "items": [
+    {
+      "id": "feadaa3e30fbfa6a",
+      "title": "The True Story Behind \"O Little Town of Bethlehem\": How a Children's Poem Became a Christmas Classic",
+      "link": "https://www.jubileecast.com/articles/42086/20261220/who-wrote-o-little-town-of-bethlehem-phillips-brooks-lewis-redner-story.htm",
+      "summary": "The True Story Behind \"O Little Town of Bethlehem\": How a Children's Poem Became a Christmas Classic",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-20T20:55:06Z",
+      "first_seen": "2026-12-20T21:50:01Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33155/little-town-of-bethlehem.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "adc3d988e3d5c641",
+      "title": "When Is \"Man of Tomorrow\" Coming Out? Release Date, Cast, Plot and Trailer Status for James Gunn's Superman Sequel",
+      "link": "https://www.jubileecast.com/articles/42085/20261220/man-of-tomorrow-release-date-cast-plot-trailer-superman-sequel-july-2027.htm",
+      "summary": "When Is \"Man of Tomorrow\" Coming Out? Release Date, Cast, Plot and Trailer Status for James Gunn's Superman Sequel",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-20T20:44:45Z",
+      "first_seen": "2026-12-20T21:50:01Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32068/man-of-tomorrow.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "b8a5b4d31a7c3228",
+      "title": "Ella Langley Opens Up About Finding Jesus, Her Panic Attack and Her Faith Friendship With Lainey Wilson",
+      "link": "https://www.jubileecast.com/articles/42084/20261220/ella-langley-lainey-wilson-share-faith-together-christ-with-coffee-on-ice.htm",
+      "summary": "Ella Langley Opens Up About Finding Jesus, Her Panic Attack and Her Faith Friendship With Lainey Wilson",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-20T20:18:08Z",
+      "first_seen": "2026-12-20T21:50:01Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33154/lainey-wilson-and-ella-langley.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "4e7c99b765fab907",
+      "title": "Naturally: gospel concert in La Laguna on 27 December 2026",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVDllWnZEXzJTbWE4UldYc0U2T0Y5ZmI2bUl5QktRX3U2WWtnVS1wVEFfcVFka1JVMG5sdjQ2ck1Mcm5YREgxMTJNX19MUFJ4ejN0TGdQRXdzWlFQekNib2RHTkpzT0s1V05nQlIzYWVtWWhiYlFFOVNmYU5QVXBNOTVSRmNBTUZYclJVVXptYl9Udw?oc=5",
+      "summary": "Naturally: gospel concert in La Laguna on 27 December 2026 Teneriffa News",
+      "outlet": "Teneriffa News",
+      "outlet_url": "https://www.teneriffa-news.com",
+      "source_feed": "Google News: Kirk Franklin",
+      "tier": 1,
+      "category": "artist",
+      "published": "2026-12-20T20:06:22Z",
+      "first_seen": "2026-12-20T21:50:01Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-20T21:50:01Z"
+    },
     {
       "id": "cf43575f40ccd2b8",
       "title": "Jelly Roll and Daughter Fill 24 Shopping Carts With Christmas Gifts for Children in Need, Honoring His Late Father",
@@ -1674,7 +1748,10 @@
       "category": "gospel",
       "published": "2026-12-19T16:09:48Z",
       "first_seen": "2026-12-19T19:37:25Z",
-      "image": null,
+      "image": {
+        "url": "http://cdn.rapzilla.com/wp-content/uploads/2026/12/16053317/kirk.news_-e1797417323476.png",
+        "via": "og:image"
+      },
       "breaking": false,
       "breaking_expires_at": null,
       "image_tried": "2026-12-19T19:37:25Z"
@@ -5506,7 +5583,7 @@
       "image": null,
       "breaking": true,
       "breaking_expires_at": "2026-12-18T07:56:35Z",
-      "image_tried": "2026-12-17T19:56:35Z"
+      "image_tried": "2026-12-20T21:50:01Z"
     },
     {
       "id": "84ff12a79363e2fb",
@@ -5809,7 +5886,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-17T19:56:35Z"
+      "image_tried": "2026-12-20T21:50:01Z"
     },
     {
       "id": "d23844ec120269c7",
@@ -5883,7 +5960,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-17T19:56:35Z"
+      "image_tried": "2026-12-20T21:50:01Z"
     },
     {
       "id": "bf678d1f22a97a50",
@@ -5900,7 +5977,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-17T19:56:35Z"
+      "image_tried": "2026-12-20T21:50:01Z"
     },
     {
       "id": "f3cb4b3fb69d24bd",
@@ -5936,7 +6013,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-17T19:56:35Z"
+      "image_tried": "2026-12-20T21:50:01Z"
     },
     {
       "id": "2b27f633c1a9a95b",
@@ -5972,7 +6049,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-17T19:56:35Z"
+      "image_tried": "2026-12-20T21:50:01Z"
     },
     {
       "id": "df640bec61bdefbc",
@@ -6008,7 +6085,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-17T19:56:35Z"
+      "image_tried": "2026-12-20T21:50:01Z"
     },
     {
       "id": "a47d6e7547ba318d",
@@ -11012,78 +11089,6 @@
       },
       "breaking": false,
       "breaking_expires_at": null
-    },
-    {
-      "id": "fc5edceb7cd781ba",
-      "title": "French court postpones trial of 6 Riaumont community members to June 2027",
-      "link": "https://www.ewtnnews.com/world/europe/french-court-postpones-trial-of-6-riaumont-community-members-to-june-2027",
-      "summary": "Judges adjourned the trial over annulled documents in the case file, prompting a defense pledge to sue the state.",
-      "outlet": "Catholic News Agency",
-      "outlet_url": "",
-      "source_feed": "Catholic News Agency",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-15T15:06:00Z",
-      "first_seen": "2026-12-15T19:49:40Z",
-      "image": {
-        "url": "https://cdn.ewtn.com/v1/909b04a7-0d4b-4479-95a0-c140ea12be40?f=auto",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "3b563bb8edf0af75",
-      "title": "Cardinal Wamala turns 100: Pope Leo XIV sends wishes and blessing",
-      "link": "https://www.vaticannews.va/en/africa/news/2026-12/cardinal-wamala-turns-100-pope-leo-xiv-sends-wishes-and-blessin.html",
-      "summary": "Pope Leo XIV has sent his good wishes and his Apostolic Blessing to Cardinal Emmanuel Wamala, Archbishop Emeritus of Kampala, who turned 100 on 15 December. Read all",
-      "outlet": "Vatican News",
-      "outlet_url": "",
-      "source_feed": "Vatican News",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-15T15:06:00Z",
-      "first_seen": "2026-12-15T19:49:40Z",
-      "image": {
-        "url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/15/wamala-full-pic-1.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "2f2057a2ea1aa317",
-      "title": "Druski's Netflix series stirs debate over the Black church",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZEVuY09GRTZiY2p2QjVESHhmbTA4SV9IM1hpTGlQU2xvdTVPaXRiWGxOZmV0WG4wNXdoOTdNM3ZidkpMcm9YZHFycDFqeUYtLXdZVXI2NVhsNlV3VWwwTzBSNWNqVGc5Slo0RVBxX0lyVk5GSVEzdjdWV0lkd1BkeUNqb3dGdlNSYzhSNThUS2NsTXREbEdEOFJ1Z3VxWVVNcjJyYVVUM19vS3dOSzhXNzcxd3Mzc0V5NjJ1c0JPLW9oOGpPOGZzT011dlQ5c2RobnVCV3ZTbDk?oc=5",
-      "summary": "Druski's Netflix series stirs debate over the Black church 11Alive.com",
-      "outlet": "11Alive.com",
-      "outlet_url": "https://www.11alive.com",
-      "source_feed": "Google News: Black church",
-      "tier": 1,
-      "category": "church",
-      "published": "2026-12-15T14:43:00Z",
-      "first_seen": "2026-12-15T19:49:40Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-18T19:53:20Z"
-    },
-    {
-      "id": "04f33fb4eb207488",
-      "title": "From humble beginning to recording 105 gospel songs",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNU81amxqZ1Y4b0tFeWU2N09zV1lnYTRmUjl3bUVEUHVsazM3bEd6UzRhSW9EcEJGTjBXZS1SRDNVNXBiQjJycDRWbUdtV3ItSXpWdzVZbEZHTEhHOURaYlBKbGFEeW1TZGhmWUpoSl8zN2RoZW5wdUY2ZFNLSXRfb2JtcnZoN0R6b0hvTjhXMm80WnFGU0ZQQW1saHJrZURZUXdFVEhRQ1JzM0l4YVUxWFUtSVY4ZU53UGRYTA?oc=5",
-      "summary": "From humble beginning to recording 105 gospel songs Daily Monitor",
-      "outlet": "Daily Monitor",
-      "outlet_url": "https://www.monitor.co.ug",
-      "source_feed": "Google News: gospel music",
-      "tier": 1,
-      "category": "gospel",
-      "published": "2026-12-15T14:31:19Z",
-      "first_seen": "2026-12-15T19:49:40Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-18T19:53:20Z"
     }
   ]
 }
