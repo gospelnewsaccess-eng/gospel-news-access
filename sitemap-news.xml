@@ -5,6 +5,10 @@
      deliberately never listed here. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url><loc>https://gospelnewsaccess.com/story/cardinal-pizzaballa-gaza-mass-you-have-not-been-abandoned-first-communion.html</loc>
+    <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
+    <news:publication_date>2026-12-20T23:47:00Z</news:publication_date>
+    <news:title>‘You Have Not Been Abandoned’: Cardinal Pizzaballa Celebrates Mass in Gaza’s Only Catholic Church as Its Children Receive First Communion</news:title></news:news></url>
   <url><loc>https://gospelnewsaccess.com/story/jordan-hangs-three-men-hamoud-church-funeral-massacre-nine-executed.html</loc>
     <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
     <news:publication_date>2026-12-20T19:52:00Z</news:publication_date>
@@ -33,8 +37,4 @@
     <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
     <news:publication_date>2026-12-19T03:50:00Z</news:publication_date>
     <news:title>Federal Report Says Big Banks Cut Off Christian Ministries and a ‘Pro-Life’ Nonprofit Over Their Beliefs, but No Law Stopped Them</news:title></news:news></url>
-  <url><loc>https://gospelnewsaccess.com/story/pope-leo-catholic-action-children-draw-peaceful-world-christmas.html</loc>
-    <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
-    <news:publication_date>2026-12-18T23:47:00Z</news:publication_date>
-    <news:title>‘Be Creators of Peace’: Pope Leo XIV Tells Italy’s Catholic Action Kids to Draw a Kinder World This Christmas</news:title></news:news></url>
 </urlset>
