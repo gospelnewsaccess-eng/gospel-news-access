@@ -4,7 +4,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:29:45Z",
+      "last_checked": "2026-12-20T13:40:34Z",
       "last_item_count": 100,
       "last_status": "ok",
       "flagged_since": "2026-12-19T23:51:09Z"
@@ -13,7 +13,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:29:52Z",
+      "last_checked": "2026-12-20T13:40:39Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -21,7 +21,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:30:00Z",
+      "last_checked": "2026-12-20T13:40:43Z",
       "last_item_count": 100,
       "last_status": "ok",
       "flagged_since": "2026-12-19T23:51:17Z"
@@ -30,7 +30,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:30:08Z",
+      "last_checked": "2026-12-20T13:40:48Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -38,7 +38,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:30:15Z",
+      "last_checked": "2026-12-20T13:40:53Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -46,7 +46,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:30:22Z",
+      "last_checked": "2026-12-20T13:40:58Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -54,7 +54,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:30:29Z",
+      "last_checked": "2026-12-20T13:41:03Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -62,7 +62,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:30:37Z",
+      "last_checked": "2026-12-20T13:41:10Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -70,7 +70,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:30:44Z",
+      "last_checked": "2026-12-20T13:41:15Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -78,7 +78,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:30:51Z",
+      "last_checked": "2026-12-20T13:41:20Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -86,24 +86,23 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:31:00Z",
+      "last_checked": "2026-12-20T13:41:25Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
     "Google News: Tamela Mann": {
       "consecutive_zero": 0,
-      "consecutive_error": 1,
+      "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:31:09Z",
-      "last_item_count": 0,
-      "last_status": "error",
-      "last_error": "HTTP 429"
+      "last_checked": "2026-12-20T13:41:29Z",
+      "last_item_count": 100,
+      "last_status": "ok"
     },
     "Google News: Travis Greene": {
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:31:10Z",
+      "last_checked": "2026-12-20T13:41:35Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -111,7 +110,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:31:19Z",
+      "last_checked": "2026-12-20T13:41:40Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -119,7 +118,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:31:27Z",
+      "last_checked": "2026-12-20T13:41:45Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -127,15 +126,15 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:31:35Z",
-      "last_item_count": 76,
+      "last_checked": "2026-12-20T13:41:49Z",
+      "last_item_count": 75,
       "last_status": "ok"
     },
     "Google News: Erica Campbell": {
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:31:43Z",
+      "last_checked": "2026-12-20T13:41:54Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -143,15 +142,15 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:31:50Z",
-      "last_item_count": 61,
+      "last_checked": "2026-12-20T13:41:58Z",
+      "last_item_count": 62,
       "last_status": "ok"
     },
     "Google News: Ricky Dillard": {
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:31:58Z",
+      "last_checked": "2026-12-20T13:42:03Z",
       "last_item_count": 75,
       "last_status": "ok",
       "flagged_since": "2026-11-17T05:00:25Z"
@@ -160,7 +159,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:32:05Z",
+      "last_checked": "2026-12-20T13:42:08Z",
       "last_item_count": 71,
       "last_status": "ok"
     },
@@ -168,8 +167,8 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:32:12Z",
-      "last_item_count": 80,
+      "last_checked": "2026-12-20T13:42:12Z",
+      "last_item_count": 78,
       "last_status": "ok",
       "flagged_since": "2026-11-17T05:00:35Z"
     },
@@ -177,7 +176,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:32:19Z",
+      "last_checked": "2026-12-20T13:42:16Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -185,7 +184,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:32:27Z",
+      "last_checked": "2026-12-20T13:42:21Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -193,7 +192,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:32:34Z",
+      "last_checked": "2026-12-20T13:42:26Z",
       "last_item_count": 44,
       "last_status": "ok"
     },
@@ -201,7 +200,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:32:41Z",
+      "last_checked": "2026-12-20T13:42:31Z",
       "last_item_count": 100,
       "last_status": "ok",
       "flagged_since": "2026-11-17T05:01:05Z"
@@ -210,7 +209,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:32:48Z",
+      "last_checked": "2026-12-20T13:42:36Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -218,7 +217,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:32:55Z",
+      "last_checked": "2026-12-20T13:42:41Z",
       "last_item_count": 100,
       "last_status": "ok",
       "flagged_since": "2026-09-26T15:43:20Z"
@@ -227,7 +226,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:33:03Z",
+      "last_checked": "2026-12-20T13:42:46Z",
       "last_item_count": 100,
       "last_status": "ok",
       "flagged_since": "2026-09-26T15:43:28Z"
@@ -236,7 +235,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:33:10Z",
+      "last_checked": "2026-12-20T13:42:51Z",
       "last_item_count": 100,
       "last_status": "ok",
       "flagged_since": "2026-09-26T15:43:35Z"
@@ -245,8 +244,8 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:33:17Z",
-      "last_item_count": 42,
+      "last_checked": "2026-12-20T13:42:55Z",
+      "last_item_count": 41,
       "last_status": "ok",
       "flagged_since": "2026-09-26T15:43:43Z"
     },
@@ -254,25 +253,26 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:33:24Z",
+      "last_checked": "2026-12-20T13:43:00Z",
       "last_item_count": 48,
       "last_status": "ok",
       "flagged_since": "2026-09-26T15:43:50Z"
     },
     "Google News: Elevation Worship": {
       "consecutive_zero": 0,
-      "consecutive_error": 0,
+      "consecutive_error": 1,
       "flagged": false,
-      "last_checked": "2026-12-20T07:33:31Z",
-      "last_item_count": 100,
-      "last_status": "ok",
-      "flagged_since": "2026-09-26T15:44:00Z"
+      "last_checked": "2026-12-20T13:43:06Z",
+      "last_item_count": 0,
+      "last_status": "error",
+      "flagged_since": "2026-09-26T15:44:00Z",
+      "last_error": "HTTP 429"
     },
     "Google News: Brandon Lake": {
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:33:38Z",
+      "last_checked": "2026-12-20T13:43:07Z",
       "last_item_count": 100,
       "last_status": "ok",
       "flagged_since": "2026-09-26T15:44:06Z"
@@ -281,7 +281,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:33:45Z",
+      "last_checked": "2026-12-20T13:43:11Z",
       "last_item_count": 100,
       "last_status": "ok",
       "flagged_since": "2026-09-26T15:44:11Z"
@@ -290,7 +290,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:33:52Z",
+      "last_checked": "2026-12-20T13:43:16Z",
       "last_item_count": 100,
       "last_status": "ok",
       "flagged_since": "2026-09-26T15:44:20Z"
@@ -299,7 +299,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:33:59Z",
+      "last_checked": "2026-12-20T13:43:21Z",
       "last_item_count": 10,
       "last_status": "ok",
       "flagged_since": "2026-10-14T19:58:55Z"
@@ -308,7 +308,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:33:59Z",
+      "last_checked": "2026-12-20T13:43:21Z",
       "last_item_count": 10,
       "last_status": "ok"
     },
@@ -316,7 +316,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:34:01Z",
+      "last_checked": "2026-12-20T13:43:22Z",
       "last_item_count": 30,
       "last_status": "ok"
     },
@@ -324,7 +324,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:34:04Z",
+      "last_checked": "2026-12-20T13:43:25Z",
       "last_item_count": 50,
       "last_status": "ok",
       "flagged_since": "2026-09-20T09:11:20Z"
@@ -333,7 +333,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:34:06Z",
+      "last_checked": "2026-12-20T13:43:26Z",
       "last_item_count": 25,
       "last_status": "ok",
       "flagged_since": "2026-11-19T02:45:40Z"
@@ -342,7 +342,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:34:07Z",
+      "last_checked": "2026-12-20T13:43:26Z",
       "last_item_count": 50,
       "last_status": "ok"
     },
@@ -350,7 +350,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:34:08Z",
+      "last_checked": "2026-12-20T13:43:29Z",
       "last_item_count": 50,
       "last_status": "ok"
     },
@@ -358,7 +358,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:34:08Z",
+      "last_checked": "2026-12-20T13:43:30Z",
       "last_item_count": 10,
       "last_status": "ok",
       "flagged_since": "2026-09-20T09:11:20Z"
@@ -367,7 +367,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:34:10Z",
+      "last_checked": "2026-12-20T13:43:32Z",
       "last_item_count": 10,
       "last_status": "ok"
     },
@@ -375,7 +375,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:34:10Z",
+      "last_checked": "2026-12-20T13:43:32Z",
       "last_item_count": 10,
       "last_status": "ok"
     },
@@ -383,7 +383,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:34:11Z",
+      "last_checked": "2026-12-20T13:43:32Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -391,7 +391,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:34:11Z",
+      "last_checked": "2026-12-20T13:43:32Z",
       "last_item_count": 10,
       "last_status": "ok",
       "flagged_since": "2026-09-18T12:45:12Z"
@@ -400,7 +400,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:34:11Z",
+      "last_checked": "2026-12-20T13:43:33Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -408,7 +408,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:34:12Z",
+      "last_checked": "2026-12-20T13:43:33Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -416,8 +416,8 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:34:13Z",
-      "last_item_count": 73,
+      "last_checked": "2026-12-20T13:43:34Z",
+      "last_item_count": 69,
       "last_status": "ok",
       "flagged_since": "2026-12-19T13:56:56Z"
     },
@@ -425,11 +425,11 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-20T07:34:13Z",
+      "last_checked": "2026-12-20T13:43:34Z",
       "last_item_count": 100,
       "last_status": "ok"
     }
   },
-  "updated_at": "2026-12-20T07:29:44Z",
+  "updated_at": "2026-12-20T13:40:33Z",
   "flagged_feeds": []
 }
