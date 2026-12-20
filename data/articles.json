@@ -1,8 +1,188 @@
 {
-  "generated_at": "2026-12-20T13:49:39Z",
+  "generated_at": "2026-12-20T18:06:28Z",
   "story_count": 600,
-  "with_photo": 437,
+  "with_photo": 435,
   "items": [
+    {
+      "id": "04adefcdd3ad43b5",
+      "title": "This week on \"Sunday Morning\" (Dec. 20)",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0tN2l5X0ZkN21wVUxXU1V3Uzd6cjNiRmpoa2pDMFIwVElEV3hSbmJiUUJBZWRGNVNFblFnYWNCQkU4MGdMTHRCcDBXd1RRVEFWcU9PTVNvclJGU3Nib0JiTnEwYjVabEtaQXF6c2VqN3YyTHBYMUNYNQ?oc=5",
+      "summary": "This week on \"Sunday Morning\" (Dec. 20) CBS News",
+      "outlet": "CBS News",
+      "outlet_url": "https://www.cbsnews.com",
+      "source_feed": "Google News: Kirk Franklin",
+      "tier": 1,
+      "category": "artist",
+      "published": "2026-12-20T17:20:07Z",
+      "first_seen": "2026-12-20T18:06:28Z",
+      "image": null,
+      "breaking": true,
+      "breaking_expires_at": "2026-12-21T06:06:28Z",
+      "image_tried": "2026-12-20T18:06:28Z"
+    },
+    {
+      "id": "4099e58f3499ab99",
+      "title": "This week in Christian history: Desmond Tutu dies; Christmas Evans born; William How ordained",
+      "link": "https://www.christianpost.com/news/this-week-in-christian-history-desmond-tutu-dies.html",
+      "summary": "Events from this week in Christian history include the death of Desmond Tutu, the birth of Christmas Evans and the ordination of William Walsham How.",
+      "outlet": "The Christian Post",
+      "outlet_url": "",
+      "source_feed": "The Christian Post",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-20T17:05:52Z",
+      "first_seen": "2026-12-20T18:06:28Z",
+      "image": {
+        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273168_w_550_353.jpg?v=20261220121138",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "cff2c0c50145c62e",
+      "title": "Pope Leo XIV urges Rome parish to serve the most vulnerable",
+      "link": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-parish-visit-rome-advent-charity-st-robert-bellarmi.html",
+      "summary": "Visiting the Parish of St Robert Bellarmine for his final Advent visit to a Roman parish, Pope Leo XIV calls on communities to be rooted in unity, charity, and service to those on the margins. Read all",
+      "outlet": "Vatican News",
+      "outlet_url": "",
+      "source_feed": "Vatican News",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-20T17:01:00Z",
+      "first_seen": "2026-12-20T18:06:28Z",
+      "image": {
+        "url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/20/2026-12-20-visita-pastorale-alla-parrocchia-di-san-roberto-bella/1797784930047.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "1532a96bacf4dfe4",
+      "title": "7 countries where Christians faced severe persecution in 2026",
+      "link": "https://www.christianpost.com/news/7-countries-where-christians-faced-severe-persecution-in-2026.html",
+      "summary": "Christians in many parts of the world face restrictions on their faith or outright persecution, from limits on public worship to prison sentences, mob violence and mass killings. Here are seven of the worst examples of worsening Christian persecution around…",
+      "outlet": "The Christian Post",
+      "outlet_url": "",
+      "source_feed": "The Christian Post",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-20T16:56:00Z",
+      "first_seen": "2026-12-20T18:06:28Z",
+      "image": {
+        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273193_w_550_367_562_219.jpg?v=20261220120142",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "6f7570ceda902116",
+      "title": "Pope Leo XIV calls for ‘intelligent and dynamic charity’",
+      "link": "https://www.ewtnnews.com/vatican/pope-leo-xiv-calls-for-intelligent-and-dynamic-charity",
+      "summary": "During a pastoral visit to a Rome parish, the pope urged Christians to put their talents at the service of others and foster a culture of communion.",
+      "outlet": "Catholic News Agency",
+      "outlet_url": "",
+      "source_feed": "Catholic News Agency",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-20T16:33:07Z",
+      "first_seen": "2026-12-20T18:06:28Z",
+      "image": {
+        "url": "https://cdn.ewtn.com/v1/d447a797-6026-42bd-86c1-d370a9115973?f=auto",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "7420f22cd3e2f9ae",
+      "title": "Kirk Franklin performs \"A Better Christmas\"",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc1EzTmhtSi1BNGlnMVNiUW1mY3dFRDZTUE9iaDZ5WHZNd3BoRzJfUk56X1lKVEE1RWd6czdkVUNxYW5zcW5IYWY3S18tNkhFTjQxVi1NOG5jdkVBWEZLQ1U3aEpJSUFJNmp0ZGpWcEpxWms4Mnc3SzdxNFVJQ2gwX3Q3RjIzQWR3dFExLTQ3UFpiUQ?oc=5",
+      "summary": "Kirk Franklin performs \"A Better Christmas\" Yahoo",
+      "outlet": "Yahoo",
+      "outlet_url": "https://www.yahoo.com",
+      "source_feed": "Google News: Kirk Franklin",
+      "tier": 1,
+      "category": "artist",
+      "published": "2026-12-20T15:15:05Z",
+      "first_seen": "2026-12-20T18:06:28Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-20T18:06:28Z"
+    },
+    {
+      "id": "cfc1aa27a0f07cd8",
+      "title": "Kirk Franklin performs \"Joy to the World\"",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kLXlHWkpTWU9YRnlDcWVZS1dxYWY4bWhjeWNDZFNvakxfS2xzSmc4SHQzR2tyNjhuc05KZVQwRXI5bjNjWXpraDVLVGpoYzlVQUZmbG9FNmdmMXZQUXllSzFyX3RLdFF6T09JTjJ2OVBJdUxoYXYwRjB3?oc=5",
+      "summary": "Kirk Franklin performs \"Joy to the World\" CBS News",
+      "outlet": "CBS News",
+      "outlet_url": "https://www.cbsnews.com",
+      "source_feed": "Google News: gospel artist",
+      "tier": 1,
+      "category": "gospel",
+      "published": "2026-12-20T15:13:00Z",
+      "first_seen": "2026-12-20T18:06:28Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-20T18:06:28Z"
+    },
+    {
+      "id": "de4935dae27f6602",
+      "title": "Cardinal Pizzaballa in Gaza: 'You have not been abandoned'",
+      "link": "https://www.vaticannews.va/en/church/news/2026-12/cardinal-pizzaballa-in-gaza-you-have-not-been-abandoned.html",
+      "summary": "At the Church of the Holy Family in Gaza, the Latin Patriarch of Jerusalem presides over a Mass, during which several children receive their First Communion and Confirmation, and he shares that his prayer is that they keep hope alive \"and that the Child Jesus…",
+      "outlet": "Vatican News",
+      "outlet_url": "",
+      "source_feed": "Vatican News",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-20T14:57:00Z",
+      "first_seen": "2026-12-20T18:06:28Z",
+      "image": {
+        "url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/20/12/1797765434689.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "6848045ba7d54cbc",
+      "title": "Kirk Franklin performs \"O Come All Ye Faithful\"",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNkZwOTZ6V2podjZkME4yMmNFT2ppTUx4RUs3SmR5MUJsbzZVRzhBZEc3NVd4SkJsQlNsZ2RNbWdldDNGYjViN2xmMFJlYWxzZ250M3h1VVF5MVJPSEJ6TG53WENuUkVfc0swLWc0MjZzMWlORWRkZGZPZWc2cmx1eUxR?oc=5",
+      "summary": "Kirk Franklin performs \"O Come All Ye Faithful\" CBS News",
+      "outlet": "CBS News",
+      "outlet_url": "https://www.cbsnews.com",
+      "source_feed": "Google News: Kirk Franklin",
+      "tier": 1,
+      "category": "artist",
+      "published": "2026-12-20T14:53:00Z",
+      "first_seen": "2026-12-20T18:06:28Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-20T18:06:28Z"
+    },
+    {
+      "id": "262398b1e8a248d1",
+      "title": "The power of Kirk Franklin's message",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9kdXFTOFdObk8yRURMekRCVzNiS3dRRU9yQ2dSVnQtNHdiUmhsa3JvUHZjazlGRE1fZzN0a0hNNTFGbEFZa2xfdG43b20zLTA3ZTA2OTF5aHJ4blhscVhVZnJMdHNuRkQ2c19Hd3U0ZjZSMDA?oc=5",
+      "summary": "The power of Kirk Franklin's message CBS News",
+      "outlet": "CBS News",
+      "outlet_url": "https://www.cbsnews.com",
+      "source_feed": "Google News: gospel music",
+      "tier": 1,
+      "category": "gospel",
+      "published": "2026-12-20T14:35:00Z",
+      "first_seen": "2026-12-20T18:06:28Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-20T18:06:28Z"
+    },
     {
       "id": "8ade4704ea20cc32",
       "title": "Should Your Child See Avengers: Doomsday? 5 Questions Christian Parents Can Ask First",
@@ -5560,7 +5740,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-17T15:56:22Z"
+      "image_tried": "2026-12-20T18:06:28Z"
     },
     {
       "id": "c47150213beb607f",
@@ -5767,7 +5947,7 @@
       "image": null,
       "breaking": true,
       "breaking_expires_at": "2026-12-18T03:56:22Z",
-      "image_tried": "2026-12-17T15:56:22Z"
+      "image_tried": "2026-12-20T18:06:28Z"
     },
     {
       "id": "811a025bce72147d",
@@ -5803,7 +5983,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-17T15:56:22Z"
+      "image_tried": "2026-12-20T18:06:28Z"
     },
     {
       "id": "4491da99d1cf0e04",
@@ -5934,7 +6114,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-17T14:01:05Z"
+      "image_tried": "2026-12-20T18:06:28Z"
     },
     {
       "id": "5969315225590107",
@@ -6270,7 +6450,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-17T14:01:05Z"
+      "image_tried": "2026-12-20T18:06:28Z"
     },
     {
       "id": "3b667fd3f0bf52f2",
@@ -10890,190 +11070,6 @@
       "first_seen": "2026-12-15T13:51:47Z",
       "image": {
         "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33067/jc-chasez.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "103659072a99c830",
-      "title": "How to Clear a Sample: Lessons From the Gotye & Doechii Lawsuit",
-      "link": "https://rapzilla.com/2026-12-how-to-clear-a-sample-gotye-doechii-lawsuit/",
-      "summary": "Back in February, Doechii stood backstage at the GRAMMYs and thanked Gotye for clearing the sample on “Anxiety.” On Friday, Gotye sued her and said he never did. The Australian singer is asking for at least $10 million, and the whole mess is a free…",
-      "outlet": "Rapzilla",
-      "outlet_url": "",
-      "source_feed": "Rapzilla",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-15T12:12:21Z",
-      "first_seen": "2026-12-15T13:51:47Z",
-      "image": {
-        "url": "https://cdn.rapzilla.com/wp-content/uploads/2026/12/15071202/Header-1000x600-1.jpg",
-        "via": "og:image"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "3bb1964b57e424b0",
-      "title": "Did plantation preaching leave a lasting mark on the Black church? - The Atlanta Journal-Constitution",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObDdma0YyOFlpVTNpRkk0MGFlUENVUmphQlNBWXlFMVJkQURyanpWQUhYMmF5TXZPRjQza0xlM1BHNG9xaGRzaFEzTlN3RUJDeTlMTGN0Q19sLUVHRTN2RXpfTm5VWlBsMzczMC1LOGNVcWd4TmhWd09uM2dHWWZYVW1VOGRWUVlmS0NnY3FZbHpXV3VKVmNtN25EXzBaQUVOdV9NT0Fscl8?oc=5",
-      "summary": "Did plantation preaching leave a lasting mark on the Black church? The Atlanta Journal-Constitution",
-      "outlet": "The Atlanta Journal-Constitution",
-      "outlet_url": "https://www.ajc.com",
-      "source_feed": "Google News: Black church",
-      "tier": 1,
-      "category": "church",
-      "published": "2026-12-15T12:06:40Z",
-      "first_seen": "2026-12-15T13:51:47Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-18T16:25:10Z"
-    },
-    {
-      "id": "db0b9c1ceaa780de",
-      "title": "7 faith-filled Christmas movies, specials to watch this holiday season",
-      "link": "https://www.christianpost.com/news/7-faith-filled-christmas-movies-and-specials-to-watch.html",
-      "summary": "From biblical epics exploring the birth of Jesus Christ to heartwarming stories of redemption, forgiveness and the transformative power of faith, here are seven Christmas movies and specials to watch this holiday season.",
-      "outlet": "The Christian Post",
-      "outlet_url": "",
-      "source_feed": "The Christian Post",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-15T11:58:20Z",
-      "first_seen": "2026-12-15T13:51:47Z",
-      "image": {
-        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/29/272927_w_550_384.jpg?v=20261215065849",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "db3d9fbe66e3ed93",
-      "title": "Are NSYNC and Justin Timberlake Feuding? Joey Fatone Responds to Rift Reports After the Apple TV Docuseries",
-      "link": "https://www.jubileecast.com/articles/41899/20261215/nsync-justin-timberlake-rift-joey-fatone-responds-apple-tv-docuseries.htm",
-      "summary": "Are NSYNC and Justin Timberlake Feuding? Joey Fatone Responds to Rift Reports After the Apple TV Docuseries",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-15T11:57:43Z",
-      "first_seen": "2026-12-15T13:51:47Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33066/nsync.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "befca70f937a25a1",
-      "title": "Is NF Really on the ‘Beyond the Spider-Verse’ Soundtrack?",
-      "link": "https://rapzilla.com/2026-12-nf-spider-verse-soundtrack-viral-post/",
-      "summary": "NF isn’t on the Beyond the Spider-Verse soundtrack, no matter what your Facebook feed says. A viral post claims Metro Boomin dropped out of the project and that NF, Logic, Eminem, Dax, Hopsin, Joyner Lucas, Jelly Roll, Tom MacDonald, and AJR are in. However…",
-      "outlet": "Rapzilla",
-      "outlet_url": "",
-      "source_feed": "Rapzilla",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-15T11:20:07Z",
-      "first_seen": "2026-12-15T13:51:47Z",
-      "image": {
-        "url": "https://cdn.rapzilla.com/wp-content/uploads/2026/12/15061919/NF-Spider-Verse-header-1000x600-1.jpg",
-        "via": "og:image"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "e8d0b6c0dfa7dad0",
-      "title": "Baltimore and the architecture of Black collective life",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZGxsQUxOXzVqbFZDbnZyTElvNGlzUVF1dVFGOEdteEJhVW1Ud0RXRjRHRWc0c0xCVHhEc0oxMWd3R1hvZzlXRWRCQWxQZHFPSFZMOW41bkxEaE1UcGp0bjl4Z1JLVE1XVkJXS292R1I5S0pSUjNJUEt6aGpJWTk1NHZhMlNTOTZFY01rdlRzdDU?oc=5",
-      "summary": "Baltimore and the architecture of Black collective life Nonprofit Quarterly",
-      "outlet": "Nonprofit Quarterly",
-      "outlet_url": "https://nonprofitquarterly.org",
-      "source_feed": "Google News: Black church",
-      "tier": 1,
-      "category": "church",
-      "published": "2026-12-15T11:19:11Z",
-      "first_seen": "2026-12-15T13:51:47Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-18T16:25:10Z"
-    },
-    {
-      "id": "2a205003ae73ca18",
-      "title": "\"I Play Rocky\" Leaves Some Theaters as Digital Release Arrives: Here's How to Watch at Home",
-      "link": "https://www.jubileecast.com/articles/41898/20261215/was-i-play-rocky-pulled-from-theaters-digital-release-dec-15.htm",
-      "summary": "\"I Play Rocky\" Leaves Some Theaters as Digital Release Arrives: Here's How to Watch at Home",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-15T11:07:30Z",
-      "first_seen": "2026-12-15T13:51:47Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32489/i-play-rocky.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "f093d897570d1ed7",
-      "title": "What happens when the ‘Korean’ in K-pop turns to ‘Kingdom’?",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZmN3TnQ4ekxaMG85ZG9nUkdiblV4S1hLX25xRWYwR3p4YTNNbUc4dDdnWWhHNGl6Um53VlZGRExxV1dTMUlLVkNLUGY0THdLaDJndzZFdXlaT2llMlNRR0tVMTZjRkhWaktJSktybUdEZC16aTJtYnlISFU2WXF2aQ?oc=5",
-      "summary": "What happens when the ‘Korean’ in K-pop turns to ‘Kingdom’? Rapzilla",
-      "outlet": "Rapzilla",
-      "outlet_url": "https://rapzilla.com",
-      "source_feed": "Google News: gospel music",
-      "tier": 1,
-      "category": "gospel",
-      "published": "2026-12-15T11:05:46Z",
-      "first_seen": "2026-12-15T13:51:47Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-18T16:25:10Z"
-    },
-    {
-      "id": "6ae2e99cc0492cf5",
-      "title": "PEtER: What Happens When the ‘Korean’ in K-Pop Turns to ‘Kingdom’?",
-      "link": "https://rapzilla.com/2026-12-peter-what-happens-korean-k-pop-turns-kingdom/",
-      "summary": "If you didn’t know, Mr. International has had his finger on the pulse of Korean Pop (K-pop) since roughly 1999, before it was cool in America. As I grew up and became stronger in the faith, the lyrics became less appealing. I only followed a few artists. With…",
-      "outlet": "Rapzilla",
-      "outlet_url": "",
-      "source_feed": "Rapzilla",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-15T11:05:46Z",
-      "first_seen": "2026-12-15T13:51:47Z",
-      "image": {
-        "url": "https://cdn.rapzilla.com/wp-content/uploads/2026/12/15055848/%E2%9D%A4%EF%B8%8F-%F0%9F%93%B8-%E2%9D%A4-%EF%B8%8F%EA%B8%B0%EB%8F%85%EA%B5%90-%ED%81%AC%EB%A6%AC%EC%8A%A4%EC%B2%9C-%ED%94%84%EB%A1%9C%ED%95%84-%EB%AA%A8%EB%8D%B8-%ED%8B%B0%ED%9E%88%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4-e1797332647561.jpg",
-        "via": "og:image"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "6c2cdd53b69de239",
-      "title": "Is \"Avengers: Doomsday\" Family-Friendly? PG-13 for \"Bloody Images,\" Violence and Language: What Christian Parents Should Know",
-      "link": "https://www.jubileecast.com/articles/41897/20261215/is-avengers-doomsday-family-friendly-pg-13-bloody-images-christian-parents.htm",
-      "summary": "Is \"Avengers: Doomsday\" Family-Friendly? PG-13 for \"Bloody Images,\" Violence and Language: What Christian Parents Should Know",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-15T11:01:56Z",
-      "first_seen": "2026-12-15T13:51:47Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32707/avengers-doomsday.jpeg",
         "via": "media:content"
       },
       "breaking": false,
