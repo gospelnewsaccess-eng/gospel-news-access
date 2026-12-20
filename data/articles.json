@@ -1,8 +1,348 @@
 {
-  "generated_at": "2026-12-20T03:53:31Z",
+  "generated_at": "2026-12-20T07:29:44Z",
   "story_count": 600,
-  "with_photo": 431,
+  "with_photo": 437,
   "items": [
+    {
+      "id": "e92ba356f36c99be",
+      "title": "Talent alone isn’t enough to succeed in gospel music – DrAjokesings",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdG4waHhaeWNrdHoyWjRXOWt0ZEMzbHpjazNLUFViSjY4UHhleWJwMFNPTlZDdmEwUTRNTUk1c1FmT20xM25MMGV1ckFIN1VaR19tekZfd21CSi0yVmRzNk9JQ20ydmd5bUFqZzN3LWRqZzdQQXNBOTFncERwMWNBTFJrWklMUGlINUkwNW1tYUJENjh6NTRDdUVfb9IBoAFBVV95cUxPMVFYV1hGUThPYkt4S0ZPcTBWa1hGODl1UVFZWmtRMVNncDhzRm05MklOVkY5bUMxaHpGbjVELXFEVDh5eUI0NVdKQ0RxNm5OY1JDTnM4QTFxbF9NZHU2X3JhbGlQWDhLcExwTUdwUWZZdnFselI3aThLejYyWUFqUHRIVEJZVGd0aUt0dlUtRTR1bmxiYm1XQUhBTF9EM0hT?oc=5",
+      "summary": "Talent alone isn’t enough to succeed in gospel music – DrAjokesings The Nation Newspaper",
+      "outlet": "The Nation Newspaper",
+      "outlet_url": "https://thenationonlineng.net",
+      "source_feed": "Google News: gospel music",
+      "tier": 1,
+      "category": "gospel",
+      "published": "2026-12-20T07:14:52Z",
+      "first_seen": "2026-12-20T07:29:44Z",
+      "image": null,
+      "breaking": true,
+      "breaking_expires_at": "2026-12-20T19:29:44Z",
+      "image_tried": "2026-12-20T07:29:44Z"
+    },
+    {
+      "id": "372579d84359d79a",
+      "title": "Tenth Avenue North Invites Fans to Be Part of Their First-Ever Full-Length Live Album",
+      "link": "https://www.jubileecast.com/articles/42059/20261220/tenth-avenue-north-invites-fans-to-be-part-of-their-first-ever-full-length-live-album.htm",
+      "summary": "Tenth Avenue North Invites Fans to Be Part of Their First-Ever Full-Length Live Album",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-20T06:45:43Z",
+      "first_seen": "2026-12-20T07:29:44Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/28633/tenth-avenue-north.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "ca46f6a8e0fb8e79",
+      "title": "California Pastor Who Called Himself ‘New Age Moses’ Accused of Spending Nearly $2 Million in Donations While Church Members Slept on Floors",
+      "link": "https://www.jubileecast.com/articles/42058/20261220/california-pastor-who-called-himself-new-age-moses-accused-of-spending-nearly-2-million-in-donations-while-church-members-slept-on-floors.htm",
+      "summary": "California Pastor Who Called Himself ‘New Age Moses’ Accused of Spending Nearly $2 Million in Donations While Church Members Slept on Floors",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-20T06:38:48Z",
+      "first_seen": "2026-12-20T07:29:44Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33142/matthew-louis-wirgler.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "630f6b79c8e17ada",
+      "title": "Brian Thompson’s Son Shares His Faith as Luigi Mangione Receives 35-Year Prison Sentence",
+      "link": "https://www.jubileecast.com/articles/42057/20261220/brian-thompson-s-son-shares-his-faith-as-luigi-mangione-receives-35-year-prison-sentence.htm",
+      "summary": "Brian Thompson’s Son Shares His Faith as Luigi Mangione Receives 35-Year Prison Sentence",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-20T06:24:37Z",
+      "first_seen": "2026-12-20T07:29:44Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33141/luigi-mangione.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "744bb75fad326d9e",
+      "title": "Does Jay-Z Need Beyoncé to Save His Super Bowl Halftime Show? Debate Erupts Ahead of Valentine’s Day Performance",
+      "link": "https://www.jubileecast.com/articles/42056/20261220/does-jay-z-need-beyoncé-to-save-his-super-bowl-halftime-show-debate-erupts-ahead-of-valentine-s-day-performance.htm",
+      "summary": "Does Jay-Z Need Beyoncé to Save His Super Bowl Halftime Show? Debate Erupts Ahead of Valentine’s Day Performance",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-20T06:18:26Z",
+      "first_seen": "2026-12-20T07:29:44Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/30944/beyonce-and-jayz.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "d375c49efb37f1ac",
+      "title": "‘60 Minutes’ Investigates How a Secret Affair Unraveled a Massive AI Chip Scandal Involving China and Nvidia",
+      "link": "https://www.jubileecast.com/articles/42055/20261220/60-minutes-investigates-how-a-secret-affair-unraveled-a-massive-ai-chip-scandal-involving-china-and-nvidia.htm",
+      "summary": "‘60 Minutes’ Investigates How a Secret Affair Unraveled a Massive AI Chip Scandal Involving China and Nvidia",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-20T06:14:30Z",
+      "first_seen": "2026-12-20T07:29:44Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32606/jensen-huang.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "94db94a1642cca1c",
+      "title": "What Happens in the Avengers: Doomsday Post-Credits Scene? The Red Hulks, Dinosaurs and Secret Wars Clue Explained (Spoilers)",
+      "link": "https://www.jubileecast.com/articles/42054/20261220/avengers-doomsday-post-credits-scene-explained-red-hulks-dinosaurs-secret-wars.htm",
+      "summary": "What Happens in the Avengers: Doomsday Post-Credits Scene? The Red Hulks, Dinosaurs and Secret Wars Clue Explained (Spoilers)",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-20T06:09:24Z",
+      "first_seen": "2026-12-20T07:29:44Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33120/dr-doom.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "50ee9f34a46ef9c5",
+      "title": "Star Wars Is Coming to Super Bowl LXI: C-3PO Returns for an Animated Family Telecast",
+      "link": "https://www.jubileecast.com/articles/42053/20261220/star-wars-funday-football-super-bowl-lxi-animated-telecast-how-to-watch.htm",
+      "summary": "Star Wars Is Coming to Super Bowl LXI: C-3PO Returns for an Animated Family Telecast",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-20T05:25:35Z",
+      "first_seen": "2026-12-20T07:29:44Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33139/star-wars.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "fef0cc10d6d8d2e4",
+      "title": "China Cancels ‘Dune: Part Three’ Premiere After Dalai Lama Comments Spark Controversy",
+      "link": "https://www.jubileecast.com/articles/42052/20261220/china-cancels-dune-part-three-premiere-after-dalai-lama-comments-spark-controversy.htm",
+      "summary": "China Cancels ‘Dune: Part Three’ Premiere After Dalai Lama Comments Spark Controversy",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-20T05:19:23Z",
+      "first_seen": "2026-12-20T07:29:44Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32961/dune.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "035ad9a0e724f4c9",
+      "title": "Jason Momoa Makes Surprise ‘SNL’ Appearance as Timothée Chalamet Celebrates ‘Dune: Part Three’ Opening Weekend",
+      "link": "https://www.jubileecast.com/articles/42051/20261220/jason-momoa-makes-surprise-snl-appearance-as-timothée-chalamet-celebrates-dune-part-three-opening-weekend.htm",
+      "summary": "Jason Momoa Makes Surprise ‘SNL’ Appearance as Timothée Chalamet Celebrates ‘Dune: Part Three’ Opening Weekend",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-20T05:17:01Z",
+      "first_seen": "2026-12-20T07:29:44Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33131/timoth-e-chalamet.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "f1c132825922bedb",
+      "title": "‘Avengers: Doomsday’ Could Fall Short of ‘Spider-Man’ Weekend Record Despite Historic $180 Million Opening Day",
+      "link": "https://www.jubileecast.com/articles/42050/20261220/avengers-doomsday-could-fall-short-of-spider-man-weekend-record-despite-historic-180-million-opening-day.htm",
+      "summary": "‘Avengers: Doomsday’ Could Fall Short of ‘Spider-Man’ Weekend Record Despite Historic $180 Million Opening Day",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-20T05:15:21Z",
+      "first_seen": "2026-12-20T07:29:44Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32798/avengers-doomsday.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "9b6a6958b777bcd6",
+      "title": "Jennifer Lopez’s Ex Casper Smart Arrested on Felony Domestic Violence Allegations, Released on $50,000 Bond",
+      "link": "https://www.jubileecast.com/articles/42049/20261220/jennifer-lopez-s-ex-casper-smart-arrested-on-felony-domestic-violence-allegations-released-on-50-000-bond.htm",
+      "summary": "Jennifer Lopez’s Ex Casper Smart Arrested on Felony Domestic Violence Allegations, Released on $50,000 Bond",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-20T05:08:38Z",
+      "first_seen": "2026-12-20T07:29:44Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33138/casper-smart.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "307a28c30bd91753",
+      "title": "Travel: A long weekend in Washington’s Snohomish County",
+      "link": "https://www.christianpost.com/news/travel-a-long-weekend-in-washingtons-snohomish-county.html",
+      "summary": "Sometimes the destination isn’t the big city but its suburbs. That was the case on a recent trip to Washington state, which took me to Everett, the seat of Snohomish County, about 30 miles from downtown Seattle.",
+      "outlet": "The Christian Post",
+      "outlet_url": "",
+      "source_feed": "The Christian Post",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-20T05:03:46Z",
+      "first_seen": "2026-12-20T07:29:44Z",
+      "image": {
+        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273190_w_550_367_731_425.jpg?v=20261220000045",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "01395124bedbecb3",
+      "title": "World Vision brings Christmas joy to Venezuelan children displaced by earthquakes",
+      "link": "https://www.christianpost.com/news/world-vision-brings-christmas-joy-to-venezuelan-children.html",
+      "summary": "Months after twin earthquakes devastated parts of Venezuela, depriving children and families of their homes and loved ones, World Vision is working to restore hope and provide a little Christmas joy in a time of darkness and grief.",
+      "outlet": "The Christian Post",
+      "outlet_url": "",
+      "source_feed": "The Christian Post",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-20T05:02:00Z",
+      "first_seen": "2026-12-20T07:29:44Z",
+      "image": {
+        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273185_w_550_309.jpg?v=20261220000006",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "6b2cbb89c7a5828b",
+      "title": "Ukraine's Christmas truce isn't peace. Russia knows it",
+      "link": "https://www.christianpost.com/voices/ukraines-christmas-truce-isnt-peace-russia-knows-it.html",
+      "summary": "Nearly five years into the full-scale war, Ukrainians are still holding on to their faith. On Christmas Eve, many will gather in churches damaged by Russian strikes to pray for an end to the sirens, blackouts and bombardments. A holiday truce may give them a…",
+      "outlet": "The Christian Post",
+      "outlet_url": "",
+      "source_feed": "The Christian Post",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-20T05:01:16Z",
+      "first_seen": "2026-12-20T07:29:44Z",
+      "image": {
+        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273184_w_550_397_594_228.jpg?v=20261219235911",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "bfdd42e751c58f93",
+      "title": "Why do we sing at Christmas?",
+      "link": "https://www.christianpost.com/voices/why-do-we-sing-at-christmas.html",
+      "summary": "Even people who rarely sing find their voices at Christmas. Familiarity draws us in, and the songs we learn in church stay with us for life. That's why carols remain one of the most powerful ways the church teaches and remembers the faith.",
+      "outlet": "The Christian Post",
+      "outlet_url": "",
+      "source_feed": "The Christian Post",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-20T05:00:00Z",
+      "first_seen": "2026-12-20T07:29:44Z",
+      "image": {
+        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273182_w_550_366.jpg?v=20261219235828",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "1f9b2febb7a4c3d9",
+      "title": "The Greatest Gift You Can Give This Christmas — A Christmas Celebration Worldwide Evangelistic Campaign, with Daniel Whyte III",
+      "link": "https://blackchristiannews.com/the-greatest-gift-you-can-give-this-christmas-a-christmas-celebration-worldwide-evangelistic-campaign-with-daniel-whyte-iii/?utm_source=rss&utm_medium=rss&utm_campaign=the-greatest-gift-you-can-give-this-christmas-a-christmas-celebration-worldwide-evangelistic-campaign-with-daniel-whyte-iii",
+      "summary": "God gave the world the greatest gift in Jesus Christ. Watch the Christmas video shared for 12 years, with noted voices on Jesus, and consider giving your life to Him. The post The Greatest Gift You Can Give This Christmas — A Christmas Celebration Worldwide…",
+      "outlet": "Black Christian News Network",
+      "outlet_url": "",
+      "source_feed": "Black Christian News Network",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-20T04:45:30Z",
+      "first_seen": "2026-12-20T07:29:44Z",
+      "image": {
+        "url": "https://blackchristiannews.com/wp-content/uploads/2026/12/thumb.jpg",
+        "via": "og:image"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "cbee4f6f63b1be82",
+      "title": "Tom Cruise Calls \"Mr. Irrelevant\" Inspiring: What to Know About John Tuggle's True Story Before Christmas Day",
+      "link": "https://www.jubileecast.com/articles/42048/20261219/tom-cruise-mr-irrelevant-screening-david-corenswet-john-tuggle-christmas-day.htm",
+      "summary": "Tom Cruise Calls \"Mr. Irrelevant\" Inspiring: What to Know About John Tuggle's True Story Before Christmas Day",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-20T04:18:31Z",
+      "first_seen": "2026-12-20T07:29:44Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33137/tom-cruise-david-corenswet.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
     {
       "id": "c86fa6409a7f8d3a",
       "title": "‘They don’t share our faith’: Turning Point’s AmFest speakers take aim at immigration, Islam",
@@ -34,6 +374,25 @@
       "first_seen": "2026-12-20T03:53:31Z",
       "image": {
         "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33135/hank-williams-jr.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "ddd47c1cb799ab52",
+      "title": "Church of England bishops' seats in jeopardy as Burnham moves to abolish House of Lords",
+      "link": "https://www.christianpost.com/news/burnham-plan-to-abolish-house-of-lords-threatens-bishops-seats.html",
+      "summary": "Questions have been raised over the future of bishops in Parliament after Prime Minister Andy Burnham unveiled plans to abolish the House of Lords and replace it with an elected second chamber.",
+      "outlet": "The Christian Post",
+      "outlet_url": "",
+      "source_feed": "The Christian Post",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-20T03:32:49Z",
+      "first_seen": "2026-12-20T07:29:44Z",
+      "image": {
+        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273192_w_550_367_671_316.jpg?v=20261219225643",
         "via": "media:content"
       },
       "breaking": false,
@@ -900,6 +1259,23 @@
       "breaking_expires_at": null
     },
     {
+      "id": "85d17ab443d0824a",
+      "title": "Nominations In Country, Gospel, Christian Music, Blues, Folk, Americana & More | 2026 GRAMMYS",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaW8tVXVqSjNoOXNxYWlQWnRMV1NMWmdVZ3hEMmh2bzRqMVVhbzJweVE1MjR6aGRjOWF0WUVZbFFQcEVBYktXRHpSa2lua2h2Ym9tVGxmUVNWTUo3YS1fNzU3X3VoR1hsY1hpaHBwWW9FT3k4b1E1UWtZdWxERWxfYVN1NVF2anMwY3IwLWViMkkyNllYaFplMkhLY056cU9SdmZ4MmJmSlZ6UQ?oc=5",
+      "summary": "Nominations In Country, Gospel, Christian Music, Blues, Folk, Americana & More | 2026 GRAMMYS Grammy",
+      "outlet": "Grammy",
+      "outlet_url": "https://www.grammy.com",
+      "source_feed": "Google News: Christian music",
+      "tier": 1,
+      "category": "christian-music",
+      "published": "2026-12-19T11:43:21Z",
+      "first_seen": "2026-12-20T07:29:44Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-20T07:29:44Z"
+    },
+    {
       "id": "fd0ec10eeba9e2e0",
       "title": "State Department Designates Maniac Murder Cult a Terrorist Group",
       "link": "https://mycharisma.com/news/state-department-designates-maniac-murder-cult-a-terrorist-group/",
@@ -1213,6 +1589,23 @@
       },
       "breaking": false,
       "breaking_expires_at": null
+    },
+    {
+      "id": "93fe5242a7fcbab7",
+      "title": "Gospel music program announced - The Argus-Press",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80RFJ5aGtMZmhZN2lySzdtcjZ1RXhkTE9PbXA3RDdqTUJIcGxSc1ptc1paSDRKdEFob202c3RseXh6dUNVY0pkZ3dFZFlxcUhKUmgwemh3YXNsRC12LUdpdWg1MjEwT0lpX1VPc01CVEFYZjhkQmJaSDVFMC0?oc=5",
+      "summary": "Gospel music program announced The Argus-Press",
+      "outlet": "The Argus-Press",
+      "outlet_url": "https://www.argus-press.com",
+      "source_feed": "Google News: gospel music",
+      "tier": 1,
+      "category": "gospel",
+      "published": "2026-12-19T08:02:07Z",
+      "first_seen": "2026-12-20T07:29:44Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-20T07:29:44Z"
     },
     {
       "id": "70159139e9388471",
@@ -6390,7 +6783,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-17T03:53:56Z"
+      "image_tried": "2026-12-20T07:29:44Z"
     },
     {
       "id": "7a2b8a537a1da8ed",
@@ -10593,7 +10986,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-17T03:53:56Z"
+      "image_tried": "2026-12-20T07:29:44Z"
     },
     {
       "id": "fe18ce3cfdde93a4",
@@ -10682,387 +11075,6 @@
       "image": {
         "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32856/the-voice.jpeg",
         "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "94e034444f55f1ea",
-      "title": "\"Avengers: Doomsday\" Receives Surprisingly Mixed First Reactions",
-      "link": "https://www.jubileecast.com/articles/41889/20261215/avengers-doomsday-first-reactions-are-in-darker-than-infinity-war-a-shocking-ending-and-robert-downey-jr-s-doctor-doom-steal-the-headlines.htm",
-      "summary": "Avengers: Doomsday First Reactions Are In: Darker Than Infinity War, a Shocking Ending and Robert Downey Jr.’s Doctor Doom Steal the Headlines",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-15T06:19:36Z",
-      "first_seen": "2026-12-15T10:42:26Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32798/avengers-doomsday.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "946682a80257657c",
-      "title": "\"Avengers: Doomsday\" Premiere Turns Emotional as Marvel Honors Late X-Men Legend Patrick Stewart",
-      "link": "https://www.jubileecast.com/articles/41888/20261215/avengers-doomsday-premiere-turns-emotional-as-marvel-honors-late-x-men-legend-patrick-stewart.htm",
-      "summary": "Avengers: Doomsday Premiere Turns Emotional as Marvel Honors Late X-Men Legend Patrick Stewart",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-15T05:53:30Z",
-      "first_seen": "2026-12-15T10:42:26Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32413/patrick-stewart.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "46a8c6b51c5b33a1",
-      "title": "Dionne Warwick Announces Retirement at 86, Bids Emotional Farewell After 66 Years on Stage",
-      "link": "https://www.jubileecast.com/articles/41887/20261215/dionne-warwick-announces-retirement-at-86-bids-emotional-farewell-after-66-years-on-stage.htm",
-      "summary": "Dionne Warwick Announces Retirement at 86, Bids Emotional Farewell After 66 Years on Stage",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-15T05:49:49Z",
-      "first_seen": "2026-12-15T10:42:26Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/24601/dionne-warwick.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "a93ccac449778d55",
-      "title": "Best Christian Music of 2026",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKcVIzM1U4RkQ4d19rdk9aTVpld0JOMU1YZlVScVFYVWFvdkxKOFoxU193LWtXTl9Tc2FqNFN3cFUtTnRCV2d1UG1DT2lTNlVrZ3pSTXkzd3hrU2Vxamprc01LdmR5SGJnX1UxVS1kVnFPTnlzQVFXUg?oc=5",
-      "summary": "Best Christian Music of 2026 The Gospel Coalition",
-      "outlet": "The Gospel Coalition",
-      "outlet_url": "https://www.thegospelcoalition.org",
-      "source_feed": "Google News: gospel music",
-      "tier": 1,
-      "category": "gospel",
-      "published": "2026-12-15T05:03:00Z",
-      "first_seen": "2026-12-15T10:42:26Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-18T13:49:50Z"
-    },
-    {
-      "id": "459715a1896d5489",
-      "title": "Joe Henley Wins ‘The Voice’ Season 30, Giving Riley Green His First Championship in Stunning Debut Season",
-      "link": "https://www.jubileecast.com/articles/41886/20261214/joe-henley-wins-the-voice-season-30-giving-riley-green-his-first-championship-in-stunning-debut-season.htm",
-      "summary": "Joe Henley Wins ‘The Voice’ Season 30, Giving Riley Green His First Championship in Stunning Debut Season",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-15T04:02:56Z",
-      "first_seen": "2026-12-15T10:42:26Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33063/joe-henley.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "28c733cb5919e12f",
-      "title": "Why Amazon Prime Video Passed on ‘The Chosen’ Christmas Special Before Fox Picked It Up",
-      "link": "https://www.jubileecast.com/articles/41885/20261214/why-amazon-prime-video-passed-on-the-chosen-christmas-special-before-fox-picked-it-up.htm",
-      "summary": "Why Amazon Prime Video Passed on ‘The Chosen’ Christmas Special Before Fox Picked It Up",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-15T03:37:41Z",
-      "first_seen": "2026-12-15T03:54:30Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32715/the-chosen-the-three-kings.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "7d2251e237237d72",
-      "title": "The Voice Finale: Riley Green and Joe Henley Bring Faith to NBC’s Stage With “Jesus Saves”",
-      "link": "https://www.jubileecast.com/articles/41884/20261214/the-voice-finale-riley-green-and-joe-henley-bring-faith-to-nbc-s-stage-with-jesus-saves.htm",
-      "summary": "The Voice Finale: Riley Green and Joe Henley Bring Faith to NBC’s Stage With “Jesus Saves”",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-15T03:29:59Z",
-      "first_seen": "2026-12-15T03:54:30Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33062/riley-green-and-joe-henley.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "6416a700c7239541",
-      "title": "The Voice Season 30 Finale: Joe Henley Floods TikTok Voting as Fans Predict Riley Green’s First Victory",
-      "link": "https://www.jubileecast.com/articles/41883/20261214/the-voice-season-30-finale-joe-henley-floods-tiktok-voting-as-fans-predict-riley-green-s-first-victory.htm",
-      "summary": "The Voice Season 30 Finale: Joe Henley Floods TikTok Voting as Fans Predict Riley Green’s First Victory",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-15T03:05:27Z",
-      "first_seen": "2026-12-15T03:54:30Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32887/joe-henley.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "0f9c5d82e2a3cdd1",
-      "title": "Kyle Davis Didn't Expect to Go Any Further, and Viewers Carried Him All the Way to The Voice Finale",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaS0xaVB0X20xV3JNdWxvUTB2TlVvbnVHTzhSbVB3b2x6LUFFVUM3TF9ENHNoak1kaVRJMzJfVG9XMWQ4SDFDbnhVOGZfQ1hQdGRwOUQ3Vk9ubnFnc29KWmpFYlZoQUt4NzBrTU9SS1FVRlBVdlBaRkJTYXhDaTFRWDJueFVKUHBOMnJGNDFpbjdVWWh4aVRJZXlGQlhtUWY2V0pUTjhiYkdMSDJVRjFZZnljeEY1MVdzU2RjUFByazFsTDhrRzZ3RFU4dHZ6Rmh6THc?oc=5",
-      "summary": "Kyle Davis Didn't Expect to Go Any Further, and Viewers Carried Him All the Way to The Voice Finale Country Thang Daily",
-      "outlet": "Country Thang Daily",
-      "outlet_url": "https://www.countrythangdaily.com",
-      "source_feed": "Google News: gospel artist",
-      "tier": 1,
-      "category": "gospel",
-      "published": "2026-12-15T02:56:27Z",
-      "first_seen": "2026-12-15T03:54:30Z",
-      "image": null,
-      "breaking": true,
-      "breaking_expires_at": "2026-12-15T15:54:30Z",
-      "image_tried": "2026-12-18T10:15:10Z"
-    },
-    {
-      "id": "314439a2f32487a7",
-      "title": "Faith meets technology in new AI powered dating coach - BYU-Idaho",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdTRsUVBuWlNrTE5hRzNrUUlSZ2I5eDhIZmhjSjVtV0E3WFZ1dG0xUTlYaGZmczI0aHZSTy1wdVhHMlA3RTZKZlJYem5ybHBRUkpWMER6c29RVWU4Mk9kVmU2TF93UGtSc2d2aEQtTjJrOWhfX000bzAydzNlcTdJdURPaWpHOWQ1R3o1WW00Z2FwZDhrLWc?oc=5",
-      "summary": "Faith meets technology in new AI powered dating coach BYU-Idaho",
-      "outlet": "BYU-Idaho",
-      "outlet_url": "https://www.byui.edu",
-      "source_feed": "Google News: faith and AI",
-      "tier": 1,
-      "category": "tech",
-      "published": "2026-12-15T02:45:44Z",
-      "first_seen": "2026-12-15T10:42:26Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-18T13:49:50Z"
-    },
-    {
-      "id": "4efa8f0ed5f56190",
-      "title": "AI Chatbots Started A Strange Digital Religion; Thousands Of Users Became Followers: What Is Spiralism?",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdnJOZjFnN3FfWEtJQjM3RWJLd3MyZXFLSGUzNjBnVjNmeV9SclBpc2RZM2VianZwVElyNkhrV1lDN284TmE5aDZpQkxJU1F4YTNrc2cxWEJuMFA5N2YzZVN5MUpGc1l4T1dvSktiNDlmMTVHVVJxMVZ0eUVqUkRWZnliUjVRTEFNMC1DWG5YYkFZaG44MnZDQm5UY0dVaUJaWGwycTZkQ081OVRySG1xWHFrSnh3Z3BLaUFPLUluQnpsMnIyM0J4Z2hxSTNXQmctU1dOZmowa2tVN05nV21rSDV0MGp1Ry1BRUHSAfIBQVVfeXFMUDBhZ3lOaGVVSU1NX3ZHU0NaV0xOTFRXTDZXaHdseS1OVWYtX0JPeld1MWd5TFpmZTZMdXJNSExtUjN4NzdVZnp5Y1NXdzZDenlybEFYUVRKVmRHTjFfV2J6NFlFOEhZcjV3VWozMldleE82Mi01bTVRaDVReHljOWJhYmYxdE5CcFJhWGU5NWpIQk54MVRpUDg5V0g4SkZUajA0VDA3UkNzbVNYZ1dLZHZsZzFuY010ZlB0OW5qcmprVFJ5LU11U1RBVDR2MUlSVjVPS0prQ2RYX256WDRqWVFfcl9RbmhmTk93cGtUc053Q0E?oc=5",
-      "summary": "AI Chatbots Started A Strange Digital Religion; Thousands Of Users Became Followers: What Is Spiralism? NDTV",
-      "outlet": "NDTV",
-      "outlet_url": "https://www.ndtv.com",
-      "source_feed": "Google News: faith and AI",
-      "tier": 1,
-      "category": "tech",
-      "published": "2026-12-15T02:32:08Z",
-      "first_seen": "2026-12-15T03:54:30Z",
-      "image": null,
-      "breaking": true,
-      "breaking_expires_at": "2026-12-15T15:54:30Z",
-      "image_tried": "2026-12-18T10:15:10Z"
-    },
-    {
-      "id": "8133d48490a5be4d",
-      "title": "Richard Smallwood Tribute Medley from the 57th Annual GMA Dove Awards Set for Worldwide Release December 4 - The Florida Times-Union",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOckFhRWtfb0FRX3NqY19PeW1waEF1LUhiUjBjTzkzbE1YODM0RW5acHJFUmpFLTBNMW5PWEJObzNUa0hvSzFwT0dEemx2d3E1S01hOW1nMGxmbWJrVHd3WkVTaURtZTB4Q05FaFN6VGc5S2NpdGVOMjlCWXdDVW9SeGdWWmVZcUhJMTdSQlV1enJJQm03d3pxZUN6bVZxMF9IbFdXZTZQRmFTMDk1bFllZHVrY1ZNcjhpNzFEUjJuQlNpSFd4TF82N0NJNVcxVHBoX3hfRTg3dWVnaTc5a3o1UldkM2ZOWlo5Y0RlU0pLbGdzUWxrWnMw?oc=5",
-      "summary": "Richard Smallwood Tribute Medley from the 57th Annual GMA Dove Awards Set for Worldwide Release December 4 The Florida Times-Union",
-      "outlet": "The Florida Times-Union",
-      "outlet_url": "https://www.jacksonville.com",
-      "source_feed": "Google News: Donald Lawrence",
-      "tier": 1,
-      "category": "artist",
-      "published": "2026-12-15T01:23:12Z",
-      "first_seen": "2026-12-15T19:49:40Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-18T19:53:20Z"
-    },
-    {
-      "id": "5eff2dbadf8500cd",
-      "title": "Oldest Black church in Nebraska targeted by vandals, pastor calls attack 'deliberate'",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSHptblBaS0ZLaXU3OXl0bmFETTc1NDFMQmF2Z2NFYUhkaTVoRC1id3UtWHBoNV8xeTZLRWVUUmpwTFRWcXJUam55VzNuY2c2UXRheGV1SXdIWF93U2QyaXJvVmVMM1RHRDN0YVB1WER2WWdMSl9nSmpkTEFyOGFKazR1X1V4QTlNeEtWcmQ1X2FybFMxZjBWYVFpYkFORllTdlJZdmdfczRzd3Bxektic05KdTJzTWg2V1ZpQUlKaFdwWExL?oc=5",
-      "summary": "Oldest Black church in Nebraska targeted by vandals, pastor calls attack 'deliberate' KMTV 3 News Now Omaha",
-      "outlet": "KMTV 3 News Now Omaha",
-      "outlet_url": "https://www.3newsnow.com",
-      "source_feed": "Google News: Black church",
-      "tier": 1,
-      "category": "church",
-      "published": "2026-12-15T00:54:58Z",
-      "first_seen": "2026-12-15T19:49:40Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-18T19:53:20Z"
-    },
-    {
-      "id": "161729c9e5896c77",
-      "title": "The Voice Season 30 Finale: Joe Henley Surges to 75% Winning Odds as Riley Green Faces Reported Warning Over Ella Langley Drama",
-      "link": "https://www.jubileecast.com/articles/41882/20261214/the-voice-season-30-finale-joe-henley-surges-to-75-winning-odds-as-riley-green-faces-reported-warning-over-ella-langley-drama.htm",
-      "summary": "The Voice Season 30 Finale: Joe Henley Surges to 75% Winning Odds as Riley Green Faces Reported Warning Over Ella Langley Drama",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-15T00:39:35Z",
-      "first_seen": "2026-12-15T03:54:30Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/31908/the-voice.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "152ae108c6c37fa8",
-      "title": "Russia announces ceasefire in Ukraine for Catholic and Orthodox Christmas, the New Year",
-      "link": "https://www.ewtnnews.com/world/europe/russia-says-it-will-cease-hostilities-for-catholic-and-orthodox-christmas-and-for-the-new-year",
-      "summary": "During the ceasefires, “all artillery fire, missile strikes, air strikes, precision-guided weapons of all types, and unmanned aerial vehicles will be completely suspended” in Ukraine, Russia said.",
-      "outlet": "Catholic News Agency",
-      "outlet_url": "",
-      "source_feed": "Catholic News Agency",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-15T00:39:14Z",
-      "first_seen": "2026-12-15T03:54:30Z",
-      "image": {
-        "url": "https://cdn.ewtn.com/v1/1fee2e56-ead6-465f-b357-3ef24e6d888b?f=auto",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "65b47c8a8d23d201",
-      "title": "Kevin Hart Says Druski's Netflix Megachurch Parody Is All in Good Fun",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSmxvVnlybjZtNFJCSlJTSnR2SklqY1pmNy1sdExUWTdDcW1ZaGdJOWVrR1l2cm03WTBGemtjU1dtN3AyTEk1TzMtYjdTSkVTSXRLbDNzdENSaEpRS3dCTUdrZTVfcl9kN28wVnFYUTFCd2x4azBCX1F4cEUzM2VJM2wxUUVoeVREdUthay1ILV9tSUxjejYwX2dEcDhpYUc2TWVV?oc=5",
-      "summary": "Kevin Hart Says Druski's Netflix Megachurch Parody Is All in Good Fun Yahoo",
-      "outlet": "Yahoo",
-      "outlet_url": "https://www.yahoo.com",
-      "source_feed": "Google News: megachurch",
-      "tier": 1,
-      "category": "church",
-      "published": "2026-12-15T00:30:00Z",
-      "first_seen": "2026-12-15T10:42:26Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-18T13:49:50Z"
-    },
-    {
-      "id": "966d84a50f57a476",
-      "title": "3 Republicans urge Trump to confront Christian persecution with Nigerian president at G20 Summit",
-      "link": "https://www.ewtnnews.com/world/us/3-republicans-urge-trump-to-confront-christian-persecution-with-nigerian-president-at-g20-summit",
-      "summary": "Trump hasn’t commented on the recent slaughter of more than 130 Nigerians in Christian communities, though Nigeria’s president thanked him for U.S. support in the fight against terrorism in Africa.",
-      "outlet": "Catholic News Agency",
-      "outlet_url": "",
-      "source_feed": "Catholic News Agency",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-14T23:44:33Z",
-      "first_seen": "2026-12-14T23:54:04Z",
-      "image": {
-        "url": "https://cdn.ewtn.com/v1/a6486e43-164c-4c9d-aedb-747fb85b7e17?f=auto",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "c9e9b89cb91c7b92",
-      "title": "Kenyan bishop warns newly ordained priests and deacons against alcohol abuse",
-      "link": "https://www.ewtnnews.com/world/africa/kenyan-bishop-warns-newly-ordained-priests-and-deacons-against-alcohol-abuse",
-      "summary": "Bishop Cleophas Oseso Tuka of the Diocese of Nakuru gave the warning in his Dec. 8 ordination homily, calling the priests and deacons to fidelity to Christ and service to their people.",
-      "outlet": "Catholic News Agency",
-      "outlet_url": "",
-      "source_feed": "Catholic News Agency",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-14T23:35:00Z",
-      "first_seen": "2026-12-14T19:53:47Z",
-      "image": {
-        "url": "https://cdn.ewtn.com/v1/c43d0d3b-ae3f-4278-a0fa-1a46327ba19d?f=auto",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "326772b1171cf0d2",
-      "title": "Druski’s Netflix comedy sparks debate over culture of the Black Church",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQbDF5RnlnbVhtV0pnb1d1ZThyR2pod3NfQTY3cVdZVkU1QklPRkFNRnBfLXJaSnhmN3ZDd0JMRVdEZUdvY1A4QVd5Q05wQTFhX2VXZXVOMzl2MDVoeC1yc1FkMFJ3cUZJeEVqbW84eDZtNzFOTUlDeHUtdWlPRTU2TUZnVVNseWhtUy1rb3ZLLVJ4a010cnBURHo1WUIydm9XT3VHaThORTdlOXByZE1YSG5SNVZsVUNNOTF4UjVzWlJxVXcyWkN3aVB5ZTZ4NmVGLVR5Qkl5TnhYR3dFV3hHU25yUC1rcTRobjdraG1USXl2VjB5cnV2ZQ?oc=5",
-      "summary": "Druski’s Netflix comedy sparks debate over culture of the Black Church 11Alive.com",
-      "outlet": "11Alive.com",
-      "outlet_url": "https://www.11alive.com",
-      "source_feed": "Google News: Black church",
-      "tier": 1,
-      "category": "church",
-      "published": "2026-12-14T23:08:00Z",
-      "first_seen": "2026-12-15T03:54:30Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-18T10:15:10Z"
-    },
-    {
-      "id": "a569840311b317f6",
-      "title": "Oldest Black church in Nebraska targeted by vandals as pastor says attack on his congregation was deliberate",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMWZrWlA4X1RXVk1rcXl1aWpIZGlIV0kwbmZsZkZVbi1BZmhLZ3dta3Q5bVRfTHYxRHVUcG5HMVBOTEJidTBYMjhLbV9qQWZPQ3R0QWVvbE9jZ1ZRdFZXV0V4dWR2ekNXaGtGUDBUTTA1RVVEQzFWdkMwcjZHVm9sUDBTclBYYTh0dHVIXzBIaDd6aXQySkpuU1NsbjB2RkpnczVZbE1vSzZyTy1iVGpDaWZqRzF4dlhxVlRQZWVFa040SElrNl9IZzJRb2pxaWoyUDJwOVVCem1zMDRpRUE?oc=5",
-      "summary": "Oldest Black church in Nebraska targeted by vandals as pastor says attack on his congregation was deliberate KMTV 3 News Now Omaha",
-      "outlet": "KMTV 3 News Now Omaha",
-      "outlet_url": "https://www.3newsnow.com",
-      "source_feed": "Google News: Black church",
-      "tier": 1,
-      "category": "church",
-      "published": "2026-12-14T23:08:00Z",
-      "first_seen": "2026-12-19T13:57:53Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-19T13:57:53Z"
-    },
-    {
-      "id": "2e30397090f9fd8d",
-      "title": "Was Jesus a refugee? Talarico’s comments spark renewed debate over Holy Family’s immigration status",
-      "link": "https://religionnews.com/2026/12/14/was-jesus-a-refugee-talaricos-comments-spark-renewed-debate-over-holy-familys-immigration-status/",
-      "summary": "(RNS) — A little-told part of the Christmas story has sparked an ongoing debate over immigration.",
-      "outlet": "Religion News Service",
-      "outlet_url": "",
-      "source_feed": "Religion News Service",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-14T23:00:30Z",
-      "first_seen": "2026-12-14T23:54:04Z",
-      "image": {
-        "url": "https://media.religionnews.com/uploads/2025/12/webRNS-Nativity-Ice2-807x606.jpg/",
-        "via": "content:encoded"
       },
       "breaking": false,
       "breaking_expires_at": null
