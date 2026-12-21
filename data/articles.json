@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T23:23:37Z",
+  "generated_at": "2026-12-21T23:49:38Z",
   "story_count": 600,
-  "with_photo": 438,
+  "with_photo": 441,
   "items": [
     {
       "id": "a7554639a7177a6c",
@@ -70,7 +70,10 @@
       "category": "gospel",
       "published": "2026-12-21T23:02:53Z",
       "first_seen": "2026-12-21T23:23:37Z",
-      "image": null,
+      "image": {
+        "url": "https://relevantmagazine.com/wp-content/uploads/2026/12/kirk.jpg",
+        "via": "og:image"
+      },
       "breaking": true,
       "breaking_expires_at": "2026-12-22T11:23:37Z",
       "image_tried": "2026-12-21T23:23:37Z"
@@ -90,6 +93,25 @@
       "image": {
         "url": "https://cdn.ewtn.com/v1/ebbb6893-32da-46ee-98d1-fd47bc32ed8c?f=auto",
         "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "12412f0cabe422f2",
+      "title": "When Going Home for Christmas Feels Like an Annual Performance Review",
+      "link": "https://relevantmagazine.com/life5/when-going-home-for-christmas-feels-like-an-annual-performance-review/",
+      "summary": "You’re standing in your parents’ kitchen, helping yourself to a handful of whatever’s on the counter, when a relative asks if you’re still at that same job. It’s a completely reasonable question, and it would probably be fine on its own. But your cousin just…",
+      "outlet": "Relevant",
+      "outlet_url": "",
+      "source_feed": "Relevant",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-21T22:48:44Z",
+      "first_seen": "2026-12-21T23:49:38Z",
+      "image": {
+        "url": "https://relevantmagazine.com/wp-content/uploads/2026/12/christmasinterview.jpg",
+        "via": "og:image"
       },
       "breaking": false,
       "breaking_expires_at": null
@@ -144,6 +166,44 @@
       "breaking": true,
       "breaking_expires_at": "2026-12-22T11:23:37Z",
       "image_tried": "2026-12-21T23:23:37Z"
+    },
+    {
+      "id": "d253d16e5218c9b4",
+      "title": "The Date of Christmas May Be Older Than the Pagan Festival It Was Supposedly Stolen From",
+      "link": "https://relevantmagazine.com/faith/the-date-of-christmas-may-be-older-than-the-pagan-festival-it-was-supposedly-stolen-from/",
+      "summary": "Every December, someone at a Christmas party explains that the holiday is really a Roman sun festival the Church borrowed and baptized. A new study makes that story a lot harder to tell. In a paper published this fall in the peer-reviewed journal Vigiliae…",
+      "outlet": "Relevant",
+      "outlet_url": "",
+      "source_feed": "Relevant",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-21T22:41:03Z",
+      "first_seen": "2026-12-21T23:49:38Z",
+      "image": {
+        "url": "https://relevantmagazine.com/wp-content/uploads/2026/12/nativity.jpg",
+        "via": "og:image"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "f7b6d33880a539ca",
+      "title": "Gen Z Is Making Secondhand Christmas Gifts Cool",
+      "link": "https://relevantmagazine.com/life5/gen-z-is-making-secondhand-christmas-gifts-cool/",
+      "summary": "For the person on your Christmas list who already has an immaculate Pinterest board of clothes made before they were born, the mall may be the wrong place to start. This year’s gift could very well come from a rack at Goodwill. Gen Z is leading the way. In a…",
+      "outlet": "Relevant",
+      "outlet_url": "",
+      "source_feed": "Relevant",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-21T22:30:14Z",
+      "first_seen": "2026-12-21T23:49:38Z",
+      "image": {
+        "url": "https://relevantmagazine.com/wp-content/uploads/2026/12/secondhand.jpg",
+        "via": "og:image"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
     },
     {
       "id": "9baf2a63816097e1",
@@ -5347,7 +5407,7 @@
       "image": null,
       "breaking": true,
       "breaking_expires_at": "2026-12-19T11:47:29Z",
-      "image_tried": "2026-12-18T23:47:29Z"
+      "image_tried": "2026-12-21T23:49:38Z"
     },
     {
       "id": "2de94f0c55105d7b",
@@ -5383,7 +5443,7 @@
       "image": null,
       "breaking": true,
       "breaking_expires_at": "2026-12-19T11:47:29Z",
-      "image_tried": "2026-12-18T23:47:29Z"
+      "image_tried": "2026-12-21T23:49:38Z"
     },
     {
       "id": "ba083c18e6595c84",
@@ -5474,7 +5534,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-18T23:47:29Z"
+      "image_tried": "2026-12-21T23:49:38Z"
     },
     {
       "id": "35d96b863f4892e1",
@@ -5491,7 +5551,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-18T23:47:29Z"
+      "image_tried": "2026-12-21T23:49:38Z"
     },
     {
       "id": "f029a3c1347a73a6",
@@ -10977,6 +11037,25 @@
       "breaking_expires_at": null
     },
     {
+      "id": "0d6ebf8fba65031a",
+      "title": "Jennie Allen Believes Gen Z’s Spiritual Awakening Is Just Getting Started",
+      "link": "https://relevantmagazine.com/faith/jennie-allen-believes-gen-zs-spiritual-awakening-is-just-getting-started/",
+      "summary": "Jennie Allen knew something was different before she even took the stage at Southeastern University in February. She was scheduled to speak on the final day of the Christian university’s annual conference in Lakeland, Florida, but during worship that morning…",
+      "outlet": "Relevant",
+      "outlet_url": "",
+      "source_feed": "Relevant",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-16T15:32:28Z",
+      "first_seen": "2026-12-21T23:49:38Z",
+      "image": {
+        "url": "https://relevantmagazine.com/wp-content/uploads/2026/12/jenni.jpg",
+        "via": "og:image"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
       "id": "7930ca7a068ca6a8",
       "title": "2x GRAMMY NOMINEE JAMIE MACDONALD IS THE TOP CHRISTIAN FEMALE ARTIST ON BILLBOARD’S YEAR-END CHARTS",
       "link": "https://pathmegazine.com/articles/2x-grammy-nominee-jamie-macdonald-is-the-top-christian-female-artist-on-billboards-year-end-charts/",
@@ -11009,78 +11088,6 @@
       "breaking": false,
       "breaking_expires_at": null,
       "image_tried": "2026-12-19T15:58:47Z"
-    },
-    {
-      "id": "e48194eaf9850499",
-      "title": "CICW awards next round of Vital Worship, Vital Preaching Grants",
-      "link": "https://religionnews.com/2026/12/16/cicw-awards-next-round-of-vital-worship-vital-preaching-grants/",
-      "summary": "Calvin Institute of Christian Worship",
-      "outlet": "Religion News Service",
-      "outlet_url": "",
-      "source_feed": "Religion News Service",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-16T15:17:06Z",
-      "first_seen": "2026-12-16T15:44:46Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-19T15:58:47Z"
-    },
-    {
-      "id": "0ccf81efaa171bf8",
-      "title": "Hindu artistic tradition inspires Nativity scene in Vatican exhibition",
-      "link": "https://www.ewtnnews.com/vatican/hindu-artitstic-tradition-inspires-one-of-100-nativity-scenes-at-the-vatican",
-      "summary": "The faces and costumes of Jesus, Mary, and Joseph are portrayed in the tradition of Kathakali, a classical form of dance-drama from Kerala, India.",
-      "outlet": "Catholic News Agency",
-      "outlet_url": "",
-      "source_feed": "Catholic News Agency",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-16T14:53:00Z",
-      "first_seen": "2026-12-16T15:44:46Z",
-      "image": {
-        "url": "https://cdn.ewtn.com/v1/9aea883a-c3a6-4d6a-ab12-45f17189c25d?f=auto",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "e4c473c79c02be5a",
-      "title": "My open letter to the Muslim community after the Milwaukee mosque attack",
-      "link": "https://religionnews.com/2026/12/16/my-open-letter-to-the-muslim-community-after-the-milwaukee-mosque-attack/",
-      "summary": "(RNS) — Do Jews and Muslims dare to share empathy with each other? The future depends on it.",
-      "outlet": "Religion News Service",
-      "outlet_url": "",
-      "source_feed": "Religion News Service",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-16T14:38:36Z",
-      "first_seen": "2026-12-16T15:44:46Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-19T15:58:47Z"
-    },
-    {
-      "id": "84b9eda0a20c8150",
-      "title": "What are the Eastern Churches? Pope Leo explains their importance for the entire Church",
-      "link": "https://www.ewtnnews.com/vatican/what-are-the-eastern-churches-pope-leo-xiv-explains-their-importance-for-the-entire-church",
-      "summary": "Citing the decree Orientalium Ecclesiarum, the pontiff stressed the importance of each Catholic retaining his “own rite wherever he is,” cherishing it and observing it “to the best of his ability.”",
-      "outlet": "Catholic News Agency",
-      "outlet_url": "",
-      "source_feed": "Catholic News Agency",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-16T14:13:11Z",
-      "first_seen": "2026-12-16T15:44:46Z",
-      "image": {
-        "url": "https://cdn.ewtn.com/v1/67d5f921-67be-42ba-94e2-454bf7a245b7?f=auto",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
     }
   ]
 }
