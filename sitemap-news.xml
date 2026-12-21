@@ -5,6 +5,10 @@
      deliberately never listed here. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url><loc>https://gospelnewsaccess.com/story/pope-leo-xiv-curia-christmas-speech-abuse-survivors-transparency.html</loc>
+    <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
+    <news:publication_date>2026-12-21T13:48:00Z</news:publication_date>
+    <news:title>Pope Leo XIV Tells the Vatican to Help Abuse Survivors Heal, Calling Abuse of Power and Conscience a ‘Grave Problem’ in His Christmas Speech</news:title></news:news></url>
   <url><loc>https://gospelnewsaccess.com/story/cardinal-pizzaballa-gaza-mass-you-have-not-been-abandoned-first-communion.html</loc>
     <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
     <news:publication_date>2026-12-20T23:47:00Z</news:publication_date>
@@ -29,8 +33,4 @@
     <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
     <news:publication_date>2026-12-19T19:49:00Z</news:publication_date>
     <news:title>Pope Leo XIV Hands the Ratzinger Prize to Notre Dame’s John Cavadini: Theology Is ‘a Way of Life, Not Merely a Way of Thinking’</news:title></news:news></url>
-  <url><loc>https://gospelnewsaccess.com/story/graceland-church-pastor-nate-millican-resigns-marital-unfaithfulness-new-albany.html</loc>
-    <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
-    <news:publication_date>2026-12-19T13:50:00Z</news:publication_date>
-    <news:title>Indiana Pastor Nate Millican Resigns From Graceland Church Over ‘Marital Unfaithfulness,’ Elders Tell Three Campuses</news:title></news:news></url>
 </urlset>
