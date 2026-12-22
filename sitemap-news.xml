@@ -5,6 +5,10 @@
      deliberately never listed here. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url><loc>https://gospelnewsaccess.com/story/philip-anthony-mitchell-deeply-disappointed-nccu-commencement-2819-church.html</loc>
+    <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
+    <news:publication_date>2026-12-22T03:52:00Z</news:publication_date>
+    <news:title>‘It Did Hurt’: 2819 Church Pastor Philip Anthony Mitchell Speaks Out After His HBCU Alma Mater Dropped Him as Graduation Speaker</news:title></news:news></url>
   <url><loc>https://gospelnewsaccess.com/story/cissie-graham-lynch-confirmed-ambassador-international-religious-freedom.html</loc>
     <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
     <news:publication_date>2026-12-21T23:49:00Z</news:publication_date>
@@ -29,8 +33,4 @@
     <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
     <news:publication_date>2026-12-20T13:49:00Z</news:publication_date>
     <news:title>Pope Leo XIV Welcomes Ukraine’s Christmas Truces and Prays ‘the Guns Will Truly Fall Silent’</news:title></news:news></url>
-  <url><loc>https://gospelnewsaccess.com/story/jordan-to-execute-three-men-karak-greek-orthodox-church-attack-hamoud.html</loc>
-    <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
-    <news:publication_date>2026-12-20T03:50:00Z</news:publication_date>
-    <news:title>Jordan Says It Will Execute Three Men for the Funeral Massacre at a Greek Orthodox Church That Killed Nine Christians</news:title></news:news></url>
 </urlset>
