@@ -5,6 +5,10 @@
      deliberately never listed here. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url><loc>https://gospelnewsaccess.com/story/clergy-christmas-gifts-alexandria-louisiana-ice-family-staging-center-sheriff.html</loc>
+    <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
+    <news:publication_date>2026-12-22T13:51:00Z</news:publication_date>
+    <news:title>Clergy Bring Christmas Gifts to Louisiana’s New ICE Family Center, and a Sheriff’s Deputy Meets Them There</news:title></news:news></url>
   <url><loc>https://gospelnewsaccess.com/story/philip-anthony-mitchell-deeply-disappointed-nccu-commencement-2819-church.html</loc>
     <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
     <news:publication_date>2026-12-22T03:52:00Z</news:publication_date>
@@ -29,8 +33,4 @@
     <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
     <news:publication_date>2026-12-20T19:52:00Z</news:publication_date>
     <news:title>Jordan Hangs Three Men for the Funeral Massacre at a Greek Orthodox Church, in Its Biggest Mass Execution Since 2017</news:title></news:news></url>
-  <url><loc>https://gospelnewsaccess.com/story/pope-leo-angelus-christmas-truce-ukraine-guns-fall-silent-cuba-prisoners.html</loc>
-    <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
-    <news:publication_date>2026-12-20T13:49:00Z</news:publication_date>
-    <news:title>Pope Leo XIV Welcomes Ukraine’s Christmas Truces and Prays ‘the Guns Will Truly Fall Silent’</news:title></news:news></url>
 </urlset>
