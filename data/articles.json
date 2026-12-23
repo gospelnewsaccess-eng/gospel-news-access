@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T03:56:39Z",
+  "generated_at": "2026-12-23T04:29:14Z",
   "story_count": 600,
-  "with_photo": 452,
+  "with_photo": 451,
   "items": [
     {
       "id": "627e3a16206aaa26",
@@ -171,6 +171,23 @@
       },
       "breaking": false,
       "breaking_expires_at": null
+    },
+    {
+      "id": "3329136ca77550d7",
+      "title": "Celebrate Christmas With Exclusive Specials on Christmas Spirit and The Message",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1BaUYxU2dLLUZiVjRvbWxWX05sRWJYMVR2UzEtMHhxYlM5a2ZEV1lPbW9yZWVmVnlWZFdYYzN2Q0Iwd0FmQUpkLXJfV3hmLTlzWmJXalkwOTlBSUh4eVMzc0o5X1ZqQ3BLNFJ5d2NmYzBUZTVaM3dEbQ?oc=5",
+      "summary": "Celebrate Christmas With Exclusive Specials on Christmas Spirit and The Message SiriusXM",
+      "outlet": "SiriusXM",
+      "outlet_url": "https://www.siriusxm.com",
+      "source_feed": "Google News: Christian music",
+      "tier": 1,
+      "category": "christian-music",
+      "published": "2026-12-23T01:59:39Z",
+      "first_seen": "2026-12-23T04:29:14Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-23T04:29:14Z"
     },
     {
       "id": "1827596b8cd1bcbc",
@@ -11087,25 +11104,6 @@
       "image": {
         "url": "https://relevantmagazine.com/wp-content/uploads/2026/12/djkenya.jpg",
         "via": "og:image"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "b26f940628cbf2ee",
-      "title": "Michelle Obama prompts backlash for discussing sex toys with daughters",
-      "link": "https://www.christianpost.com/news/michelle-obama-prompts-backlash-for-sex-toy-talk-with-daughters.html",
-      "summary": "Former first lady Michelle Obama drew criticism from conservatives on social media after revealing on a Wednesday podcast with her brother that she takes sex toy advice from her daughters.",
-      "outlet": "The Christian Post",
-      "outlet_url": "",
-      "source_feed": "The Christian Post",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-17T16:45:00Z",
-      "first_seen": "2026-12-17T19:56:35Z",
-      "image": {
-        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273155_w_550_367_798_211.jpg?v=20261217114540",
-        "via": "media:content"
       },
       "breaking": false,
       "breaking_expires_at": null
