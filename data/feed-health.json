@@ -4,7 +4,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T04:29:15Z",
+      "last_checked": "2026-12-23T11:45:03Z",
       "last_item_count": 100,
       "last_status": "ok",
       "flagged_since": "2026-12-19T23:51:09Z"
@@ -13,7 +13,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T04:29:19Z",
+      "last_checked": "2026-12-23T11:45:11Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -21,7 +21,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T04:29:24Z",
+      "last_checked": "2026-12-23T11:45:19Z",
       "last_item_count": 100,
       "last_status": "ok",
       "flagged_since": "2026-12-19T23:51:17Z"
@@ -30,7 +30,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T04:29:28Z",
+      "last_checked": "2026-12-23T11:45:29Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -38,7 +38,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T04:29:32Z",
+      "last_checked": "2026-12-23T11:45:38Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -46,7 +46,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T04:29:36Z",
+      "last_checked": "2026-12-23T11:45:47Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -54,7 +54,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T04:29:40Z",
+      "last_checked": "2026-12-23T11:45:54Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -62,7 +62,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T04:29:44Z",
+      "last_checked": "2026-12-23T11:46:02Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -70,7 +70,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T04:29:48Z",
+      "last_checked": "2026-12-23T11:46:12Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -78,7 +78,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T04:29:51Z",
+      "last_checked": "2026-12-23T11:46:21Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -86,7 +86,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T04:29:56Z",
+      "last_checked": "2026-12-23T11:46:31Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -94,7 +94,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T04:29:59Z",
+      "last_checked": "2026-12-23T11:46:41Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -102,7 +102,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T04:30:04Z",
+      "last_checked": "2026-12-23T11:46:49Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -110,7 +110,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T04:30:09Z",
+      "last_checked": "2026-12-23T11:46:57Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -118,7 +118,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T04:30:13Z",
+      "last_checked": "2026-12-23T11:47:05Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -126,17 +126,18 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T04:30:17Z",
-      "last_item_count": 76,
+      "last_checked": "2026-12-23T11:47:14Z",
+      "last_item_count": 74,
       "last_status": "ok"
     },
     "Google News: Erica Campbell": {
       "consecutive_zero": 0,
-      "consecutive_error": 0,
+      "consecutive_error": 1,
       "flagged": false,
-      "last_checked": "2026-12-23T04:30:22Z",
-      "last_item_count": 100,
-      "last_status": "ok"
+      "last_checked": "2026-12-23T11:47:21Z",
+      "last_item_count": 0,
+      "last_status": "error",
+      "last_error": "HTTP 429"
     },
     "Google News: Koryn Hawthorne": {
       "consecutive_zero": 0,
@@ -150,7 +151,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T04:30:26Z",
+      "last_checked": "2026-12-23T11:47:22Z",
       "last_item_count": 69,
       "last_status": "ok",
       "flagged_since": "2026-11-17T05:00:25Z"
@@ -159,7 +160,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T04:30:30Z",
+      "last_checked": "2026-12-23T11:47:29Z",
       "last_item_count": 73,
       "last_status": "ok"
     },
@@ -167,7 +168,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T04:30:34Z",
+      "last_checked": "2026-12-23T11:47:36Z",
       "last_item_count": 78,
       "last_status": "ok",
       "flagged_since": "2026-11-17T05:00:35Z"
@@ -176,7 +177,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T04:30:38Z",
+      "last_checked": "2026-12-23T11:47:43Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -184,7 +185,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T04:30:43Z",
+      "last_checked": "2026-12-23T11:47:49Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -200,7 +201,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T04:30:47Z",
+      "last_checked": "2026-12-23T11:47:56Z",
       "last_item_count": 100,
       "last_status": "ok",
       "flagged_since": "2026-11-17T05:01:05Z"
@@ -209,7 +210,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T04:30:51Z",
+      "last_checked": "2026-12-23T11:48:02Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -217,7 +218,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T04:30:55Z",
+      "last_checked": "2026-12-23T11:48:09Z",
       "last_item_count": 100,
       "last_status": "ok",
       "flagged_since": "2026-09-26T15:43:20Z"
@@ -226,7 +227,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T04:30:59Z",
+      "last_checked": "2026-12-23T11:48:15Z",
       "last_item_count": 100,
       "last_status": "ok",
       "flagged_since": "2026-09-26T15:43:28Z"
@@ -235,7 +236,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T04:31:04Z",
+      "last_checked": "2026-12-23T11:48:22Z",
       "last_item_count": 100,
       "last_status": "ok",
       "flagged_since": "2026-09-26T15:43:35Z"
@@ -244,8 +245,8 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T04:31:09Z",
-      "last_item_count": 44,
+      "last_checked": "2026-12-23T11:48:31Z",
+      "last_item_count": 43,
       "last_status": "ok",
       "flagged_since": "2026-09-26T15:43:43Z"
     },
@@ -253,26 +254,25 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T04:31:13Z",
+      "last_checked": "2026-12-23T11:48:39Z",
       "last_item_count": 48,
       "last_status": "ok",
       "flagged_since": "2026-09-26T15:43:50Z"
     },
     "Google News: Elevation Worship": {
       "consecutive_zero": 0,
-      "consecutive_error": 1,
+      "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T04:31:19Z",
-      "last_item_count": 0,
-      "last_status": "error",
-      "flagged_since": "2026-09-26T15:44:00Z",
-      "last_error": "HTTP 429"
+      "last_checked": "2026-12-23T11:48:47Z",
+      "last_item_count": 100,
+      "last_status": "ok",
+      "flagged_since": "2026-09-26T15:44:00Z"
     },
     "Google News: Brandon Lake": {
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T04:31:20Z",
+      "last_checked": "2026-12-23T11:48:55Z",
       "last_item_count": 100,
       "last_status": "ok",
       "flagged_since": "2026-09-26T15:44:06Z"
@@ -281,7 +281,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T04:31:25Z",
+      "last_checked": "2026-12-23T11:49:03Z",
       "last_item_count": 100,
       "last_status": "ok",
       "flagged_since": "2026-09-26T15:44:11Z"
@@ -290,7 +290,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T04:31:31Z",
+      "last_checked": "2026-12-23T11:49:10Z",
       "last_item_count": 100,
       "last_status": "ok",
       "flagged_since": "2026-09-26T15:44:20Z"
@@ -299,7 +299,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T03:59:03Z",
+      "last_checked": "2026-12-23T11:49:17Z",
       "last_item_count": 10,
       "last_status": "ok",
       "flagged_since": "2026-10-14T19:58:55Z"
@@ -308,7 +308,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T03:59:03Z",
+      "last_checked": "2026-12-23T11:49:18Z",
       "last_item_count": 10,
       "last_status": "ok"
     },
@@ -316,25 +316,24 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T03:59:04Z",
+      "last_checked": "2026-12-23T11:49:19Z",
       "last_item_count": 30,
       "last_status": "ok"
     },
     "Relevant": {
       "consecutive_zero": 0,
-      "consecutive_error": 3,
-      "flagged": true,
-      "last_checked": "2026-12-23T04:31:37Z",
-      "last_item_count": 0,
-      "last_status": "error",
-      "flagged_since": "2026-09-20T09:11:20Z",
-      "last_error": "HTTP 415"
+      "consecutive_error": 0,
+      "flagged": false,
+      "last_checked": "2026-12-23T11:49:23Z",
+      "last_item_count": 50,
+      "last_status": "ok",
+      "flagged_since": "2026-09-20T09:11:20Z"
     },
     "Charisma News": {
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T03:59:05Z",
+      "last_checked": "2026-12-23T11:49:29Z",
       "last_item_count": 25,
       "last_status": "ok",
       "flagged_since": "2026-11-19T02:45:40Z"
@@ -343,7 +342,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T03:59:05Z",
+      "last_checked": "2026-12-23T11:49:29Z",
       "last_item_count": 50,
       "last_status": "ok"
     },
@@ -351,25 +350,24 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T03:59:05Z",
+      "last_checked": "2026-12-23T11:49:31Z",
       "last_item_count": 50,
       "last_status": "ok"
     },
     "Path MEGAzine": {
       "consecutive_zero": 0,
-      "consecutive_error": 3,
-      "flagged": true,
-      "last_checked": "2026-12-23T04:31:38Z",
-      "last_item_count": 0,
-      "last_status": "error",
-      "flagged_since": "2026-09-20T09:11:20Z",
-      "last_error": "HTTP 415"
+      "consecutive_error": 0,
+      "flagged": false,
+      "last_checked": "2026-12-23T11:49:32Z",
+      "last_item_count": 10,
+      "last_status": "ok",
+      "flagged_since": "2026-09-20T09:11:20Z"
     },
     "Rapzilla": {
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T03:59:07Z",
+      "last_checked": "2026-12-23T11:49:34Z",
       "last_item_count": 10,
       "last_status": "ok"
     },
@@ -377,7 +375,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T03:59:20Z",
+      "last_checked": "2026-12-23T11:49:34Z",
       "last_item_count": 10,
       "last_status": "ok"
     },
@@ -385,25 +383,24 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T03:59:20Z",
+      "last_checked": "2026-12-23T11:49:35Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
     "Black Christian News Network": {
       "consecutive_zero": 0,
-      "consecutive_error": 3,
-      "flagged": true,
-      "last_checked": "2026-12-23T04:32:18Z",
-      "last_item_count": 0,
-      "last_status": "error",
-      "flagged_since": "2026-09-18T12:45:12Z",
-      "last_error": "URL error: [Errno 101] Network is unreachable"
+      "consecutive_error": 0,
+      "flagged": false,
+      "last_checked": "2026-12-23T11:49:35Z",
+      "last_item_count": 10,
+      "last_status": "ok",
+      "flagged_since": "2026-09-18T12:45:12Z"
     },
     "Google News: faith and AI": {
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T04:32:18Z",
+      "last_checked": "2026-12-23T11:49:36Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -411,7 +408,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T04:32:23Z",
+      "last_checked": "2026-12-23T11:49:36Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -419,8 +416,8 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T04:32:27Z",
-      "last_item_count": 74,
+      "last_checked": "2026-12-23T11:49:37Z",
+      "last_item_count": 72,
       "last_status": "ok",
       "flagged_since": "2026-12-19T13:56:56Z"
     },
@@ -428,15 +425,11 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-23T04:32:31Z",
+      "last_checked": "2026-12-23T11:49:37Z",
       "last_item_count": 100,
       "last_status": "ok"
     }
   },
-  "updated_at": "2026-12-23T04:29:14Z",
-  "flagged_feeds": [
-    "Black Christian News Network",
-    "Path MEGAzine",
-    "Relevant"
-  ]
+  "updated_at": "2026-12-23T11:45:02Z",
+  "flagged_feeds": []
 }
