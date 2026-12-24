@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T19:03:09Z",
+  "generated_at": "2026-12-24T19:56:51Z",
   "story_count": 600,
-  "with_photo": 460,
+  "with_photo": 459,
   "items": [
     {
       "id": "1aaa545069125278",
@@ -21,6 +21,23 @@
       },
       "breaking": false,
       "breaking_expires_at": null
+    },
+    {
+      "id": "63692c54389ae155",
+      "title": "Lenox: MLK tribute concert to feature gospel music",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMlFSdXFyR0VHWmpZdGgyN0hlMUdLMm93RjlUeElzY1p1ckFUbWtWeW1yd2VQRnN2YlFCdjJZczdCdHUzRnJRMW9xNVlkd2J5M1pwdV9PM0F1Nm1EU205LUFHSFNlcDRnN1k1Wm0xVG1oSVg3SVVMdk5TM1FwNVg2NzJLdG1zTzhENlVvTGdJb0NvaV9RVkotTUZOUnIwMkpzQTNHNXdn?oc=5",
+      "summary": "Lenox: MLK tribute concert to feature gospel music Berkshire Eagle",
+      "outlet": "Berkshire Eagle",
+      "outlet_url": "https://www.berkshireeagle.com",
+      "source_feed": "Google News: gospel music",
+      "tier": 1,
+      "category": "gospel",
+      "published": "2026-12-24T19:03:00Z",
+      "first_seen": "2026-12-24T19:56:51Z",
+      "image": null,
+      "breaking": true,
+      "breaking_expires_at": "2026-12-25T07:56:51Z",
+      "image_tried": "2026-12-24T19:56:51Z"
     },
     {
       "id": "99395e811e3fa7da",
@@ -6839,7 +6856,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-21T19:51:50Z"
+      "image_tried": "2026-12-24T19:56:51Z"
     },
     {
       "id": "5eaf592675d96ede",
@@ -6913,7 +6930,7 @@
       "image": null,
       "breaking": true,
       "breaking_expires_at": "2026-12-22T07:51:50Z",
-      "image_tried": "2026-12-21T19:51:50Z"
+      "image_tried": "2026-12-24T19:56:51Z"
     },
     {
       "id": "7ce21b0d99f75caf",
@@ -7196,7 +7213,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-21T19:51:50Z"
+      "image_tried": "2026-12-24T19:56:51Z"
     },
     {
       "id": "ff42bc24e1a46d9f",
@@ -7232,7 +7249,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-21T19:51:50Z"
+      "image_tried": "2026-12-24T19:56:51Z"
     },
     {
       "id": "e23cd7d02e8140e7",
@@ -7249,7 +7266,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-21T19:51:50Z"
+      "image_tried": "2026-12-24T19:56:51Z"
     },
     {
       "id": "ebecee69ed905304",
@@ -7266,7 +7283,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-21T19:51:50Z"
+      "image_tried": "2026-12-24T19:56:51Z"
     },
     {
       "id": "855f821385eccac9",
@@ -7283,7 +7300,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-21T19:51:50Z"
+      "image_tried": "2026-12-24T19:56:51Z"
     },
     {
       "id": "eb365a76fcf4f2a8",
@@ -7319,7 +7336,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-21T19:51:50Z"
+      "image_tried": "2026-12-24T19:56:51Z"
     },
     {
       "id": "4e7465b745ec5dfa",
@@ -7336,7 +7353,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-21T19:51:50Z"
+      "image_tried": "2026-12-24T19:56:51Z"
     },
     {
       "id": "497a6ed078c4358f",
@@ -7427,7 +7444,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-21T19:51:50Z"
+      "image_tried": "2026-12-24T19:56:51Z"
     },
     {
       "id": "ef8663f641a84020",
@@ -7817,6 +7834,23 @@
       "image_tried": "2026-12-24T19:03:09Z"
     },
     {
+      "id": "649bb2183903533c",
+      "title": "A camel kicked a woman at a Houston megachurch. Trunks & Humps still tours.",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaXBxRHNNT3Y1REtaRXJzLUxvcWlYbjJoR21TOUt6YWRuNzJrR0kydzU1dV9rVzFGOHlCOWM0Zktib0Q2a3lXdEN0dzBudGdrNVg2UDRrV2xnclhEbVlSUUp4MWdPUXdXdTlIbTdUR1prdnMzSjZPNDhhc241M2xEVWVNSmF0X1Q4WmVIU1hKNzVWdEtKMDNnaV9oU3o3U19NZXhR?oc=5",
+      "summary": "A camel kicked a woman at a Houston megachurch. Trunks & Humps still tours. Houston Chronicle",
+      "outlet": "Houston Chronicle",
+      "outlet_url": "https://www.houstonchronicle.com",
+      "source_feed": "Google News: megachurch",
+      "tier": 1,
+      "category": "church",
+      "published": "2026-12-21T12:24:07Z",
+      "first_seen": "2026-12-24T19:56:51Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-24T19:56:51Z"
+    },
+    {
       "id": "ec6430d674246c1c",
       "title": "The real story behind parents facing prison for homeschooling their kids",
       "link": "https://www.christianpost.com/video/the-story-behind-parents-facing-prison-for-homeschooling-kids.html",
@@ -7888,7 +7922,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-21T19:51:50Z"
+      "image_tried": "2026-12-24T19:56:51Z"
     },
     {
       "id": "acd69cc18fdb3e96",
@@ -11088,42 +11122,6 @@
       },
       "breaking": false,
       "breaking_expires_at": null
-    },
-    {
-      "id": "94cdd5b07d30dfd1",
-      "title": "Ratzinger Prize winner: Human dignity is a gift, not an achievement",
-      "link": "https://www.vaticannews.va/en/vatican-city/news/2026-12/ratzinger-prize-john-cavadini-augustinian-theology-interview.html",
-      "summary": "American theologian and 2026 Ratzinger Prize recipient John Cavadini reflects on the Augustinian roots of the theology of Pope Benedict XVI and Pope Leo XIV. He tells Vatican News how artificial intelligence challenges our understanding of human dignity, and…",
-      "outlet": "Vatican News",
-      "outlet_url": "",
-      "source_feed": "Vatican News",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-19T11:09:00Z",
-      "first_seen": "2026-12-19T11:22:59Z",
-      "image": {
-        "url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/18/whatsapp-image-2026-12-18-at-19-06-53-1-aem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "096c98f2a0f9507a",
-      "title": "Bethel AME Church in Scranton gains listing on National Register of Historic Places - Scranton Times-Tribune",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONklZV0J4REtUdGVOcURCR0NDODFkQ1p2WnVIVHlpRjJ4OTRlRExfT3RVY2RkSXpkQm5YM1NYSXJCRjRHRmRoVTFzelF6UER4cnpUOVc0cW1TVnN3SzZYVDlIY2FlNFByUGoyeU5vRmN3VTFwTnRhdzUwQ2dralFEYTBQdG1fV2t5cWh1VkpLSE9tdF9mWTQ4cjdEMHA2eVlVQURnbGduYTc5MlJhUnE0WFRacll0R3lETHNJLUVnR0wzMTJwQm8w?oc=5",
-      "summary": "Bethel AME Church in Scranton gains listing on National Register of Historic Places Scranton Times-Tribune",
-      "outlet": "Scranton Times-Tribune",
-      "outlet_url": "https://www.thetimes-tribune.com",
-      "source_feed": "Google News: Black church",
-      "tier": 1,
-      "category": "church",
-      "published": "2026-12-19T11:03:52Z",
-      "first_seen": "2026-12-19T11:22:59Z",
-      "image": null,
-      "breaking": true,
-      "breaking_expires_at": "2026-12-19T23:22:59Z",
-      "image_tried": "2026-12-22T11:54:54Z"
     }
   ]
 }
