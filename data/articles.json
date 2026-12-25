@@ -1,8 +1,46 @@
 {
-  "generated_at": "2026-12-25T18:13:16Z",
+  "generated_at": "2026-12-25T19:53:05Z",
   "story_count": 600,
   "with_photo": 451,
   "items": [
+    {
+      "id": "d09c407044264088",
+      "title": "\"Avengers: Doomsday\" Dethrones \"Star Wars\" After 11 Years, Rakes In $1.25 Billion in Less Than a Week",
+      "link": "https://www.jubileecast.com/articles/42268/20261225/avengers-doomsday-dethrones-star-wars-after-11-years-rakes-in-1-25-billion-in-less-than-a-week.htm",
+      "summary": "Avengers: Doomsday Dethrones Star Wars After 11 Years, Rakes In $1.25 Billion in Less Than a Week",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-25T19:44:21Z",
+      "first_seen": "2026-12-25T19:53:05Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32798/avengers-doomsday.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "193e159355c7c866",
+      "title": "‘Real Housewives’ Star Bozoma Saint John Plunges Three Stories When Glass Railing Gives Way on Honeymoon, Calls Christmas Homecoming a ‘Miracle’",
+      "link": "https://www.jubileecast.com/articles/42267/20261225/real-housewives-star-bozoma-saint-john-plunges-three-stories-when-glass-railing-gives-way-on-honeymoon-calls-christmas-homecoming-a-miracle.htm",
+      "summary": "‘Real Housewives’ Star Bozoma Saint John Plunges Three Stories When Glass Railing Gives Way on Honeymoon, Calls Christmas Homecoming a ‘Miracle’",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-25T19:39:00Z",
+      "first_seen": "2026-12-25T19:53:05Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33152/bozoma-saint-john.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
     {
       "id": "7e1a0516da50388b",
       "title": "'American Gospel' filmmaker says Bethel's 'prophetic culture' produces false prophets",
@@ -594,6 +632,23 @@
       },
       "breaking": false,
       "breaking_expires_at": null
+    },
+    {
+      "id": "446f43df9d486241",
+      "title": "King uses Christmas message to warn of tech ‘eclipse’ of humanity",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNT3lnZ0t2OHRidEkzT0RNOUJzZlljSDJLck02QnZ5YWVLeXU4ODFnUHJKZGpkdDJlYUxMOWZ6WUNaa242d1pLRzlhcUo3QjlRVTkwY29JalZsZkxuUjlRS0tUN0dwX29FQ2JIT3pnTl8tTmE4RVVIdmhGVVZmakt5Y3lmVE1zUkh1dnh4OWx1SDZ6Z1FYWDVlOWlrX0x3MkljOTlNTnptcDVLeFNaLTdGY3l0YWNEd05kTnc?oc=5",
+      "summary": "King uses Christmas message to warn of tech ‘eclipse’ of humanity SMH.com.au",
+      "outlet": "SMH.com.au",
+      "outlet_url": "https://www.smh.com.au",
+      "source_feed": "Google News: church technology",
+      "tier": 1,
+      "category": "tech",
+      "published": "2026-12-25T10:31:28Z",
+      "first_seen": "2026-12-25T19:53:05Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-25T19:53:05Z"
     },
     {
       "id": "055bcfead9c6940a",
@@ -5912,7 +5967,7 @@
       "image": null,
       "breaking": true,
       "breaking_expires_at": "2026-12-23T07:52:08Z",
-      "image_tried": "2026-12-22T19:52:08Z"
+      "image_tried": "2026-12-25T19:53:05Z"
     },
     {
       "id": "020053f239dd4ab7",
@@ -5948,7 +6003,7 @@
       "image": null,
       "breaking": true,
       "breaking_expires_at": "2026-12-23T07:52:08Z",
-      "image_tried": "2026-12-22T19:52:08Z"
+      "image_tried": "2026-12-25T19:53:05Z"
     },
     {
       "id": "0ed609b71381ea6c",
@@ -6231,7 +6286,7 @@
       "image": null,
       "breaking": true,
       "breaking_expires_at": "2026-12-23T06:38:23Z",
-      "image_tried": "2026-12-22T18:38:23Z"
+      "image_tried": "2026-12-25T19:53:05Z"
     },
     {
       "id": "4085d89e14888927",
@@ -6381,7 +6436,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-22T18:38:23Z"
+      "image_tried": "2026-12-25T19:53:05Z"
     },
     {
       "id": "c0a2d13be511e25c",
@@ -6398,7 +6453,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-22T18:38:23Z"
+      "image_tried": "2026-12-25T19:53:05Z"
     },
     {
       "id": "b6e86d6630bde0c7",
@@ -6415,7 +6470,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-22T18:38:23Z"
+      "image_tried": "2026-12-25T19:53:05Z"
     },
     {
       "id": "e576b86d05627c43",
@@ -6432,7 +6487,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-22T18:38:23Z"
+      "image_tried": "2026-12-25T19:53:05Z"
     },
     {
       "id": "ff7387ea2e60be1d",
@@ -6468,7 +6523,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-22T18:38:23Z"
+      "image_tried": "2026-12-25T19:53:05Z"
     },
     {
       "id": "51940381f52c04da",
@@ -6523,7 +6578,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-22T18:38:23Z"
+      "image_tried": "2026-12-25T19:53:05Z"
     },
     {
       "id": "f086aca070d7898a",
@@ -6878,7 +6933,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-22T18:38:23Z"
+      "image_tried": "2026-12-25T19:53:05Z"
     },
     {
       "id": "21a26dd5d309d430",
@@ -10882,7 +10937,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-22T19:52:08Z"
+      "image_tried": "2026-12-25T19:53:05Z"
     },
     {
       "id": "de4935dae27f6602",
@@ -11046,61 +11101,6 @@
       "first_seen": "2026-12-20T13:40:33Z",
       "image": {
         "url": "https://cdn.ewtn.com/v1/shutterstock_1722330571_pjwqpl?f=auto",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "454e497ffd1b097d",
-      "title": "Letters: No matter your faith, humans must properly regulate AI",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYUVuY01oOGowZE1qd083TE1QUmk2aE1CUGIyZnRRM1JNMDlfSXRzTXpsTHNxdXF0MHcxUVZ3aFFjaHZReWNmTmstUnE4STNDR1hYMDJWREY4QkJicDJfWnRQa0RJbkRpRURCZWNWZV9IODhuclhYTGZJS1VOVXdHWkVlbXNMZlpqMm1ZSWxJazJKUHNWV3lEWk5KOTZjN1pGUWZ1RE1BNVJ4TThUY1E?oc=5",
-      "summary": "Letters: No matter your faith, humans must properly regulate AI San Francisco Chronicle",
-      "outlet": "San Francisco Chronicle",
-      "outlet_url": "https://www.sfchronicle.com",
-      "source_feed": "Google News: faith and AI",
-      "tier": 1,
-      "category": "tech",
-      "published": "2026-12-20T12:45:00Z",
-      "first_seen": "2026-12-20T13:40:33Z",
-      "image": null,
-      "breaking": true,
-      "breaking_expires_at": "2026-12-21T01:40:33Z",
-      "image_tried": "2026-12-23T13:57:43Z"
-    },
-    {
-      "id": "2296bba28daa70db",
-      "title": "How Is 'Avengers: Doomsday' Different From 'Endgame'? 4 Changes the Russo Brothers Have Described",
-      "link": "https://www.jubileecast.com/articles/42063/20261220/avengers-doomsday-different-from-endgame-russo-brothers.htm",
-      "summary": "How Is 'Avengers: Doomsday' Different From 'Endgame'? 4 Changes the Russo Brothers Have Described",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-20T12:32:23Z",
-      "first_seen": "2026-12-20T13:40:33Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33143/doomsday-vs-endgame.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "49f34559a426c717",
-      "title": "Pope Leo XIV: ‘The Lord is coming’ and asks us to welcome him",
-      "link": "https://www.ewtnnews.com/vatican/pope-leo-xiv-the-lord-is-coming-and-asks-us-to-welcome-him",
-      "summary": "The pontiff urged the faithful to prepare their hearts for Christmas, welcomed a holiday truce between Russia and Ukraine, and prayed for the victims of a shipwreck off Lampedusa.",
-      "outlet": "Catholic News Agency",
-      "outlet_url": "",
-      "source_feed": "Catholic News Agency",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-20T12:17:41Z",
-      "first_seen": "2026-12-20T13:40:33Z",
-      "image": {
-        "url": "https://cdn.ewtn.com/v1/f5b99636-9735-44c4-a4c2-2a844d402b8d?f=auto",
         "via": "media:content"
       },
       "breaking": false,
