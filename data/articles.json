@@ -1,8 +1,101 @@
 {
-  "generated_at": "2026-12-25T19:53:05Z",
+  "generated_at": "2026-12-25T23:06:47Z",
   "story_count": 600,
-  "with_photo": 451,
+  "with_photo": 450,
   "items": [
+    {
+      "id": "accbaa63ff93a986",
+      "title": "Faith leaders warn AI personhood would harm society",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd0VOMUtBNTVWVG5VVEhjSGNJc1NVWDBidkp0cjZFU1p5Q0ExUEpNQjl0TEtJeDh5YUFnQjZiX1RkTXlwMDFzY1A2R05CdHdYRzVUZzlGZE4zcjN3b2hreGpsZXBkeU5VRF8zelgtVy1mSlE1V3RFNXlzVmpuSXVkM2RQdXpGNGgwYlg4WE9YSGlRdlpQU3NaSnJKRnZDUk5kOW01Mw?oc=5",
+      "summary": "Faith leaders warn AI personhood would harm society NPR",
+      "outlet": "NPR",
+      "outlet_url": "https://www.npr.org",
+      "source_feed": "Google News: faith and AI",
+      "tier": 1,
+      "category": "tech",
+      "published": "2026-12-25T22:23:20Z",
+      "first_seen": "2026-12-25T23:06:47Z",
+      "image": null,
+      "breaking": true,
+      "breaking_expires_at": "2026-12-26T11:06:47Z",
+      "image_tried": "2026-12-25T23:06:47Z"
+    },
+    {
+      "id": "8c5b2a128e6cf174",
+      "title": "Archaeologists reach floor of Sudan's 'Great Church of Jesus,' largest church in medieval Nubia",
+      "link": "https://www.christianpost.com/news/archaeologists-uncover-huge-medieval-church-in-sudan-desert.html",
+      "summary": "Archaeologists excavating the remains of a monumental church in northern Sudan have uncovered new evidence of the scale and influence of one of Africa’s medieval Christian kingdoms, bringing renewed attention to a period of the continent’s religious history…",
+      "outlet": "The Christian Post",
+      "outlet_url": "",
+      "source_feed": "The Christian Post",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-25T21:56:59Z",
+      "first_seen": "2026-12-25T23:06:47Z",
+      "image": {
+        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273252_w_550_363_528_265.jpg?v=20261225172208",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "627838e5c5961618",
+      "title": "10 Most Popular Classic Christian Christmas Songs on YouTube in 2026",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQS1ZaejQ5ejBsaWV6UzRDMjdXNG5KOC0wVl9RRUlTbnhWdW9Nc1hsZDJELVRvSHJ5ZVRMOVR5SjVMZ3VCSUZDLXhyMFhkT1FWYzdCVGh4d3RVUFZMUURiVFI2Z25Pa1B1UElES1N4WFRVMERIcHlmdEcyQ0h0N0VxQ0NxQ2hrZzRXWndkY0JwOEUybnZheU91a0NpLXgtZXluaGVEMjZrMVhvcnlPZFRNYUprU09PUDJtWTVPTGQ3RkMtUQ?oc=5",
+      "summary": "10 Most Popular Classic Christian Christmas Songs on YouTube in 2026 JubileeCast",
+      "outlet": "JubileeCast",
+      "outlet_url": "https://www.jubileecast.com",
+      "source_feed": "Google News: Christian music",
+      "tier": 1,
+      "category": "christian-music",
+      "published": "2026-12-25T20:20:00Z",
+      "first_seen": "2026-12-25T23:06:47Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/24785/pentatonix.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "dc3fae29fe9e508b",
+      "title": "10 Most Popular Christian Songs on YouTube in 2026",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTXY0U0R3Z3ZoRUFvUm1jbC1sMkRadHhlMTl5emZVQTg5Q0xFdUQtTFcwalBwYk1QYkxwRlF0SWx1RHBTZWtsWEFjYnl6dWQ4Ny1TOUNOLVNFLXhGaHlZU3J4Ql9SMk84SzZ5Rk1UTzZYY09RV2xZdjFWRkZaTnF0aDRsZF9BRU9kTUJlOC1XRlFZYUhKWlJDS29HVWVTNzNkcUx3QjdXU19XQQ?oc=5",
+      "summary": "10 Most Popular Christian Songs on YouTube in 2026 JubileeCast",
+      "outlet": "JubileeCast",
+      "outlet_url": "https://www.jubileecast.com",
+      "source_feed": "Google News: Christian music",
+      "tier": 1,
+      "category": "christian-music",
+      "published": "2026-12-25T20:15:00Z",
+      "first_seen": "2026-12-25T23:06:47Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32404/elevation-worship.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "3869dfddb57076be",
+      "title": "10 of the Most Popular YouTube Sermons of 2026",
+      "link": "https://www.jubileecast.com/articles/42269/20261225/10-of-the-most-popular-youtube-sermons-of-2026.htm",
+      "summary": "10 of the Most Popular YouTube Sermons of 2026",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-25T20:10:40Z",
+      "first_seen": "2026-12-25T23:06:47Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33225/william-federer.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
     {
       "id": "d09c407044264088",
       "title": "\"Avengers: Doomsday\" Dethrones \"Star Wars\" After 11 Years, Rakes In $1.25 Billion in Less Than a Week",
@@ -431,6 +524,25 @@
       "breaking": false,
       "breaking_expires_at": null,
       "image_tried": "2026-12-25T14:00:32Z"
+    },
+    {
+      "id": "69294c637085dcca",
+      "title": "Rapzilla Freshmen Album Is Here: Inside Freshmen 2026",
+      "link": "https://rapzilla.com/2026-12-rapzilla-freshmen-album-2026-out-now/",
+      "summary": "Merry Christmas! The Rapzilla Freshmen album is finally here. Rapzilla.com Presents: Freshmen 2026 is out now everywhere, and it’s 10 songs from the newest class of Christian hip-hop artists we believe in. Also, this is the seventh Freshmen compilation, and…",
+      "outlet": "Rapzilla",
+      "outlet_url": "",
+      "source_feed": "Rapzilla",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-25T12:03:40Z",
+      "first_seen": "2026-12-25T23:06:47Z",
+      "image": {
+        "url": "https://cdn.rapzilla.com/wp-content/uploads/2026/12/21070012/rapzilla-freshmen-2026-album-collage.jpg",
+        "via": "og:image"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
     },
     {
       "id": "e51c81508c433aa3",
@@ -3123,6 +3235,23 @@
       },
       "breaking": false,
       "breaking_expires_at": null
+    },
+    {
+      "id": "7e5214ae391e65e6",
+      "title": "‘NewCrits’ on Church, Tech, and Dragon Ball Z With Artist Emmanuel Louisnord Desir",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VV3dDcU5xQnk4MGprejkzajFTWVVQWUVzbnRXbHdrSzdYZGc4SUF2TkE4SElhUnBUVHhGWGxyX2xscWVMLXlWUjN0Wjc1bDY0dmwteVpjcG1WMDhOUnBadWs0REZ3LWlRd3dEbERpSHF0eFZ4dVHSAX5BVV95cUxQa2xxNVJuSExHNTEzN3VSWTBJWW8yQWJPc1Y3c25MMVkxS2lENERoTHhPVXpWUXF3X3dBUjFRVzFJckZRTk1lV012MC1qUmpZY011OENxbXFhM2gwZHN3ZUhlQWN4WG8zY1FxUGRCdUVZWlctUXJUd2ZhbEsxb1E?oc=5",
+      "summary": "‘NewCrits’ on Church, Tech, and Dragon Ball Z With Artist Emmanuel Louisnord Desir Artnet News",
+      "outlet": "Artnet News",
+      "outlet_url": "https://news.artnet.com",
+      "source_feed": "Google News: church technology",
+      "tier": 1,
+      "category": "tech",
+      "published": "2026-12-23T21:17:48Z",
+      "first_seen": "2026-12-25T23:06:47Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-25T23:06:47Z"
     },
     {
       "id": "c48ad37424a6472c",
@@ -10974,137 +11103,6 @@
       "breaking": false,
       "breaking_expires_at": null,
       "image_tried": "2026-12-23T18:33:46Z"
-    },
-    {
-      "id": "262398b1e8a248d1",
-      "title": "The power of Kirk Franklin's message",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9kdXFTOFdObk8yRURMekRCVzNiS3dRRU9yQ2dSVnQtNHdiUmhsa3JvUHZjazlGRE1fZzN0a0hNNTFGbEFZa2xfdG43b20zLTA3ZTA2OTF5aHJ4blhscVhVZnJMdHNuRkQ2c19Hd3U0ZjZSMDA?oc=5",
-      "summary": "The power of Kirk Franklin's message CBS News",
-      "outlet": "CBS News",
-      "outlet_url": "https://www.cbsnews.com",
-      "source_feed": "Google News: gospel music",
-      "tier": 1,
-      "category": "gospel",
-      "published": "2026-12-20T14:35:00Z",
-      "first_seen": "2026-12-20T18:06:28Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-23T18:33:46Z"
-    },
-    {
-      "id": "8ade4704ea20cc32",
-      "title": "Should Your Child See Avengers: Doomsday? 5 Questions Christian Parents Can Ask First",
-      "link": "https://www.jubileecast.com/articles/42068/20261220/is-avengers-doomsday-ok-for-kids-christian-parents-age-by-age-guide.htm",
-      "summary": "Should Your Child See Avengers: Doomsday? 5 Questions Christian Parents Can Ask First",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-20T13:37:01Z",
-      "first_seen": "2026-12-20T13:40:33Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32798/avengers-doomsday.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "5392620eedc63b01",
-      "title": "Prayers Continue for Kris Crepeau: How Randy Travis' \"Amazing Grace\" Moment Shows What Stroke Recovery Can Look Like",
-      "link": "https://www.jubileecast.com/articles/42067/20261220/kris-crepeau-stroke-update-randy-travis-amazing-grace-recovery-hope.htm",
-      "summary": "Prayers Continue for Kris Crepeau: How Randy Travis' \"Amazing Grace\" Moment Shows What Stroke Recovery Can Look Like",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-20T13:30:50Z",
-      "first_seen": "2026-12-20T13:40:33Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33036/kris-crepeau.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "cfd982b872d0414a",
-      "title": "Randy Newman, 83, Says He Was \"in a Wheelchair for Years\" After Neck Surgeries: How He Returned to the Stage",
-      "link": "https://www.jubileecast.com/articles/42066/20261220/randy-newman-wheelchair-for-years-neck-surgeries-recovery-returns-to-stage.htm",
-      "summary": "Randy Newman, 83, Says He Was \"in a Wheelchair for Years\" After Neck Surgeries: How He Returned to the Stage",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-20T13:26:28Z",
-      "first_seen": "2026-12-20T13:40:33Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33126/randy-newman-and-taylor-swift.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "23f41f1d47b9292a",
-      "title": "Kylie Minogue Drops \"XMAS (Choir Version)\" With Capital Children's Choir: Every Stream Supports Music Therapy",
-      "link": "https://www.jubileecast.com/articles/42065/20261220/kylie-minogue-xmas-choir-version-capital-childrens-choir-nordoff-robbins.htm",
-      "summary": "Kylie Minogue Drops \"XMAS (Choir Version)\" With Capital Children's Choir: Every Stream Supports Music Therapy",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-20T13:19:10Z",
-      "first_seen": "2026-12-20T13:40:33Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33145/kylie-minogue.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "86a7b2c102f240ab",
-      "title": "Brittany Murphy Died 17 Years Ago Today: What the Coroner Found and the Faith She Spoke About",
-      "link": "https://www.jubileecast.com/articles/42064/20261220/brittany-murphy-death-anniversary-17-years-coroner-faith.htm",
-      "summary": "Brittany Murphy Died 17 Years Ago Today: What the Coroner Found and the Faith She Spoke About",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-20T13:01:16Z",
-      "first_seen": "2026-12-20T13:40:33Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33144/brittany-murphy.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "0befc59cf6bc0149",
-      "title": "Catholic Answers says it will move headquarters from San Diego to Columbus, Ohio",
-      "link": "https://www.ewtnnews.com/world/us/catholic-answers-says-it-will-move-headquarters-from-san-diego-to-columbus-ohio",
-      "summary": "The Catholic apostolate is “preparing to grow” by moving to the Midwestern capital.",
-      "outlet": "Catholic News Agency",
-      "outlet_url": "",
-      "source_feed": "Catholic News Agency",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-20T13:00:00Z",
-      "first_seen": "2026-12-20T13:40:33Z",
-      "image": {
-        "url": "https://cdn.ewtn.com/v1/shutterstock_1722330571_pjwqpl?f=auto",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
     }
   ]
 }
