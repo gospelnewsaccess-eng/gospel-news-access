@@ -1,8 +1,272 @@
 {
-  "generated_at": "2026-12-25T14:00:32Z",
+  "generated_at": "2026-12-25T18:13:16Z",
   "story_count": 600,
-  "with_photo": 448,
+  "with_photo": 451,
   "items": [
+    {
+      "id": "7e1a0516da50388b",
+      "title": "'American Gospel' filmmaker says Bethel's 'prophetic culture' produces false prophets",
+      "link": "https://www.christianpost.com/news/american-gospel-filmmaker-signs-wonders-overshadow-the-gospel.html",
+      "summary": "Filmmaker Brandon Kimber argues that movements emphasizing the pursuit of wonders and signs often adopt a man-centered approach to faith that distracts Christians from the Gospel message by focusing on human achievements instead of Christ’s divine identity…",
+      "outlet": "The Christian Post",
+      "outlet_url": "",
+      "source_feed": "The Christian Post",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-25T17:01:24Z",
+      "first_seen": "2026-12-25T18:13:16Z",
+      "image": {
+        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273123_w_550_367_635_292.jpg?v=20261225120157",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "86be6b85cb0d677f",
+      "title": "THE ADVENTURES OF DANIQUA-GRACE BOOK 1: Martyr Daniqua Grace Whyte and the Time Machine Visit to the Catacombs — The Movie, Coming September 10, 2027",
+      "link": "https://blackchristiannews.com/the-adventures-of-daniqua-grace-book-1-martyr-daniqua-grace-whyte-and-the-time-machine-visit-to-the-catacombs-coming-september-10-2027/?utm_source=rss&utm_medium=rss&utm_campaign=the-adventures-of-daniqua-grace-book-1-martyr-daniqua-grace-whyte-and-the-time-machine-visit-to-the-catacombs-coming-september-10-2027",
+      "summary": "Coming September 10, 2027: The Adventures of Daniqua-Grace Book 1 — The Movie, a Christian children’s movie by Torch Legacy Films. Three girls, one time machine, ancient Rome, and brave believers in the catacombs. Watch the trailer. The post THE ADVENTURES OF…",
+      "outlet": "Black Christian News Network",
+      "outlet_url": "",
+      "source_feed": "Black Christian News Network",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-25T16:37:10Z",
+      "first_seen": "2026-12-25T18:13:16Z",
+      "image": {
+        "url": "https://blackchristiannews.com/wp-content/uploads/2026/12/daniqua-grace-movie-poster-torch-legacy.jpg",
+        "via": "content:encoded"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "84a12a2e18b77d81",
+      "title": "Christmas Music: 7 Timeless Christmas Songs That Still Speak to the Heart",
+      "link": "https://www.jubileecast.com/articles/42266/20261225/christmas-music-7-timeless-christian-christmas-songs.htm",
+      "summary": "Christmas Music: 7 Timeless Christmas Songs That Still Speak to the Heart",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-25T16:10:22Z",
+      "first_seen": "2026-12-25T18:13:16Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33224/christmas-music.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "c28a1c98f062bff1",
+      "title": "Disney's 2026 Christmas Parade Features Kelly Clarkson, Alanis Morissette and More: How to Watch",
+      "link": "https://www.jubileecast.com/articles/42265/20261225/disney-christmas-parade-2026-kelly-clarkson-alanis-morissette.htm",
+      "summary": "Disney's 2026 Christmas Parade Features Kelly Clarkson, Alanis Morissette and More: How to Watch",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-25T15:52:18Z",
+      "first_seen": "2026-12-25T18:13:16Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33223/disney-christmas-parade.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "c4e5cf5135055cae",
+      "title": "Nearly 50 Years Later, The Carpenters’ Christmas Album Returns to the Billboard 200",
+      "link": "https://www.jubileecast.com/articles/42264/20261225/carpenters-christmas-portrait-billboard-200-return-2026.htm",
+      "summary": "Nearly 50 Years Later, The Carpenters’ Christmas Album Returns to the Billboard 200",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-25T15:45:57Z",
+      "first_seen": "2026-12-25T18:13:16Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33222/the-carpenters.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "950fe3290250fc86",
+      "title": "\"The Trust\": How a £1,500 Grant From King Charles' Charity Changed Idris Elba's Life",
+      "link": "https://www.jubileecast.com/articles/42263/20261225/idris-elba-1500-grant-king-charles-the-trust-netflix.htm",
+      "summary": "\"The Trust\": How a £1,500 Grant From King Charles' Charity Changed Idris Elba's Life",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-25T15:32:44Z",
+      "first_seen": "2026-12-25T18:13:16Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33221/the-trust-documentary.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "5089ee7f85899ce6",
+      "title": "King Charles Points to Jesus and the Wise Men in Christmas Message About AI and Humanity",
+      "link": "https://www.jubileecast.com/articles/42262/20261225/king-charles-christmas-message-2026-jesus-wise-men-ai.htm",
+      "summary": "King Charles Points to Jesus and the Wise Men in Christmas Message About AI and Humanity",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-25T15:26:59Z",
+      "first_seen": "2026-12-25T18:13:16Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/23799/king-charles-iii.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "22e238a7cd8e13ef",
+      "title": "Is Al Roker Retiring? What the \"Today\" Star Said, and the Faith That Keeps Him Going",
+      "link": "https://www.jubileecast.com/articles/42261/20261225/is-al-roker-retiring-today-show-faith.htm",
+      "summary": "Is Al Roker Retiring? What the \"Today\" Star Said, and the Faith That Keeps Him Going",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-25T15:21:28Z",
+      "first_seen": "2026-12-25T18:13:16Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33220/al-roker.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "6a9ddacbe592c5a3",
+      "title": "Hilary Duff Cooked for Her Kids on a Moving Tour Bus After Shows: \"It's Quite Scary\"",
+      "link": "https://www.jubileecast.com/articles/42260/20261225/hilary-duff-cooks-for-kids-on-moving-tour-bus-lucky-me-tour.htm",
+      "summary": "Hilary Duff Cooked for Her Kids on a Moving Tour Bus After Shows: \"It's Quite Scary\"",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-25T15:16:01Z",
+      "first_seen": "2026-12-25T18:13:16Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33219/hilary-duff.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "ae1f57a87746a046",
+      "title": "Chevy Chase at 83: The Real Name, Family and Heart Battle Behind Clark Griswold",
+      "link": "https://www.jubileecast.com/articles/42259/20261225/is-chevy-chase-his-real-name-age-daughters-heart-health.htm",
+      "summary": "Chevy Chase at 83: The Real Name, Family and Heart Battle Behind Clark Griswold",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-25T15:06:31Z",
+      "first_seen": "2026-12-25T18:13:16Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33106/chevy-chase.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "a0a98839424c06ae",
+      "title": "What Happened to Hank Williams Jr. in 1975? The Mountain Fall He Survived, and the Friend Who Stayed",
+      "link": "https://www.jubileecast.com/articles/42258/20261225/what-happened-to-hank-williams-jr-1975-mountain-fall.htm",
+      "summary": "What Happened to Hank Williams Jr. in 1975? The Mountain Fall He Survived, and the Friend Who Stayed",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-25T15:00:38Z",
+      "first_seen": "2026-12-25T18:13:16Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33135/hank-williams-jr.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "ef9263a0763cd06d",
+      "title": "AI-Generated Music Acts Make Millions and Reach Gospel Charts as Singers Raise 'Spiritual Implications'",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQckZvUjk5S3Y1Wk96NlNpdlVFZ3hGTkpubEFYREJhOXV6TG5aYXYtZFczV2Iyb09GcGJsLVJBbV9taVVidUd3YjdlemhVVllQbGt4aU9KclFEQV94SGdBb205MnpsN2dEbDM2Nkd1TTRuYk0yOW1iZmZrU1Rwd1VWckxjTl81ZHBhSzlnT2hvekI?oc=5",
+      "summary": "AI-Generated Music Acts Make Millions and Reach Gospel Charts as Singers Raise 'Spiritual Implications' International Business Times UK",
+      "outlet": "International Business Times UK",
+      "outlet_url": "https://www.ibtimes.co.uk",
+      "source_feed": "Google News: gospel music",
+      "tier": 1,
+      "category": "gospel",
+      "published": "2026-12-25T14:57:52Z",
+      "first_seen": "2026-12-25T18:13:16Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-25T18:13:16Z"
+    },
+    {
+      "id": "e0b0bbba5891ba35",
+      "title": "Emma Heming Willis Has a Christmas Request for Congress Amid Bruce Willis' Dementia Battle",
+      "link": "https://www.jubileecast.com/articles/42257/20261225/who-is-emma-heming-willis-bruce-willis-wife-dementia-registry.htm",
+      "summary": "Emma Heming Willis Has a Christmas Request for Congress Amid Bruce Willis' Dementia Battle",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-25T14:55:50Z",
+      "first_seen": "2026-12-25T18:13:16Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/31728/emma-and-bruce-willis.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "bc021855b9e0ee03",
+      "title": "C.J. Vanston, Keyboardist on \"Right Here Waiting\" and Spinal Tap Collaborator, Dies at 70",
+      "link": "https://www.jubileecast.com/articles/42256/20261225/cj-vanston-dies-at-70-spinal-tap-def-leppard-keyboardist.htm",
+      "summary": "C.J. Vanston, Keyboardist on \"Right Here Waiting\" and Spinal Tap Collaborator, Dies at 70",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-25T14:22:39Z",
+      "first_seen": "2026-12-25T18:13:16Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33217/cj-vanston.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
     {
       "id": "746e31f9e50456e6",
       "title": "La. Methodists give $6M to churches that remained in UMC after 162 left",
@@ -184,6 +448,23 @@
       "breaking": false,
       "breaking_expires_at": null,
       "image_tried": "2026-12-25T11:41:58Z"
+    },
+    {
+      "id": "a0bd142e64d5acd3",
+      "title": "King Charles, in Christmas speech, says technology must not eclipse humanity or compassion",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMEZMVjlnWU5QakY4TFd1eXVQWUZrRjdUSmdaLU9EV2VMc2dJeWE4ZEFJZU01X1RKdXJtaEtwTnluUWhmU0tVTFk0YU8wQ3pBdDlvVHp1Y28xZ0VfQ19Wb0JXc0daZ2dvYVpIRDJzT3piUlBnTm9FQU9tcTk3YVdOZ3ZMQmhIcTRzMHZCVDB6YXo3YlNk?oc=5",
+      "summary": "King Charles, in Christmas speech, says technology must not eclipse humanity or compassion CBS News",
+      "outlet": "CBS News",
+      "outlet_url": "https://www.cbsnews.com",
+      "source_feed": "Google News: church technology",
+      "tier": 1,
+      "category": "tech",
+      "published": "2026-12-25T11:31:00Z",
+      "first_seen": "2026-12-25T18:13:16Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-25T18:13:16Z"
     },
     {
       "id": "5b78d03c32addc1f",
@@ -1269,6 +1550,25 @@
       "category": "faith",
       "published": "2026-12-24T18:57:56Z",
       "first_seen": "2026-12-24T23:39:29Z",
+      "image": {
+        "url": "https://cdn.ewtn.com/v1/3b553724-e3dc-4a09-b6f3-11be3e22149c?f=auto",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "e095c241bcef1fbc",
+      "title": "Brighter Christmas festivities come to Bethlehem this year",
+      "link": "https://www.ewtnnews.com/world/middle-east/christmas-eve-festivities-underway-in-bethlehem",
+      "summary": "Unlike the past three years, when public Christmas festivities in Bethlehem were at first canceled and then permitted but in a more restrained way, the mood this year was more festive and hopeful.",
+      "outlet": "Catholic News Agency",
+      "outlet_url": "",
+      "source_feed": "Catholic News Agency",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-24T18:57:56Z",
+      "first_seen": "2026-12-25T18:13:16Z",
       "image": {
         "url": "https://cdn.ewtn.com/v1/3b553724-e3dc-4a09-b6f3-11be3e22149c?f=auto",
         "via": "media:content"
@@ -10801,300 +11101,6 @@
       "first_seen": "2026-12-20T13:40:33Z",
       "image": {
         "url": "https://cdn.ewtn.com/v1/f5b99636-9735-44c4-a4c2-2a844d402b8d?f=auto",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "fade14f2484032d8",
-      "title": "The 7 fastest-growing Protestant churches in Texas",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR0daMFRNWUJ1UzNKYXdrRjhibjZBQUFZaXQ3R0JvVlNfNW5qMVEwcXVSMFgtaHhUZEJjZWt1dlU3dF9UR3lERVpLSDFEZENnWmJqOXc2anZQbHFZRldISE9xOHNHNlM3UExKR3owQzloZDRlV1lja1JMUndyU2hmeUpWLVJoY29tUUxRam41ZUN4TFF2ZUowamE0ZkdMQQ?oc=5",
-      "summary": "The 7 fastest-growing Protestant churches in Texas Houston Chronicle",
-      "outlet": "Houston Chronicle",
-      "outlet_url": "https://www.houstonchronicle.com",
-      "source_feed": "Google News: megachurch",
-      "tier": 1,
-      "category": "church",
-      "published": "2026-12-20T12:16:08Z",
-      "first_seen": "2026-12-20T13:40:33Z",
-      "image": null,
-      "breaking": true,
-      "breaking_expires_at": "2026-12-21T01:40:33Z",
-      "image_tried": "2026-12-23T13:57:43Z"
-    },
-    {
-      "id": "7482d0975d59e263",
-      "title": "Ahead of Christmas, Bishop Shomali urges pilgrims to return to the Holy Land",
-      "link": "https://www.ewtnnews.com/world/middle-east/ahead-of-christmas-bishop-shomali-urges-pilgrims-to-return-to-the-holy-land",
-      "summary": "The Holy Land prepares for Christmas as pilgrims gradually return and Christians call for support.",
-      "outlet": "Catholic News Agency",
-      "outlet_url": "",
-      "source_feed": "Catholic News Agency",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-20T12:00:00Z",
-      "first_seen": "2026-12-20T13:40:33Z",
-      "image": {
-        "url": "https://cdn.ewtn.com/v1/d7dc063f-a9d6-4464-897d-ecafb49cee26?f=auto",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "ad1bf53bed025a1b",
-      "title": "Pope mourns migrant tragedy at Lampedusa",
-      "link": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-angelus-appeal-prayer-migrant-boat-tragedy-lampedusa.html",
-      "summary": "Pope Leo XIV prays for the victims of yet another migrant boat tragedy, and calls for efforts to combat human trafficking and rescue migrants in danger. Read all",
-      "outlet": "Vatican News",
-      "outlet_url": "",
-      "source_feed": "Vatican News",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-20T11:50:00Z",
-      "first_seen": "2026-12-20T13:40:33Z",
-      "image": {
-        "url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2026/12/18/11/1797588433542.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "88e761f1d75cf9a7",
-      "title": "‘God With Us’ Movie Shows Up in the Box Office",
-      "link": "https://rapzilla.com/2026-12-god-with-us-movie-shows-up-in-the-box-office/",
-      "summary": "Back in August, Justin wrote about the movie ‘God with Us’ that hit theaters back in November. Here is a quick recap if you didn’t catch what the movie was about. The film serves as a modern-day parable about faith, family, and grace. It follows inner-city…",
-      "outlet": "Rapzilla",
-      "outlet_url": "",
-      "source_feed": "Rapzilla",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-20T11:32:32Z",
-      "first_seen": "2026-12-20T13:40:33Z",
-      "image": {
-        "url": "http://cdn.rapzilla.com/wp-content/uploads/2026/08/19205732/unnamed-6-e1787187668142.png",
-        "via": "og:image"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "f873df7509c473c8",
-      "title": "Pope welcomes Russia-Ukraine Christmas truce and  urges lasting peace",
-      "link": "https://www.vaticannews.va/en/pope/news/2026-12/pope-angelus-christmas-truce-ukraine-russia-cuba-detainees-peace.html",
-      "summary": "Pope Leo XIV welcomes the announced Christmas truce between Russia and Ukraine and the release of prisoners in Cuba, and urges steps towards lasting peace and reconciliation. Read all",
-      "outlet": "Vatican News",
-      "outlet_url": "",
-      "source_feed": "Vatican News",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-20T11:29:00Z",
-      "first_seen": "2026-12-20T13:40:33Z",
-      "image": {
-        "url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/11/12/1796988131914.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "fc748cc85e7cef48",
-      "title": "Pope at Angelus: God never abandons us in the face of evil",
-      "link": "https://www.vaticannews.va/en/pope/news/2026-12/pope-angelus-fourth-sunday-advent-christmas-hope.html",
-      "summary": "At the Angelus in St Peter’s Square, on the Fourth Sunday of Advent, Pope Leo XIV urges the faithful to prepare their hearts to welcome Jesus, avoiding distractions and turning inward, and remaining attentive like the Virgin Mary, who said her “Here I am” in…",
-      "outlet": "Vatican News",
-      "outlet_url": "",
-      "source_feed": "Vatican News",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-20T11:08:00Z",
-      "first_seen": "2026-12-20T13:40:33Z",
-      "image": {
-        "url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/20/2026-12-20-angelus/1797764511157.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "a6cfd52160764e70",
-      "title": "Druski satire on Black church hits too close for some. Not me | Opinion",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNY1ZEV0cyXzZyVWVBWmZPZFhwcVJibkYyU09tZkJHNzM4TEFVQjRjSlVHRDdqR3pIWF9jRERod2hKcGROMWF3ZktpSlBTTl9FX19rUnE0dnVnMlh5RlBSQXdvSVcwbkt4M01NTHBDRlhzaUc3QjkwT0lLTm4wVV9mRVVfZFN4cEJsSG1HVHZaR2h2aUEta1Fndm5mNjgzVXN3OHNZYVpmZVQxNGo5Y2FsUkEwVl85RVJZSlF1Q1ZjelZMUlpJUWloV3R0UEdSdzlRS0lGOExsWVdPV3Y2ZDhleUcycVJSYjYtbDVDQjFPZTBXSFBHbk9fWQ?oc=5",
-      "summary": "Druski satire on Black church hits too close for some. Not me | Opinion Milwaukee Journal Sentinel",
-      "outlet": "Milwaukee Journal Sentinel",
-      "outlet_url": "https://www.jsonline.com",
-      "source_feed": "Google News: Black church",
-      "tier": 1,
-      "category": "church",
-      "published": "2026-12-20T11:02:00Z",
-      "first_seen": "2026-12-20T13:40:33Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-23T13:57:43Z"
-    },
-    {
-      "id": "dccb3c6cd3b07152",
-      "title": "Coronation Studios launches with mission to bring goodness, truth, and beauty to the screen",
-      "link": "https://www.ewtnnews.com/world/us/coronation-studios-launches-with-mission-to-bring-goodness-truth-and-beauty-to-the-screen",
-      "summary": "Coronation Studios, a new independent film and animation studio, aims to bring families uplifting entertainment rooted in goodness, truth, and beauty.",
-      "outlet": "Catholic News Agency",
-      "outlet_url": "",
-      "source_feed": "Catholic News Agency",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-20T11:00:00Z",
-      "first_seen": "2026-12-20T13:40:33Z",
-      "image": {
-        "url": "https://cdn.ewtn.com/v1/f5e5c66d-7b12-402e-8583-45235badf76d?f=auto",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "55ec1030c8695df6",
-      "title": "The Gospel Light Torch — Sunday, December 20, 2026: ‘The Greatest Gift You Can Give This Christmas’ with Daniel Whyte III",
-      "link": "https://blackchristiannews.com/the-gospel-light-torch-sunday-december-20-2026-the-greatest-gift-you-can-give-this-christmas-with-daniel-whyte-iii/?utm_source=rss&utm_medium=rss&utm_campaign=the-gospel-light-torch-sunday-december-20-2026-the-greatest-gift-you-can-give-this-christmas-with-daniel-whyte-iii",
-      "summary": "THE GOSPEL LIGHT TORCH with Daniel Whyte III · Sunday, December 20, 2026 The Greatest Gift You Can Give This The post The Gospel Light Torch — Sunday, December 20, 2026: ‘The Greatest Gift You Can Give This Christmas’ with Daniel Whyte III appeared first on…",
-      "outlet": "Black Christian News Network",
-      "outlet_url": "",
-      "source_feed": "Black Christian News Network",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-20T10:06:50Z",
-      "first_seen": "2026-12-20T13:40:33Z",
-      "image": {
-        "url": "https://blackchristiannews.com/wp-content/uploads/2026/11/whyte-adult-children.jpg",
-        "via": "content:encoded"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "f1ef57d536804c16",
-      "title": "Thousands of Christians Gather in Kaduna, Nigeria, for Christmas Carol of Nine Lessons Celebrating the Prince of Peace",
-      "link": "https://blackchristiannews.com/thousands-of-christians-gather-in-kaduna-nigeria-for-christmas-carol-of-nine-lessons-celebrating-the-prince-of-peace/?utm_source=rss&utm_medium=rss&utm_campaign=thousands-of-christians-gather-in-kaduna-nigeria-for-christmas-carol-of-nine-lessons-celebrating-the-prince-of-peace",
-      "summary": "Christians from the 19 northern states of Nigeria and the Federal Capital Territory gathered in Kaduna on Saturday, December 19, The post Thousands of Christians Gather in Kaduna, Nigeria, for Christmas Carol of Nine Lessons Celebrating the Prince of Peace…",
-      "outlet": "Black Christian News Network",
-      "outlet_url": "",
-      "source_feed": "Black Christian News Network",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-20T10:04:13Z",
-      "first_seen": "2026-12-20T13:40:33Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-23T13:57:43Z"
-    },
-    {
-      "id": "952338f97c0dc46b",
-      "title": "Only 16 Percent of Americans Say They Can Tell the Whole Biblical Christmas Story, Lifeway Study Finds",
-      "link": "https://blackchristiannews.com/only-16-percent-of-americans-say-they-can-tell-the-whole-biblical-christmas-story-lifeway-study-finds/?utm_source=rss&utm_medium=rss&utm_campaign=only-16-percent-of-americans-say-they-can-tell-the-whole-biblical-christmas-story-lifeway-study-finds",
-      "summary": "America does not lack Christmas celebrations. It lacks people who understand what they are celebrating. That is the sober warning The post Only 16 Percent of Americans Say They Can Tell the Whole Biblical Christmas Story, Lifeway Study Finds appeared first on…",
-      "outlet": "Black Christian News Network",
-      "outlet_url": "",
-      "source_feed": "Black Christian News Network",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-20T10:03:11Z",
-      "first_seen": "2026-12-20T13:40:33Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-23T13:57:43Z"
-    },
-    {
-      "id": "fe9dcece4291b339",
-      "title": "‘Avengers: Doomsday’ Fans Furious as Disney Restricts Post-Credits Scene — One Cinema Fights Back With Cardboard Cutouts",
-      "link": "https://www.jubileecast.com/articles/42062/20261220/avengers-doomsday-fans-furious-as-disney-restricts-post-credits-scene-—-one-cinema-fights-back-with-cardboard-cutouts.htm",
-      "summary": "‘Avengers: Doomsday’ Fans Furious as Disney Restricts Post-Credits Scene — One Cinema Fights Back With Cardboard Cutouts",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-20T08:37:36Z",
-      "first_seen": "2026-12-20T13:40:33Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32709/avengers-doomsday.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "3cb571a2791891b1",
-      "title": "Timothée Chalamet Drops Uncensored F-Bomb During ‘SNL’ Christmas Finale as He Issues Urgent AI Warning",
-      "link": "https://www.jubileecast.com/articles/42061/20261220/timothée-chalamet-drops-uncensored-f-bomb-during-snl-christmas-finale-as-he-issues-urgent-ai-warning.htm",
-      "summary": "Timothée Chalamet Drops Uncensored F-Bomb During ‘SNL’ Christmas Finale as He Issues Urgent AI Warning",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-20T08:07:46Z",
-      "first_seen": "2026-12-20T13:40:33Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33131/timoth-e-chalamet.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "f1ced7ad8de22129",
-      "title": "Ravi Zacharias’ Former Spokesperson Breaks Silence on How Ministry Leaders Defended Him Despite Warning Signs",
-      "link": "https://www.jubileecast.com/articles/42060/20261220/ravi-zacharias-former-spokesperson-breaks-silence-on-how-ministry-leaders-defended-him-despite-warning-signs.htm",
-      "summary": "Ravi Zacharias’ Former Spokesperson Breaks Silence on How Ministry Leaders Defended Him Despite Warning Signs",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-20T08:01:45Z",
-      "first_seen": "2026-12-20T13:40:33Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/20730/ravi-zacharias.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "e92ba356f36c99be",
-      "title": "Talent alone isn’t enough to succeed in gospel music – DrAjokesings",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdG4waHhaeWNrdHoyWjRXOWt0ZEMzbHpjazNLUFViSjY4UHhleWJwMFNPTlZDdmEwUTRNTUk1c1FmT20xM25MMGV1ckFIN1VaR19tekZfd21CSi0yVmRzNk9JQ20ydmd5bUFqZzN3LWRqZzdQQXNBOTFncERwMWNBTFJrWklMUGlINUkwNW1tYUJENjh6NTRDdUVfb9IBoAFBVV95cUxPMVFYV1hGUThPYkt4S0ZPcTBWa1hGODl1UVFZWmtRMVNncDhzRm05MklOVkY5bUMxaHpGbjVELXFEVDh5eUI0NVdKQ0RxNm5OY1JDTnM4QTFxbF9NZHU2X3JhbGlQWDhLcExwTUdwUWZZdnFselI3aThLejYyWUFqUHRIVEJZVGd0aUt0dlUtRTR1bmxiYm1XQUhBTF9EM0hT?oc=5",
-      "summary": "Talent alone isn’t enough to succeed in gospel music – DrAjokesings The Nation Newspaper",
-      "outlet": "The Nation Newspaper",
-      "outlet_url": "https://thenationonlineng.net",
-      "source_feed": "Google News: gospel music",
-      "tier": 1,
-      "category": "gospel",
-      "published": "2026-12-20T07:14:52Z",
-      "first_seen": "2026-12-20T07:29:44Z",
-      "image": null,
-      "breaking": true,
-      "breaking_expires_at": "2026-12-20T19:29:44Z",
-      "image_tried": "2026-12-23T11:45:02Z"
-    },
-    {
-      "id": "372579d84359d79a",
-      "title": "Tenth Avenue North Invites Fans to Be Part of Their First-Ever Full-Length Live Album",
-      "link": "https://www.jubileecast.com/articles/42059/20261220/tenth-avenue-north-invites-fans-to-be-part-of-their-first-ever-full-length-live-album.htm",
-      "summary": "Tenth Avenue North Invites Fans to Be Part of Their First-Ever Full-Length Live Album",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-20T06:45:43Z",
-      "first_seen": "2026-12-20T07:29:44Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/28633/tenth-avenue-north.jpg",
         "via": "media:content"
       },
       "breaking": false,
