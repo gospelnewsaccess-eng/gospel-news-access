@@ -1,8 +1,80 @@
 {
-  "generated_at": "2026-12-25T23:50:23Z",
+  "generated_at": "2026-12-26T03:13:18Z",
   "story_count": 600,
-  "with_photo": 450,
+  "with_photo": 451,
   "items": [
+    {
+      "id": "2ab423feeca0106f",
+      "title": "GHMusic unveils gospel music app for artists, listeners",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5WVWNsVEVZbEhpQWFhRmpjamVZU21neXVnOHUteHp3TnRmd09oQXV6WjFvNkFTd3JEcHdxSFk0WUItX0lCczB1RW9CM2dSMGd0YWRaZ1EyWUhSY1VnNmZqTHpHVQ?oc=5",
+      "summary": "GHMusic unveils gospel music app for artists, listeners Punch Newspapers",
+      "outlet": "Punch Newspapers",
+      "outlet_url": "https://punchng.com",
+      "source_feed": "Google News: gospel music",
+      "tier": 1,
+      "category": "gospel",
+      "published": "2026-12-26T00:22:51Z",
+      "first_seen": "2026-12-26T03:13:18Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-26T03:13:18Z"
+    },
+    {
+      "id": "c0e5f523a49f324b",
+      "title": "I’M DREAMING OF A BLACK CHRISTMAS — The Movie, Coming Soon",
+      "link": "https://blackchristiannews.com/im-dreaming-of-a-black-christmas-the-movie-coming-soon/?utm_source=rss&utm_medium=rss&utm_campaign=im-dreaming-of-a-black-christmas-the-movie-coming-soon",
+      "summary": "Coming Soon: I'm Dreaming of a Black Christmas — The Movie, a Christian Christmas movie by Torch Legacy Films. Fourteen years apart. One letter. One Christmas to come home. Watch the trailer. The post I’M DREAMING OF A BLACK CHRISTMAS — The Movie, Coming Soon…",
+      "outlet": "Black Christian News Network",
+      "outlet_url": "",
+      "source_feed": "Black Christian News Network",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-26T00:16:03Z",
+      "first_seen": "2026-12-26T03:13:18Z",
+      "image": {
+        "url": "https://blackchristiannews.com/wp-content/uploads/2026/12/black-christmas-movie-poster.jpg",
+        "via": "content:encoded"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "d452cb15297f90c7",
+      "title": "Yolanda Adams named honorary chair of Texas Southern's 100th anniversary celebration",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd2p4TklPODh6NTROdlZmelgzZzMxYnltOE1RcjAyS2RZbmFkWFZuVDNJeWUyVVIzcWJpeXc1NnJYb1NqVUlvbThnUnh6YTdMR1MtbEI3SmdPMEVNRjZkeDZKMjBWUmpWREJYYTNMNUs5U3J2QjZjVF9TT3RVaF9tTlJZZi1yY0xkRlpQS1pmWWJyR2U3d2FNR0ZDTGh4bHN6YWNFcEd6QVI3TlVabXRmbXUwOTRleTJ5dnRjM1dxVEhueDM2THVpUzZWNHNnWGM?oc=5",
+      "summary": "Yolanda Adams named honorary chair of Texas Southern's 100th anniversary celebration KHOU",
+      "outlet": "KHOU",
+      "outlet_url": "https://www.khou.com",
+      "source_feed": "Google News: Yolanda Adams",
+      "tier": 1,
+      "category": "artist",
+      "published": "2026-12-25T23:56:55Z",
+      "first_seen": "2026-12-26T03:13:18Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-26T03:13:18Z"
+    },
+    {
+      "id": "da4f37740a52a641",
+      "title": "‘Contrary to Islamic faith’: Maldives orders Christmas festivities shut down",
+      "link": "https://www.ewtnnews.com/world/asia-pacific/maldives-officials-ban-christmas-celebrations-citing-islamic-faith",
+      "summary": "Police, customs, and councils were told to halt festivities and take legal action, but several luxury resorts did not follow the order.",
+      "outlet": "Catholic News Agency",
+      "outlet_url": "",
+      "source_feed": "Catholic News Agency",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-25T23:56:32Z",
+      "first_seen": "2026-12-26T03:13:18Z",
+      "image": {
+        "url": "https://cdn.ewtn.com/v1/b793adc3-c4ce-455d-a87a-f601e2b9cd23?f=auto",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
     {
       "id": "accbaa63ff93a986",
       "title": "Faith leaders warn AI personhood would harm society",
@@ -5711,7 +5783,7 @@
       "image": null,
       "breaking": true,
       "breaking_expires_at": "2026-12-23T11:58:49Z",
-      "image_tried": "2026-12-22T23:58:49Z"
+      "image_tried": "2026-12-26T03:13:18Z"
     },
     {
       "id": "3a0ad22409dd1b3f",
@@ -5766,7 +5838,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-22T23:58:49Z"
+      "image_tried": "2026-12-26T03:13:18Z"
     },
     {
       "id": "25cf1add018c579f",
@@ -5802,7 +5874,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-22T23:58:49Z"
+      "image_tried": "2026-12-26T03:13:18Z"
     },
     {
       "id": "4a3a1707c1a749e6",
@@ -5914,7 +5986,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-22T23:58:49Z"
+      "image_tried": "2026-12-26T03:13:18Z"
     },
     {
       "id": "65989b553a16b570",
@@ -5931,7 +6003,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-22T23:58:49Z"
+      "image_tried": "2026-12-26T03:13:18Z"
     },
     {
       "id": "a981ae3f9e12e9b4",
@@ -5948,7 +6020,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-22T23:58:49Z"
+      "image_tried": "2026-12-26T03:13:18Z"
     },
     {
       "id": "e8e361e0e5410643",
@@ -6003,7 +6075,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-22T23:58:49Z"
+      "image_tried": "2026-12-26T03:13:18Z"
     },
     {
       "id": "81b0bfa1b3e09f37",
@@ -7026,7 +7098,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-22T23:58:49Z"
+      "image_tried": "2026-12-26T03:13:18Z"
     },
     {
       "id": "5fe4866b6e3a1098",
@@ -11028,76 +11100,6 @@
       "tier": 1,
       "category": "artist",
       "published": "2026-12-20T15:15:05Z",
-      "first_seen": "2026-12-20T18:06:28Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-23T18:33:46Z"
-    },
-    {
-      "id": "cfc1aa27a0f07cd8",
-      "title": "Kirk Franklin performs \"Joy to the World\"",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kLXlHWkpTWU9YRnlDcWVZS1dxYWY4bWhjeWNDZFNvakxfS2xzSmc4SHQzR2tyNjhuc05KZVQwRXI5bjNjWXpraDVLVGpoYzlVQUZmbG9FNmdmMXZQUXllSzFyX3RLdFF6T09JTjJ2OVBJdUxoYXYwRjB3?oc=5",
-      "summary": "Kirk Franklin performs \"Joy to the World\" CBS News",
-      "outlet": "CBS News",
-      "outlet_url": "https://www.cbsnews.com",
-      "source_feed": "Google News: gospel artist",
-      "tier": 1,
-      "category": "gospel",
-      "published": "2026-12-20T15:13:00Z",
-      "first_seen": "2026-12-20T18:06:28Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-23T18:33:46Z"
-    },
-    {
-      "id": "5148a9d98752a98a",
-      "title": "Why Black Churches are Watching This Supreme Court Case",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR2xaWTlwZkptdjNWUUdsVWNQNWlWTVRwTVd5VnRLb1huOTdVYlBuLUlmT05JS0Y1R2RyclhMQ0J5dE5rNERWSDRCQXhETjNtd0NqdnR4czJhb2FnM1hibjVlNzdZY2ZnamJqWERfeGd5RXJKUThsejhVcHlieHU5OXdkNHFyZ3J5a0NxZUFNZ2dOajdPMHRBbnkwZXlNdw?oc=5",
-      "summary": "Why Black Churches are Watching This Supreme Court Case Atlanta Daily World",
-      "outlet": "Atlanta Daily World",
-      "outlet_url": "https://atlantadailyworld.com",
-      "source_feed": "Google News: Black church",
-      "tier": 1,
-      "category": "church",
-      "published": "2026-12-20T14:58:00Z",
-      "first_seen": "2026-12-22T19:52:08Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-25T19:53:05Z"
-    },
-    {
-      "id": "de4935dae27f6602",
-      "title": "Cardinal Pizzaballa in Gaza: 'You have not been abandoned'",
-      "link": "https://www.vaticannews.va/en/church/news/2026-12/cardinal-pizzaballa-in-gaza-you-have-not-been-abandoned.html",
-      "summary": "At the Church of the Holy Family in Gaza, the Latin Patriarch of Jerusalem presides over a Mass, during which several children receive their First Communion and Confirmation, and he shares that his prayer is that they keep hope alive \"and that the Child Jesus…",
-      "outlet": "Vatican News",
-      "outlet_url": "",
-      "source_feed": "Vatican News",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-20T14:57:00Z",
-      "first_seen": "2026-12-20T18:06:28Z",
-      "image": {
-        "url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/20/12/1797765434689.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "6848045ba7d54cbc",
-      "title": "Kirk Franklin performs \"O Come All Ye Faithful\"",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNkZwOTZ6V2podjZkME4yMmNFT2ppTUx4RUs3SmR5MUJsbzZVRzhBZEc3NVd4SkJsQlNsZ2RNbWdldDNGYjViN2xmMFJlYWxzZ250M3h1VVF5MVJPSEJ6TG53WENuUkVfc0swLWc0MjZzMWlORWRkZGZPZWc2cmx1eUxR?oc=5",
-      "summary": "Kirk Franklin performs \"O Come All Ye Faithful\" CBS News",
-      "outlet": "CBS News",
-      "outlet_url": "https://www.cbsnews.com",
-      "source_feed": "Google News: Kirk Franklin",
-      "tier": 1,
-      "category": "artist",
-      "published": "2026-12-20T14:53:00Z",
       "first_seen": "2026-12-20T18:06:28Z",
       "image": null,
       "breaking": false,
