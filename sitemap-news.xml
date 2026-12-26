@@ -5,6 +5,10 @@
      deliberately never listed here. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url><loc>https://gospelnewsaccess.com/story/darrell-mansfield-dies-christmas-day-75-jesus-music-pioneer-gentle-faith-harmonica.html</loc>
+    <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
+    <news:publication_date>2026-12-26T23:51:00Z</news:publication_date>
+    <news:title>Darrell Mansfield, the Jesus Music Pioneer Who Made a Harmonica Preach, Dies in His Sleep on Christmas Day at 75</news:title></news:news></url>
   <url><loc>https://gospelnewsaccess.com/story/cardinal-justin-rigali-dies-christmas-day-91-philadelphia-st-louis-archbishop-pope-leo.html</loc>
     <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
     <news:publication_date>2026-12-26T19:56:00Z</news:publication_date>
@@ -33,8 +37,4 @@
     <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
     <news:publication_date>2026-12-25T03:48:00Z</news:publication_date>
     <news:title>‘Countless Acts of Love’: The First Woman to Lead the Church of England Has a Hopeful Word for Her First Christmas</news:title></news:news></url>
-  <url><loc>https://gospelnewsaccess.com/story/pope-leo-christmas-eve-mass-2026-we-are-no-longer-alone-tangled-threads-hope.html</loc>
-    <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
-    <news:publication_date>2026-12-24T23:51:00Z</news:publication_date>
-    <news:title>‘We Are No Longer Alone’: Pope Leo’s Christmas Eve Message Turns the World’s ‘Tangled Threads’ Into Hope</news:title></news:news></url>
 </urlset>
