@@ -1,8 +1,82 @@
 {
-  "generated_at": "2026-12-26T13:56:10Z",
+  "generated_at": "2026-12-26T16:34:39Z",
   "story_count": 600,
-  "with_photo": 451,
+  "with_photo": 453,
   "items": [
+    {
+      "id": "1d7382642f21219e",
+      "title": "I’m Dreaming of a Black Christmas — Part 1: Chapter 1, by Daniel Whyte III with Meriqua Whyte",
+      "link": "https://blackchristiannews.com/im-dreaming-of-a-black-christmas-part-1-chapter-1-by-daniel-whyte-iii-with-meriqua-whyte/?utm_source=rss&utm_medium=rss&utm_campaign=im-dreaming-of-a-black-christmas-part-1-chapter-1-by-daniel-whyte-iii-with-meriqua-whyte",
+      "summary": "The serial novel behind the Torch Legacy Films movie begins: Cassandra Nichols, eighteen, is about to give birth — and her parents still do not know who the father is. The post I’m Dreaming of a Black Christmas — Part 1: Chapter 1, by Daniel Whyte III with…",
+      "outlet": "Black Christian News Network",
+      "outlet_url": "",
+      "source_feed": "Black Christian News Network",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-26T16:24:51Z",
+      "first_seen": "2026-12-26T16:34:39Z",
+      "image": {
+        "url": "https://blackchristiannews.com/wp-content/uploads/2026/12/black-christmas-poster-wide-bright-red.jpg",
+        "via": "og:image"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "2582cbc94db37386",
+      "title": "Archbishop Kulbokas: Missiles strike Kyiv as Christmas truce ends in Ukraine",
+      "link": "https://www.vaticannews.va/en/vatican-city/news/2026-12/ukraine-apostolic-nuncio-kulbokas-christmas-truce-ended.html",
+      "summary": "Archbishop Visvaldas Kulbokas, Apostolic Nuncio to Ukraine, tells Vatican News about his recent visit to Zaporizhzhia, where he spent Christmas Eve with the Latin-rite Catholic community and celebrated Christmas Day with the Greek Catholic community. Read all",
+      "outlet": "Vatican News",
+      "outlet_url": "",
+      "source_feed": "Vatican News",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-26T15:47:00Z",
+      "first_seen": "2026-12-26T16:34:39Z",
+      "image": {
+        "url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/26/11/1798279916859.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "2814af47a3069e27",
+      "title": "Pastor Bolaji Idowu's Accuser Callistus Obinna Arrested",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRERmLUtYZ3FTc2FzTDgxb2xQVld1Ry0xRlVkZmpKczc2U3cxcmRnRjJFdVNVVGstcHJaNXo2TEFRUTBPcVVHTU1wNkVzdjJrQUNKMkN0X3RiX0hneXVUMkhxN0FJUkxsQ2duZTdOV0RPYlY4aklhd25RSW9RU0tETjU4MXpOc1I5WHluNFhTelJJWFdRajJTMEd3TXIyT2U5WndxRjRHUF9fX3FIVEtB?oc=5",
+      "summary": "Pastor Bolaji Idowu's Accuser Callistus Obinna Arrested EEW Magazine",
+      "outlet": "EEW Magazine",
+      "outlet_url": "https://www.eewmagazineonline.com",
+      "source_feed": "Google News: megachurch",
+      "tier": 1,
+      "category": "church",
+      "published": "2026-12-26T15:39:02Z",
+      "first_seen": "2026-12-26T16:34:39Z",
+      "image": null,
+      "breaking": true,
+      "breaking_expires_at": "2026-12-27T04:34:39Z",
+      "image_tried": "2026-12-26T16:34:39Z"
+    },
+    {
+      "id": "e93869c71cf4b269",
+      "title": "Catholic bioethicists critical of new organ donation procedure",
+      "link": "https://www.ewtnnews.com/world/us/public-comment-closes-dec-28-on-new-rules-for-controversial-organ-procurment-method",
+      "summary": "The technique restarts the heart to preserve organs for donation, but deliberately prevents blood flow to the brain.",
+      "outlet": "Catholic News Agency",
+      "outlet_url": "",
+      "source_feed": "Catholic News Agency",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-26T14:00:00Z",
+      "first_seen": "2026-12-26T16:34:39Z",
+      "image": {
+        "url": "https://cdn.ewtn.com/v1/32bcfeca-77b5-4460-bc50-2757c01d29e5?f=auto",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
     {
       "id": "d81a7f52049c2ff3",
       "title": "Ariana Grande Takes Over Spotify on Christmas Eve as \"Santa Tell Me\" Surges to 15 Million Streams",
@@ -420,6 +494,23 @@
       },
       "breaking": false,
       "breaking_expires_at": null
+    },
+    {
+      "id": "a66b4739c09ae676",
+      "title": "King Charles says new technology must not 'eclipse' our humanity",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNXB5ejc0RjVxZF8tOU5SWXI0MzY4ektXZjVJTGFYY21kYi04My1qYmdOaHJ5MmtfNXduY204ZGZad0NGOEJ6UEJBNnFBRDN5bXZxdEZ2OXVvV1AzRjNZaUZyaF8zU2t0U3VQam9NWUlsU3N5ck9zSktrNm9TZ0M0N1lyTEZlNTR5N01rTFUxOHZGR3J5UlV0bA?oc=5",
+      "summary": "King Charles says new technology must not 'eclipse' our humanity eNCA",
+      "outlet": "eNCA",
+      "outlet_url": "https://www.enca.com",
+      "source_feed": "Google News: church technology",
+      "tier": 1,
+      "category": "tech",
+      "published": "2026-12-26T11:02:28Z",
+      "first_seen": "2026-12-26T16:34:39Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-26T16:34:39Z"
     },
     {
       "id": "26e48b993af6931f",
@@ -5527,7 +5618,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-23T13:57:43Z"
+      "image_tried": "2026-12-26T16:34:39Z"
     },
     {
       "id": "9821c9097b4fb88d",
@@ -11018,93 +11109,6 @@
       },
       "breaking": false,
       "breaking_expires_at": null
-    },
-    {
-      "id": "804b7256c6c56832",
-      "title": "Gospel Singer Sheena Taylor Defends Her AI Music, Saying 'GOD Put Me on This Assignment!'",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOU5BeEhCcEpadEJYNUFxOGJsZ2xzcHota3FYZ25kcVhRellfVnlnalhYc0R3MTJfUlNSRnhOUy1iN0h4MmtCN2xONnFTX2J0SEVtUzd3dTNxbWNRT2FfRTItdmdOekoydWpRVDVSYjNnRWtoY29jZ0dPck90ZVkxcmowSm5vYk1vVThv?oc=5",
-      "summary": "Gospel Singer Sheena Taylor Defends Her AI Music, Saying 'GOD Put Me on This Assignment!' www.techtimes.co.uk",
-      "outlet": "www.techtimes.co.uk",
-      "outlet_url": "https://www.techtimes.co.uk",
-      "source_feed": "Google News: gospel music",
-      "tier": 1,
-      "category": "gospel",
-      "published": "2026-12-21T08:44:57Z",
-      "first_seen": "2026-12-21T16:30:34Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-24T19:03:09Z"
-    },
-    {
-      "id": "cbc82b6a2a54291b",
-      "title": "‘AI optimist, but have infinite faith in human beings’: New Relic’s Indian-origin CEO Nandini Ramani...",
-      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOVkFxdk1RRWZFX18zRjBpQWo0ek9acXlYN3lIOEw2ZEhKZTJQZlFITXE1REVUMUJnNGJUck5vbFZoTWZWUXV1ajkxSTJyZDlkdmszT0FydjFiVUk1dldFMzBsYzhyWk5kdFpKYWQydmN2dFM4YlZFb3RBRmNmdTBGdTlZOXBfcjZrSW1BcmNvdkZQV19vYlZPZG1mTkNKZUZXb1h3SDZfckgzVnktejhjWUZkM1NCeWxNZVZqZDYzUS1XT2pSMDhuSE84bFJFNE8wQ1FaNTBScXpnX29fcTE1S1FOMDhLT2k4YUNfd0tOOGV4SXBITTAyaWhqRFdqUzVxRno0MXBfMEFseV9sNGlxdkxsWktMakFQbWsxdURaQkbSAaYCQVVfeXFMUDdSZDF5RjZ5eDV1eXhqLWpidzl3QmtLaUVGN2YxNXVOQVFTSFdzcjhYNHBhZmM0dmUwb05ienBKTWljYlRJaksxcFc4aXBjekpsYm1PSjA4cXd1YVZpZHdXbkEydVpkSV83UDBxN1BmM2M4NXYtdXY5ajJHcGpfSGpxeGhqbWlWNkJKZlNERkFZMWczUW5Wc1ZBd2dCbUU0YVRrNFpGOHc3Um9PMXVtbW5DUC1Db0pxLXVpbTZFM1RPanJFSjVtSlV4eWlOdUttcjR1Vi1veXh4TnVfTk9HTUxYOEtJOVRRbnlSbDhabWVPMWFSTzVXWnNCN3BlSzktT29peVp5R1l3MkdCbDM3M3VKNzB6dlQ0eE9XOXNCeWg3NUIzUGpB?oc=5",
-      "summary": "‘AI optimist, but have infinite faith in human beings’: New Relic’s Indian-origin CEO Nandini Ramani... Moneycontrol.com",
-      "outlet": "Moneycontrol.com",
-      "outlet_url": "https://www.moneycontrol.com",
-      "source_feed": "Google News: faith and AI",
-      "tier": 1,
-      "category": "tech",
-      "published": "2026-12-21T08:34:51Z",
-      "first_seen": "2026-12-21T16:30:34Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-24T19:03:09Z"
-    },
-    {
-      "id": "a9a22b894354f422",
-      "title": "Carols, Bibles, meditation: How some Hindu temples honor Jesus for Christmas",
-      "link": "https://religionnews.com/2026/12/21/carols-bibles-meditation-how-some-hindu-temples-honor-jesus-for-christmas/",
-      "summary": "NEW YORK (RNS) — These modern Hindu lineages see Jesus as an embodiment of the divine, worshipping him and studying the Gospels every year for Christmas.",
-      "outlet": "Religion News Service",
-      "outlet_url": "",
-      "source_feed": "Religion News Service",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-21T08:05:35Z",
-      "first_seen": "2026-12-21T16:30:34Z",
-      "image": {
-        "url": "https://media.religionnews.com/uploads/2026/12/webRNS-Hindu-Christmas5.jpg",
-        "via": "content:encoded"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "f5d4078e1d476cf3",
-      "title": "Sister Rosetta Tharpe: the gospel star who electrified rock’n’roll before Elvis",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSHREVjVLQ2FXWWc1RFJUTXV4dElwMU5UaEV4bjg0ekhwdXZjOGVybHV5endWdElwaEQ1NHpDQVBNVERjUndxNkJBWHFxWVdjRlU3MTh2dWNfTEkwTUFrZnY4YXRBeHdtM3d1RFdSVDhXbWpFa1NhVkJGWVFEaFNhQThwVm1TbWZaWno3YVpVMEFTdmVqNHVvQm1QRFc2S29OV2hqcVkxRlE4Z0dOVjVQbVFhNWtiSXdP?oc=5",
-      "summary": "Sister Rosetta Tharpe: the gospel star who electrified rock’n’roll before Elvis UNCUT",
-      "outlet": "UNCUT",
-      "outlet_url": "https://www.uncut.co.uk",
-      "source_feed": "Google News: gospel music",
-      "tier": 1,
-      "category": "gospel",
-      "published": "2026-12-21T08:00:00Z",
-      "first_seen": "2026-12-21T16:30:34Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-24T19:03:09Z"
-    },
-    {
-      "id": "a326e9455d50ff90",
-      "title": "Neither Fear nor Blind Faith: A Young Lawyer’s Take on AI",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONUQtSk5sVWUycGFaQ3RGYmV3Sk9QTjZCV0JQM3hTUXpUZFAzZnBBeFo1SFA2RkUySVg4dnYxamR0dzJEaklVQUliVVpBQ3MtQmF6cE9RazJsSEFCQk9wd0hkX3ZUQ1JRS3QwTm5fUWQ1RDFib0FKVEpYNlRRaVF5MHN4OEhIaUdpaWhXMDR5UXc?oc=5",
-      "summary": "Neither Fear nor Blind Faith: A Young Lawyer’s Take on AI tovima.com",
-      "outlet": "tovima.com",
-      "outlet_url": "https://www.tovima.com",
-      "source_feed": "Google News: faith and AI",
-      "tier": 1,
-      "category": "tech",
-      "published": "2026-12-21T07:33:53Z",
-      "first_seen": "2026-12-21T16:30:34Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-24T19:03:09Z"
     }
   ]
 }
