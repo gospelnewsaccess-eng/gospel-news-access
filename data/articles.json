@@ -1,8 +1,272 @@
 {
-  "generated_at": "2026-12-26T16:34:39Z",
+  "generated_at": "2026-12-26T19:56:35Z",
   "story_count": 600,
-  "with_photo": 453,
+  "with_photo": 455,
   "items": [
+    {
+      "id": "d09a10212e122a8c",
+      "title": "James Talarico’s Church Removes ‘King’ and ‘Lord’ From Beloved Christmas Carols, Citing Concerns Over Hierarchy and Sexism",
+      "link": "https://www.jubileecast.com/articles/42301/20261226/james-talarico-s-church-removes-king-and-lord-from-beloved-christmas-carols-citing-concerns-over-hierarchy-and-sexism.htm",
+      "summary": "James Talarico’s Church Removes ‘King’ and ‘Lord’ From Beloved Christmas Carols, Citing Concerns Over Hierarchy and Sexism",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-26T18:47:30Z",
+      "first_seen": "2026-12-26T19:56:35Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33075/james-talarico.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "af2190eb0ee55cbb",
+      "title": "Bruce Willis’ Secret Life Before Hollywood Fame Revealed",
+      "link": "https://www.jubileecast.com/articles/42300/20261226/bruce-willis-secret-life-before-hollywood-fame-revealed.htm",
+      "summary": "Bruce Willis’ Secret Life Before Hollywood Fame Revealed",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-26T18:42:25Z",
+      "first_seen": "2026-12-26T19:56:35Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33055/bruce-willis.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "571e0f3a5221c94d",
+      "title": "“Start Messing Up”: Kevin Bacon Reveals Clint Eastwood’s Bizarre Three-Word Request That Hid an Extraordinary Act of Kindness",
+      "link": "https://www.jubileecast.com/articles/42299/20261226/start-messing-up-kevin-bacon-reveals-clint-eastwood-s-bizarre-three-word-request-that-hid-an-extraordinary-act-of-kindness.htm",
+      "summary": "“Start Messing Up”: Kevin Bacon Reveals Clint Eastwood’s Bizarre Three-Word Request That Hid an Extraordinary Act of Kindness",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-26T18:35:43Z",
+      "first_seen": "2026-12-26T19:56:35Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/30340/clint-eastwood.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "3cd15ac80374efd1",
+      "title": "King Charles Narrowly Escapes Christmas Day Ratings Defeat by Just 100,000 Viewers",
+      "link": "https://www.jubileecast.com/articles/42298/20261226/king-charles-narrowly-escapes-christmas-day-ratings-defeat-by-just-100-000-viewers.htm",
+      "summary": "King Charles Narrowly Escapes Christmas Day Ratings Defeat by Just 100,000 Viewers",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-26T18:33:48Z",
+      "first_seen": "2026-12-26T19:56:35Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/29470/king-charles-iii.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "fecdd93b43084a8e",
+      "title": "Harry Potter Reboot Defies Backlash, Delivers HBO’s Biggest UK Audience in Seven Years on Christmas Day",
+      "link": "https://www.jubileecast.com/articles/42297/20261226/harry-potter-reboot-defies-backlash-delivers-hbo-s-biggest-uk-audience-in-seven-years-on-christmas-day.htm",
+      "summary": "Harry Potter Reboot Defies Backlash, Delivers HBO’s Biggest UK Audience in Seven Years on Christmas Day",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-26T18:30:01Z",
+      "first_seen": "2026-12-26T19:56:35Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/9316/harry-potter.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "b07d1cdfef7048a7",
+      "title": "Britney Spears Reportedly Makes Stunning Christmas Breakthrough After Years of Family Warfare",
+      "link": "https://www.jubileecast.com/articles/42296/20261226/britney-spears-reportedly-makes-stunning-christmas-breakthrough-after-years-of-family-warfare.htm",
+      "summary": "Britney Spears Reportedly Makes Stunning Christmas Breakthrough After Years of Family Warfare",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-26T18:27:07Z",
+      "first_seen": "2026-12-26T19:56:35Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/31334/britney-spears.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "71fe4df70f284a2d",
+      "title": "Pope Leo XIV Pays Tribute to American Cardinal Who Died on Christmas Day, Leaving Behind a Remarkable Biblical Connection",
+      "link": "https://www.jubileecast.com/articles/42295/20261226/pope-leo-xiv-pays-tribute-to-american-cardinal-who-died-on-christmas-day-leaving-behind-a-remarkable-biblical-connection.htm",
+      "summary": "Pope Leo XIV Pays Tribute to American Cardinal Who Died on Christmas Day, Leaving Behind a Remarkable Biblical Connection",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-26T18:24:30Z",
+      "first_seen": "2026-12-26T19:56:35Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32145/pope-leo-xiv.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "8a6e3941c99c9a80",
+      "title": "Christian Singer Ryan Ellis Breaks Silence Over Record Label Split",
+      "link": "https://www.jubileecast.com/articles/42294/20261226/christian-singer-ryan-ellis-breaks-silence-over-record-label-split.htm",
+      "summary": "Christian Singer Ryan Ellis Breaks Silence Over Record Label Split",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-26T18:20:44Z",
+      "first_seen": "2026-12-26T19:56:35Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/31073/ryan-ellis.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "aac0416e8d982e8e",
+      "title": "Watch! Daniel Whyte III Warned T.D. Jakes on December 10th, 2026 that Druski Parody Criticism by Jakes Would Give Them More Material — Now Corey Holcomb Eviscerates Jakes",
+      "link": "https://blackchristiannews.com/watch-daniel-whyte-iii-warned-t-d-jakes-on-december-10th-2026-that-druski-parody-criticism-by-jakes-would-give-them-more-material-now-corey-holcomb-eviscerates-jakes/?utm_source=rss&utm_medium=rss&utm_campaign=watch-daniel-whyte-iii-warned-t-d-jakes-on-december-10th-2026-that-druski-parody-criticism-by-jakes-would-give-them-more-material-now-corey-holcomb-eviscerates-jakes",
+      "summary": "Daniel Whyte III says, Thank You, Lord, for using Druski to rebuke the church. Lord, I thank You for blessing The post Watch! Daniel Whyte III Warned T.D. Jakes on December 10th, 2026 that Druski Parody Criticism by Jakes Would Give Them More Material — Now…",
+      "outlet": "Black Christian News Network",
+      "outlet_url": "",
+      "source_feed": "Black Christian News Network",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-26T17:56:30Z",
+      "first_seen": "2026-12-26T19:56:35Z",
+      "image": {
+        "url": "https://blackchristiannews.com/wp-content/uploads/2026/12/jakesholcolm.webp",
+        "via": "og:image"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "ecc493410d9f4b5b",
+      "title": "Daughter, Amanda Sahr, Allegedly Stabs her Dad, John Sahr, to Death During Christmas Holiday near Pittsburgh",
+      "link": "https://blackchristiannews.com/daughter-amanda-sahr-allegedly-stabs-her-dad-john-sahr-to-death-during-christmas-holiday-near-pittsburgh/?utm_source=rss&utm_medium=rss&utm_campaign=daughter-amanda-sahr-allegedly-stabs-her-dad-john-sahr-to-death-during-christmas-holiday-near-pittsburgh",
+      "summary": "Daniel Whyte III, President of Gospel Light Society International, says to pray for the Sahr family as there is a The post Daughter, Amanda Sahr, Allegedly Stabs her Dad, John Sahr, to Death During Christmas Holiday near Pittsburgh appeared first on Black…",
+      "outlet": "Black Christian News Network",
+      "outlet_url": "",
+      "source_feed": "Black Christian News Network",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-26T17:34:36Z",
+      "first_seen": "2026-12-26T19:56:35Z",
+      "image": {
+        "url": "https://blackchristiannews.com/wp-content/uploads/2026/12/Sahr-Stabbing.jpeg",
+        "via": "og:image"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "664959d98a644f23",
+      "title": "For 30 years, Carol Bernard continues to spread joy and hope with gospel music",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6M2RLMV9JUHkwS1Y0UWxKODBhWXNBUXBUQWFnSEVCQUl6WTFGTVcwbXNteWpCWVAyZGFCZmo1WFU4bjh3ZlhJTXY2QWtHaDlkc25reTRiUnhTZw?oc=5",
+      "summary": "For 30 years, Carol Bernard continues to spread joy and hope with gospel music CBC",
+      "outlet": "CBC",
+      "outlet_url": "https://www.cbc.ca",
+      "source_feed": "Google News: gospel music",
+      "tier": 1,
+      "category": "gospel",
+      "published": "2026-12-26T17:33:08Z",
+      "first_seen": "2026-12-26T19:56:35Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-26T19:56:35Z"
+    },
+    {
+      "id": "54b6958d4a5e0869",
+      "title": "Mobs disrupt Christmas at churches, schools in 6 Indian states",
+      "link": "https://www.christianpost.com/news/mobs-disrupt-christmas-at-churches-schools-in-6-indian-states.html",
+      "summary": "Mobs and Hindu nationalist groups disrupted church services, prayer meetings and school programs in at least six Indian states on and before Christmas, according to Christian leaders and news reports.",
+      "outlet": "The Christian Post",
+      "outlet_url": "",
+      "source_feed": "The Christian Post",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-26T17:25:07Z",
+      "first_seen": "2026-12-26T19:56:35Z",
+      "image": {
+        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273256_w_550_367.jpg?v=20261226122846",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "8586e9a78a247b4b",
+      "title": "IDF general says at High Court hearing that he’s ‘ashamed’ of military’s failure to stop violence in Judea and Samaria",
+      "link": "https://www.christianpost.com/news/idf-general-ashamed-of-failure-to-stop-violence-in-west-bank.html",
+      "summary": "The IDF general responsible for Judea and Samaria told the High Court of Justice he was “ashamed” of the military’s failure to rein in the attacks against Palestinian civilians by radical settler activists in a first hearing on the issue.",
+      "outlet": "The Christian Post",
+      "outlet_url": "",
+      "source_feed": "The Christian Post",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-26T16:33:09Z",
+      "first_seen": "2026-12-26T19:56:35Z",
+      "image": {
+        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273255_w_550_367_364_215.jpg?v=20261226113412",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "81f57ff3f33b0564",
+      "title": "James Talarico’s church alters Christmas hymns, omitting Jesus as King, Lord",
+      "link": "https://www.christianpost.com/news/talaricos-church-drops-king-lord-from-christmas-hymns.html",
+      "summary": "The longtime Austin church where U.S. Senator-elect James Talarico is a member altered carols at its Christmas Eve service to remove Jesus’ titles of King and Lord.",
+      "outlet": "The Christian Post",
+      "outlet_url": "",
+      "source_feed": "The Christian Post",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-26T16:25:12Z",
+      "first_seen": "2026-12-26T19:56:35Z",
+      "image": {
+        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273254_w_550_335_456_179.jpg?v=20261226112833",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
     {
       "id": "1d7382642f21219e",
       "title": "I’m Dreaming of a Black Christmas — Part 1: Chapter 1, by Daniel Whyte III with Meriqua Whyte",
@@ -1932,6 +2196,23 @@
       "breaking": false,
       "breaking_expires_at": null,
       "image_tried": "2026-12-25T19:53:05Z"
+    },
+    {
+      "id": "9dd1aa1e94c8d6da",
+      "title": "Queen Camilla misses Christmas church service due to illness",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb1RLZEpkNXZLN3lWQWNXcWJJZVRrZXZ0S002aDZqbDN6OWtsbmltdFVCTmVZNnVmVGJxcERzdWR2NHJGSmZSZEpheXBnTEJXVEVZTmxMNTVRTGpkM203U1Rkd21XX1FRdXpCcTVjVkZNSk05NGx4LVhCeC1JeEthd0RERVJXcXVUZkZJWE9VczN6Z196SDVfaExxT3JPWW9Da0lxRExqVXhCUXlfdW8tanYyNlNQVmI2VjF3VDhR?oc=5",
+      "summary": "Queen Camilla misses Christmas church service due to illness The Age",
+      "outlet": "The Age",
+      "outlet_url": "https://www.theage.com.au",
+      "source_feed": "Google News: church technology",
+      "tier": 1,
+      "category": "tech",
+      "published": "2026-12-25T10:31:28Z",
+      "first_seen": "2026-12-26T19:56:35Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-26T19:56:35Z"
     },
     {
       "id": "055bcfead9c6940a",
@@ -10829,283 +11110,6 @@
       "image": {
         "url": "http://cdn.rapzilla.com/wp-content/uploads/2026/12/15065213/The-Plain-of-Dura-based-on-Daniel-3-by-%40david_larson_illustration-%F0%9F%94%A5David-has-worked-on-incred-e1797335584713.jpg",
         "via": "og:image"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "c27ce7a55c808155",
-      "title": "Supernatural Ordinariness: The Incarnational Songs of Andy Squyres",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa05TNElmZXFheGUwTHpCc09nUjMzbWpCaXlpeGJ0Q0w1TU8zVVRfVzY4V2QzZUNHd2pselJSTS01TXV0TjJ5dmNQekExR0t4c1ZDMjI3UEtxcVBfRWNGWnRxZWdrZXRiaFpzOEtsQ245N3d1U0tMQk5Pc2xYV0x2ZFFlWmltaDMtNmVDdUZqTFZyZWdsT2ZWX3VIVUROcXNHMWpySw?oc=5",
-      "summary": "Supernatural Ordinariness: The Incarnational Songs of Andy Squyres Word on Fire",
-      "outlet": "Word on Fire",
-      "outlet_url": "https://www.wordonfire.org",
-      "source_feed": "Google News: Christian music",
-      "tier": 1,
-      "category": "christian-music",
-      "published": "2026-12-21T11:26:56Z",
-      "first_seen": "2026-12-21T19:51:50Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-24T19:56:51Z"
-    },
-    {
-      "id": "acd69cc18fdb3e96",
-      "title": "Sadly, This Is How Many Older Women Talk to Young Women Today",
-      "link": "https://blackchristiannews.com/sadly-this-is-how-many-older-women-talk-to-young-women-today/?utm_source=rss&utm_medium=rss&utm_campaign=sadly-this-is-how-many-older-women-talk-to-young-women-today",
-      "summary": "A young woman at the gym explains why she wears a sweater around her waist. Daniel Whyte III says godly older women ought to teach young women modesty and discretion, as God commands in Titus 2:3-5. The post Sadly, This Is How Many Older Women Talk to Young…",
-      "outlet": "Black Christian News Network",
-      "outlet_url": "",
-      "source_feed": "Black Christian News Network",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-21T11:17:36Z",
-      "first_seen": "2026-12-21T16:30:34Z",
-      "image": {
-        "url": "https://blackchristiannews.com/wp-content/uploads/2026/12/media-generation-wide-editorial-illustration-no-0-0a0280ef-9666-4623-99fb-480dbfac33ae.webp",
-        "via": "og:image"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "1291d0b92b4e37ed",
-      "title": "Fathers Who Don’t Grieve Raise Sons Who Can’t Grieve",
-      "link": "https://www.christianitytoday.com/2026/12/fathers-who-dont-grieve-raise-sons-who-cant-grieve/",
-      "summary": "On February 5, 2025, our third son, Julian David, died in the womb. It was an awful time, full of overwhelming grief and questions about how to remember Julian in a funeral service—always a strange combination to endure in the face of death but even stranger…",
-      "outlet": "Christianity Today",
-      "outlet_url": "",
-      "source_feed": "Christianity Today",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-21T11:00:00Z",
-      "first_seen": "2026-12-21T16:30:34Z",
-      "image": {
-        "url": "https://www.christianitytoday.com/wp-content/uploads/2026/12/willson-father7.png?resize=1200,628",
-        "via": "og:image"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "6f69a929b7ff37de",
-      "title": "In New York, an archbishop who survived atomic bomb tells Catholics ‘listen to Christ’",
-      "link": "https://www.ewtnnews.com/world/us/in-new-york-an-archbishop-who-survived-atomic-bomb-tells-catholics-listen-to-christ",
-      "summary": "Nagasaki Archbishop Emeritus Joseph Takami was in New York City with a delegation of prelates who advocate global nuclear disarmament.",
-      "outlet": "Catholic News Agency",
-      "outlet_url": "",
-      "source_feed": "Catholic News Agency",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-21T11:00:00Z",
-      "first_seen": "2026-12-21T16:30:34Z",
-      "image": {
-        "url": "https://cdn.ewtn.com/v1/3abbd54e-6759-40d9-9cc8-32f421bfbf39?f=auto",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "9014e46eb5743796",
-      "title": "Who Was Frankie Valli? 10 Things to Know About the Four Seasons Frontman Behind \"Can't Take My Eyes Off You\"",
-      "link": "https://www.jubileecast.com/articles/42106/20261221/who-was-frankie-valli-10-things-to-know-four-seasons-singer.htm",
-      "summary": "Who Was Frankie Valli? 10 Things to Know About the Four Seasons Frontman Behind \"Can't Take My Eyes Off You\"",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-21T10:35:32Z",
-      "first_seen": "2026-12-21T16:30:34Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/31400/frankie-valli.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "79687f46265a9d4e",
-      "title": "The Gospel Light Torch — Monday, December 21, 2026: ‘3 Reasons Why You Ought to Remember and Celebrate Your Spiritual Born-Again Birthday’ with Daniel Whyte III",
-      "link": "https://blackchristiannews.com/the-gospel-light-torch-monday-december-21-2026-3-reasons-why-you-ought-to-remember-and-celebrate-your-spiritual-born-again-birthday-with-daniel-whyte-iii/?utm_source=rss&utm_medium=rss&utm_campaign=the-gospel-light-torch-monday-december-21-2026-3-reasons-why-you-ought-to-remember-and-celebrate-your-spiritual-born-again-birthday-with-daniel-whyte-iii",
-      "summary": "THE GOSPEL LIGHT TORCH with Daniel Whyte III · Monday, December 21, 2026 3 Reasons Why You Ought to Remember The post The Gospel Light Torch — Monday, December 21, 2026: ‘3 Reasons Why You Ought to Remember and Celebrate Your Spiritual Born-Again Birthday’…",
-      "outlet": "Black Christian News Network",
-      "outlet_url": "",
-      "source_feed": "Black Christian News Network",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-21T10:05:14Z",
-      "first_seen": "2026-12-21T16:30:34Z",
-      "image": {
-        "url": "https://blackchristiannews.com/wp-content/uploads/2026/11/daniel-whyte-iii-portrait.jpg",
-        "via": "content:encoded"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "a224a0e00482d40b",
-      "title": "More Than 20,000 EYN Church Members Killed and Nearly 700 Churches Destroyed by Terrorists in Nigeria Since 2009, Church President Says",
-      "link": "https://blackchristiannews.com/more-than-20000-eyn-church-members-killed-and-nearly-700-churches-destroyed-by-terrorists-in-nigeria-since-2009-church-president-says/?utm_source=rss&utm_medium=rss&utm_campaign=more-than-20000-eyn-church-members-killed-and-nearly-700-churches-destroyed-by-terrorists-in-nigeria-since-2009-church-president-says",
-      "summary": "The Church of the Brethren in Nigeria (EYN) has lost more than 20,000 members to Islamist terrorists since 2009, and The post More Than 20,000 EYN Church Members Killed and Nearly 700 Churches Destroyed by Terrorists in Nigeria Since 2009, Church President…",
-      "outlet": "Black Christian News Network",
-      "outlet_url": "",
-      "source_feed": "Black Christian News Network",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-21T10:04:06Z",
-      "first_seen": "2026-12-21T16:30:34Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-24T19:03:09Z"
-    },
-    {
-      "id": "61b929a1431a5e22",
-      "title": "Forced to Leave Everything Behind, Displaced Christians in Burkina Faso Receive New Audio Bibles",
-      "link": "https://blackchristiannews.com/forced-to-leave-everything-behind-displaced-christians-in-burkina-faso-receive-new-audio-bibles/?utm_source=rss&utm_medium=rss&utm_campaign=forced-to-leave-everything-behind-displaced-christians-in-burkina-faso-receive-new-audio-bibles",
-      "summary": "They were forced to leave everything behind — even their Bible. Now displaced Christians in Burkina Faso can hear the The post Forced to Leave Everything Behind, Displaced Christians in Burkina Faso Receive New Audio Bibles appeared first on Black Christian…",
-      "outlet": "Black Christian News Network",
-      "outlet_url": "",
-      "source_feed": "Black Christian News Network",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-21T10:03:13Z",
-      "first_seen": "2026-12-21T16:30:34Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-24T19:03:09Z"
-    },
-    {
-      "id": "1a2d54daadc90ed3",
-      "title": "Jordan invites pilgrims to celebrate 2,000 years since Jesus’ Baptism in 2030",
-      "link": "https://www.vaticannews.va/en/world/news/2026-12/jordan-tourism-minister-baptism-2000-anniversary-2030.html",
-      "summary": "In an interview with Vatican News, Jordan’s Minister of Tourism and Antiquities, Emad Naim Hijazeen, explores preparations at Bethany Beyond the Jordan, and invites all Christians to visit Jordan to take part in the 2030 Jubilee of Jesus’ Baptism. Read all",
-      "outlet": "Vatican News",
-      "outlet_url": "",
-      "source_feed": "Vatican News",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-21T09:48:00Z",
-      "first_seen": "2026-12-21T16:30:34Z",
-      "image": {
-        "url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2025/01/10/13/1736513017857.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "3a977d76ed17ae61",
-      "title": "Pope to Vatican employees: We all serve on the Barque of Peter",
-      "link": "https://www.vaticannews.va/en/pope/news/2026-12/pope-to-vatican-employees-we-are-all-at-the-service.html",
-      "summary": "Pope Leo XIV exchanges Christmas greetings with employees of the Holy See and the Governorate of Vatican City State, encouraging them to cultivate a spirit of communion in their work and to remember that, whatever their responsibilities, they share a common…",
-      "outlet": "Vatican News",
-      "outlet_url": "",
-      "source_feed": "Vatican News",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-21T09:46:00Z",
-      "first_seen": "2026-12-21T16:30:34Z",
-      "image": {
-        "url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/21/2026-12-21-auguri-del-dipendenti-scv/1797847326567.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "d9d1c8b5a923d2ac",
-      "title": "From Church Ownership to Community Transformation: Under Bishop George Matthews, Genesis Worship Center Becomes an East Oakland Housing Part",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOOUlRQkJTNGQtd1VMOXJwcy1GSnBvSVUxd0I4OVZBeTlJd2RwTThMRGZIMHBINlVfejNBSUxWQ1VnYXNXYzExVklLQm5rYjlpYlhnUHZabnZUT3N1bTBpYUlGODBpcFFKRWR0dFRoZkZOd2s1RmNBd3dsYS1fWk9mb2MwcTRka0N2ME5Jd3c4MFhfZG42cUN1QnJ0TlJRZnpHUjU4dkw5eElsVjdRQ3Yzb256Y2R3RDE4TFpGN0xxbVEzcDVmdmQ0dmFnY2JyU0h5a0liRDJfeDJleTloYVRpU0Y2TThmLXJKcGtBc21YUzZNa3RHQTliQw?oc=5",
-      "summary": "From Church Ownership to Community Transformation: Under Bishop George Matthews, Genesis Worship Center Becomes an East Oakland Housing Part BlackPressUSA",
-      "outlet": "BlackPressUSA",
-      "outlet_url": "https://blackpressusa.com",
-      "source_feed": "Google News: Black church",
-      "tier": 1,
-      "category": "church",
-      "published": "2026-12-21T09:19:46Z",
-      "first_seen": "2026-12-22T13:51:48Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-25T14:00:32Z"
-    },
-    {
-      "id": "c33d4aa7ad7c7558",
-      "title": "Pope to Roman Curia: May Church grow in unity for good of humanity",
-      "link": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-roman-curia-christmas-greetings-unity-gratitude.html",
-      "summary": "Pope Leo XIV exchanges Christmas greetings with the Roman Curia, inviting Curia officials to work together to foster unity in the Church and to prevent and address sexual abuse and abuse of power and conscience. Read all",
-      "outlet": "Vatican News",
-      "outlet_url": "",
-      "source_feed": "Vatican News",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-21T09:07:00Z",
-      "first_seen": "2026-12-21T16:30:34Z",
-      "image": {
-        "url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/21/2026-12-21-auguri-della-curia-romana/1797843423824.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "de0aabbaac5be8b6",
-      "title": "In Cameroon, women in the Archdiocese of Garoua combine faith and leadership",
-      "link": "https://www.vaticannews.va/en/africa/news/2026-12/in-cameroon-women-in-the-archdiocese-of-garoua-combine-faith-an.html",
-      "summary": "In northern Cameroon, more than 1,600 members of the Catholic Women’s Association (AFC) of the Archdiocese of Garoua gathered recently in Djamboutou for their annual diocesan assembly. Read all",
-      "outlet": "Vatican News",
-      "outlet_url": "",
-      "source_feed": "Vatican News",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-21T09:03:00Z",
-      "first_seen": "2026-12-21T16:30:34Z",
-      "image": {
-        "url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/17/jira-18.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "b0944824cedaba4a",
-      "title": "‘Avengers: Doomsday’ Misses $1 Billion by Just $25 Million as Marvel Shatters Hollywood Box Office Record",
-      "link": "https://www.jubileecast.com/articles/42105/20261221/avengers-doomsday-misses-1-billion-by-just-25-million-as-marvel-shatters-hollywood-box-office-record.htm",
-      "summary": "‘Avengers: Doomsday’ Misses $1 Billion by Just $25 Million as Marvel Shatters Hollywood Box Office Record",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-21T08:54:28Z",
-      "first_seen": "2026-12-21T16:30:34Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32709/avengers-doomsday.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "624f371841052b04",
-      "title": "Is a New ‘Sonic the Hedgehog 4’ Trailer Dropping Today? The Truth Behind the December 21 Rumor",
-      "link": "https://www.jubileecast.com/articles/42104/20261221/is-a-new-sonic-the-hedgehog-4-trailer-dropping-today-the-truth-behind-the-december-21-rumor.htm",
-      "summary": "Is a New ‘Sonic the Hedgehog 4’ Trailer Dropping Today? The Truth Behind the December 21 Rumor",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-21T08:53:12Z",
-      "first_seen": "2026-12-21T16:30:34Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33162/sonic-the-hedgehog-4.jpeg",
-        "via": "media:content"
       },
       "breaking": false,
       "breaking_expires_at": null
