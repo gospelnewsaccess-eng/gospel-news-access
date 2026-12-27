@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T23:52:20Z",
+  "generated_at": "2026-12-27T00:18:03Z",
   "story_count": 600,
-  "with_photo": 453,
+  "with_photo": 452,
   "items": [
     {
       "id": "5804c7c8755260c9",
@@ -11035,6 +11035,23 @@
       "image_tried": "2026-12-26T10:27:04Z"
     },
     {
+      "id": "f9ff820d24ebfa4f",
+      "title": "TRIBL Music Group Extends Its Reign as Billboard’s No. 1 Gospel Label for a Third Consecutive Year",
+      "link": "https://pathmegazine.com/articles/tribl-music-group-extends-its-reign-as-billboards-no-1-gospel-label-for-a-third-consecutive-year/",
+      "summary": "TRIBL Music Group closed out 2026 with 64 placements across Billboard’s year-end charts, including 46 on the Gospel charts and 18 on the Christian charts, with 16 … The post TRIBL Music Group Extends Its Reign as Billboard’s No. 1 Gospel Label for a Third…",
+      "outlet": "Path MEGAzine",
+      "outlet_url": "",
+      "source_feed": "Path MEGAzine",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-21T15:18:47Z",
+      "first_seen": "2026-12-27T00:18:03Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-27T00:18:03Z"
+    },
+    {
       "id": "e10477fd9246983d",
       "title": "Krampus Parade Crashers Turn Christmas Celebration Into a Nightmare",
       "link": "https://mycharisma.com/news/krampus-parade-crashers-turn-christmas-celebration-into-a-nightmare/",
@@ -11086,25 +11103,6 @@
       "first_seen": "2026-12-21T16:30:34Z",
       "image": {
         "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32979/andrew-garfield.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "d610ffb8a9c70991",
-      "title": "German bishop leaves lay preaching at Mass to priests despite Vatican ‘no’",
-      "link": "https://www.ewtnnews.com/world/europe/german-bishop-leaves-lay-preaching-at-mass-to-priests-despite-vatican-no",
-      "summary": "Pastoral council minutes approved by Bishop Georg Bätzing of Limburg say a parish priest’s decision on lay homilies is “binding,” even after Rome ruled the practice out in June.",
-      "outlet": "Catholic News Agency",
-      "outlet_url": "",
-      "source_feed": "Catholic News Agency",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-21T14:00:00Z",
-      "first_seen": "2026-12-21T16:30:34Z",
-      "image": {
-        "url": "https://cdn.ewtn.com/v1/images/sviii-2vl6470?f=auto",
         "via": "media:content"
       },
       "breaking": false,
