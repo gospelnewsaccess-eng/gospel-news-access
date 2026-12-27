@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T13:47:15Z",
+  "generated_at": "2026-12-27T13:57:44Z",
   "story_count": 600,
-  "with_photo": 455,
+  "with_photo": 456,
   "items": [
     {
       "id": "0204595701f88a8f",
@@ -4614,7 +4614,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-24T13:55:09Z"
+      "image_tried": "2026-12-27T13:57:44Z"
     },
     {
       "id": "a3b5946784412c81",
@@ -4631,7 +4631,7 @@
       "image": null,
       "breaking": true,
       "breaking_expires_at": "2026-12-25T01:55:09Z",
-      "image_tried": "2026-12-24T13:55:09Z"
+      "image_tried": "2026-12-27T13:57:44Z"
     },
     {
       "id": "d6aacbe1991f34f7",
@@ -4686,7 +4686,7 @@
       "image": null,
       "breaking": true,
       "breaking_expires_at": "2026-12-25T01:55:09Z",
-      "image_tried": "2026-12-24T13:55:09Z"
+      "image_tried": "2026-12-27T13:57:44Z"
     },
     {
       "id": "c8d4d79c447192d5",
@@ -4738,10 +4738,12 @@
       "category": "gospel-trade",
       "published": "2026-12-24T11:59:04Z",
       "first_seen": "2026-12-24T13:55:09Z",
-      "image": null,
+      "image": {
+        "url": "https://blackchristiannews.com/wp-content/uploads/2026/12/flipwilson.jpeg",
+        "via": "og:image"
+      },
       "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-24T13:55:09Z"
+      "breaking_expires_at": null
     },
     {
       "id": "6ad9c8604ff1e54c",
@@ -5060,7 +5062,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-24T13:55:09Z"
+      "image_tried": "2026-12-27T13:57:44Z"
     },
     {
       "id": "e6a50cf12de97d5c",
@@ -5077,7 +5079,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-24T13:55:09Z"
+      "image_tried": "2026-12-27T13:57:44Z"
     },
     {
       "id": "43c7240ceee1a2be",
@@ -5316,7 +5318,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-24T13:55:09Z"
+      "image_tried": "2026-12-27T13:57:44Z"
     },
     {
       "id": "5ceb276f9cce1c28",
