@@ -1,8 +1,46 @@
 {
-  "generated_at": "2026-12-28T02:36:54Z",
+  "generated_at": "2026-12-28T03:49:24Z",
   "story_count": 600,
   "with_photo": 456,
   "items": [
+    {
+      "id": "9ecf0879e46433f9",
+      "title": "Kennedy Center Honors Forced Into Sports Arena as 48-Year Tradition Comes Crashing Down",
+      "link": "https://www.jubileecast.com/articles/42340/20261227/kennedy-center-honors-forced-into-sports-arena-as-48-year-tradition-comes-crashing-down.htm",
+      "summary": "Kennedy Center Honors Forced Into Sports Arena as 48-Year Tradition Comes Crashing Down",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-28T03:55:24Z",
+      "first_seen": "2026-12-28T03:49:24Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33248/kennedy-center-honors.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "d347078fa973f941",
+      "title": "Bill Maher Booed at Kennedy Center Honors as Paul Anka Tribute Takes Awkward Political Turn",
+      "link": "https://www.jubileecast.com/articles/42339/20261227/bill-maher-booed-at-kennedy-center-honors-as-paul-anka-tribute-takes-awkward-political-turn.htm",
+      "summary": "Bill Maher Booed at Kennedy Center Honors as Paul Anka Tribute Takes Awkward Political Turn",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-28T03:51:16Z",
+      "first_seen": "2026-12-28T03:49:24Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33252/bill-maher.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
     {
       "id": "6a16baea5e78567d",
       "title": "‘Saturday Church’ sweeps seven trophies at Harlem’s Black theater awards",
@@ -11076,44 +11114,6 @@
       "breaking": false,
       "breaking_expires_at": null,
       "image_tried": "2026-12-25T14:00:32Z"
-    },
-    {
-      "id": "653fab29a3454890",
-      "title": "Sandi Patty Offers Just 50 Fans an Intimate ‘Back to Love’ Album Launch With Dinner, Live Performances and Personal Memorabilia",
-      "link": "https://www.jubileecast.com/articles/42131/20261221/sandi-patty-offers-just-50-fans-an-intimate-back-to-love-album-launch-with-dinner-live-performances-and-personal-memorabilia.htm",
-      "summary": "Sandi Patty Offers Just 50 Fans an Intimate ‘Back to Love’ Album Launch With Dinner, Live Performances and Personal Memorabilia",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-22T04:51:46Z",
-      "first_seen": "2026-12-22T11:54:54Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/31167/sandi-patty.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "144910318eb97b8d",
-      "title": "Micah Parsons Says Losing Football for Nearly a Year Made His Faith Stronger",
-      "link": "https://relevantmagazine.com/culture/sports/micah-parsons-says-losing-football-for-nearly-a-year-made-his-faith-stronger/",
-      "summary": "One year after the injury that took him off the field, Micah Parsons says what he lost in football was temporary. What he gained wasn’t. “One year ago today, the game of football was taken away from me,” the Green Bay Packers star wrote on X last week. “Not…",
-      "outlet": "Relevant",
-      "outlet_url": "",
-      "source_feed": "Relevant",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-22T03:32:20Z",
-      "first_seen": "2026-12-22T03:53:36Z",
-      "image": {
-        "url": "https://relevantmagazine.com/wp-content/uploads/2026/12/micah.jpg",
-        "via": "og:image"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
     }
   ]
 }
