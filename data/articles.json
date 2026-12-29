@@ -1,8 +1,484 @@
 {
-  "generated_at": "2026-12-29T04:00:21Z",
+  "generated_at": "2026-12-29T11:56:17Z",
   "story_count": 600,
-  "with_photo": 450,
+  "with_photo": 444,
   "items": [
+    {
+      "id": "0b7d52d767ba3273",
+      "title": "Black churches once fought anti-literacy laws. The Black Boy Lit Campaign keeps the legacy of learning alive",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOXy1DUm55ZUVXZXJtZGo3ZnU5clJmV1VPRDBCLVcyNFFqTkVKWmNNTEVTdjdUMnZxQmlfbmtQRllqNHlyeXJpOV9aSE5uSmdsYjFFUEFNT1Q3bE5IeWFuWVFTSXVjQTB6TnpXakN3QmViU1lNb05pQ1NhVTdQaGhQRjBtZWY4dTRzU05oMWUwblhBMkdhYzBOSDhOY1AzeXdyMnVHd1pvdnhhWWtCRXgyRTNWckFjQQ?oc=5",
+      "summary": "Black churches once fought anti-literacy laws. The Black Boy Lit Campaign keeps the legacy of learning alive WBEZ Chicago",
+      "outlet": "WBEZ Chicago",
+      "outlet_url": "https://www.wbez.org",
+      "source_feed": "Google News: Black church",
+      "tier": 1,
+      "category": "church",
+      "published": "2026-12-29T11:35:00Z",
+      "first_seen": "2026-12-29T11:56:17Z",
+      "image": null,
+      "breaking": true,
+      "breaking_expires_at": "2026-12-29T23:56:17Z",
+      "image_tried": "2026-12-29T11:56:17Z"
+    },
+    {
+      "id": "93ef5be362257bf6",
+      "title": "Toronto Megachurch Loses Charity Status After Third CRA Audit Flags CA$80,000 in 2021 Birthday Bonuses",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPazhGZzFtRC1PdFJ2bm93ZURSS1UtNkk3cGgzNjE3c2YtRk9CSXlBdnBvQklsRUhSR1ZpbzVLSHdQaWJTZWltazhldnkyeW5LamFSN1A2VEd6cHBKTUtkMHpsV1k2VGV1UVFlMmFqeWRmLXVZbUg2WWgtUGdsX1RLNmd5NDdvb1M0YjFOd1lQSGNoMW1XdjdzdEtPMnBXeEFLUk0wbkpqOU05bzVfTlMyRUtMOFIzQ1NFdGJLQnp5SFh1UElvSm44QjNINA?oc=5",
+      "summary": "Toronto Megachurch Loses Charity Status After Third CRA Audit Flags CA$80,000 in 2021 Birthday Bonuses International Business Times UK",
+      "outlet": "International Business Times UK",
+      "outlet_url": "https://www.ibtimes.co.uk",
+      "source_feed": "Google News: megachurch",
+      "tier": 1,
+      "category": "church",
+      "published": "2026-12-29T11:29:00Z",
+      "first_seen": "2026-12-29T11:56:17Z",
+      "image": null,
+      "breaking": true,
+      "breaking_expires_at": "2026-12-29T23:56:17Z",
+      "image_tried": "2026-12-29T11:56:17Z"
+    },
+    {
+      "id": "43e82e00ab3b3aa2",
+      "title": "Kate Middleton Reportedly Fears King Charles’ ‘Dying Wish’ Could Force Prince William to Reconcile With Harry",
+      "link": "https://www.jubileecast.com/articles/42388/20261229/kate-middleton-reportedly-fears-king-charles-dying-wish-could-force-prince-william-to-reconcile-with-harry.htm",
+      "summary": "Kate Middleton Reportedly Fears King Charles’ ‘Dying Wish’ Could Force Prince William to Reconcile With Harry",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-29T11:06:04Z",
+      "first_seen": "2026-12-29T11:56:17Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/29470/king-charles-iii.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "af7debdc1145665f",
+      "title": "Vatican releases first official photos of Max, the papal household’s dog",
+      "link": "https://www.ewtnnews.com/vatican/vatican-releases-first-official-photos-of-max-the-papal-household-s-dog",
+      "summary": "The six-month-old chow chow arrived as an anonymous gift for Pope Leo XIV, who agreed that members of his household could share in caring for the puppy.",
+      "outlet": "Catholic News Agency",
+      "outlet_url": "",
+      "source_feed": "Catholic News Agency",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T11:02:42Z",
+      "first_seen": "2026-12-29T11:56:17Z",
+      "image": {
+        "url": "https://cdn.ewtn.com/v1/36f12032-6058-4d97-8cc0-fec3e9a374bf?f=auto",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "cffa7091fcb6e705",
+      "title": "Beloved rock and Christian music pioneer dies at 75: ‘Home with Jesus’",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORV95SFBxNzJBQ3NxSDhBeUlETE9RbHQ0YjFTbXRzdnMzcTBhUlJlaVctVF9PVEVJNlo5LUE5NE1fOU5Qc0V6SHBURkJjSXljMXplLW1Tb1Z2NXJOb2dub29jZ3Z3SE5FUFNSSFQ0QXAwNWN1bnFkMURIUjFrQzR3cVlDNlBlVUN4cHN4NTg4bnUxWmFreXpndWZUUzVuLTFkdHZSMmwyME5GdTZwS0MyLW9pcVJiZUE2RTJj0gHPAUFVX3lxTE14UnoxNkxJX1R0clpoTXA1WWxJWkRBVldyQ3pkUmRtN1QyS3dqeWl1OW1zOG1Iaml6Yk8yTFQtWml6THQ0aGZfVGVQb2NyTHZ1NzF2cks2b0MtU1JYS0ExVDQwcnpVb2d6SDRkS19qSURhajlqTE9fRFpBSFVGb2lteUJ1UWY1cVY2NnViSVBoWlAwRGhyNFMxeVh6clhtSHpOLWNGSXNtT0lQTnNrUUZxZm5NZHRlUG5tVUxsZWxxS1FrdnVrTDk5cVlnZEtBOA?oc=5",
+      "summary": "Beloved rock and Christian music pioneer dies at 75: ‘Home with Jesus’ PennLive.com",
+      "outlet": "PennLive.com",
+      "outlet_url": "https://www.pennlive.com",
+      "source_feed": "Google News: Christian music",
+      "tier": 1,
+      "category": "christian-music",
+      "published": "2026-12-29T11:00:00Z",
+      "first_seen": "2026-12-29T11:56:17Z",
+      "image": null,
+      "breaking": true,
+      "breaking_expires_at": "2026-12-29T23:56:17Z",
+      "image_tried": "2026-12-29T11:56:17Z"
+    },
+    {
+      "id": "c752a4cbd7215476",
+      "title": "‘Holy Homes’: New rental service connects Catholics with ‘blessed, beautiful places’ to stay",
+      "link": "https://www.ewtnnews.com/world/us/holy-homes-new-rental-service-connects-catholics-with-blessed-beautiful-places-to-stay",
+      "summary": "The new short-term rental service is meant to cater to everyone but offers Catholics a chance to stay in homes blessed by Catholic clergy.",
+      "outlet": "Catholic News Agency",
+      "outlet_url": "",
+      "source_feed": "Catholic News Agency",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T11:00:00Z",
+      "first_seen": "2026-12-29T11:56:17Z",
+      "image": {
+        "url": "https://cdn.ewtn.com/v1/5acf312b-223b-43cd-8f84-cb129224ea6a?f=auto",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "3e82dae09639cbfc",
+      "title": "Tragedy Hits Gospel Music Industry As Chioma Jesus Mourns Worship Minister, Tope Alabi, Others React",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbVlNT0VKakw0UUZOdjlOVTAwRUI4NV95aDNSNENmWlNBVnk0QWlVaGZGdTllNGpzNWQ4VU9FVWFNYjJnQV9acnZZQ2NrSFlOTVQtS1ZDaHJhcHlUbmxmS2xCd01uYzZoM0IwNEIzLUdiOUVpd3lMMGZOUUNxT3hpOEpDeW5GRE1QYkFybXR0aUhyTWZQY00wbnZiMWdQanVMaDJnX1FERDZIWFZlUVBLX1VwQklnd0hGd19rOEQxZy1SRjlsb3BmeFVCdmZPNWJOY3ZXbXNRd0lvdnZt?oc=5",
+      "summary": "Tragedy Hits Gospel Music Industry As Chioma Jesus Mourns Worship Minister, Tope Alabi, Others React Legit.ng",
+      "outlet": "Legit.ng",
+      "outlet_url": "https://www.legit.ng",
+      "source_feed": "Google News: gospel artist",
+      "tier": 1,
+      "category": "gospel",
+      "published": "2026-12-29T10:26:34Z",
+      "first_seen": "2026-12-29T11:56:17Z",
+      "image": null,
+      "breaking": true,
+      "breaking_expires_at": "2026-12-29T23:56:17Z",
+      "image_tried": "2026-12-29T11:56:17Z"
+    },
+    {
+      "id": "863df874393685a4",
+      "title": "How to Love and Live With a Demon (Part 3) with Daniel Whyte III, Gospel Light House of Prayer International",
+      "link": "https://blackchristiannews.com/how-to-love-and-live-with-a-demon-part-3-with-daniel-whyte-iii-gospel-light-house-of-prayer-international/?utm_source=rss&utm_medium=rss&utm_campaign=how-to-love-and-live-with-a-demon-part-3-with-daniel-whyte-iii-gospel-light-house-of-prayer-international",
+      "summary": "Watch this sermon on Substack: How to Love and Live With a Demon (Part 3) — Daniel Whyte III on The post How to Love and Live With a Demon (Part 3) with Daniel Whyte III, Gospel Light House of Prayer International appeared first on Black Christian News…",
+      "outlet": "Black Christian News Network",
+      "outlet_url": "",
+      "source_feed": "Black Christian News Network",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-29T10:26:06Z",
+      "first_seen": "2026-12-29T11:56:17Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-29T11:56:17Z"
+    },
+    {
+      "id": "1e08deb64857b8be",
+      "title": "The Gospel Light Torch — Tuesday, December 29, 2026: ‘Almost Unbelievable: Moses West Built a Machine That Makes Water Out of Thin Air’ with Daniel Whyte III",
+      "link": "https://blackchristiannews.com/the-gospel-light-torch-tuesday-december-29-2026-almost-unbelievable-moses-west-built-a-machine-that-makes-water-out-of-thin-air-with-daniel-whyte-iii/?utm_source=rss&utm_medium=rss&utm_campaign=the-gospel-light-torch-tuesday-december-29-2026-almost-unbelievable-moses-west-built-a-machine-that-makes-water-out-of-thin-air-with-daniel-whyte-iii",
+      "summary": "THE GOSPEL LIGHT TORCH with Daniel Whyte III · Tuesday, December 29, 2026 Almost Unbelievable: Black Inventor Moses West Built The post The Gospel Light Torch — Tuesday, December 29, 2026: ‘Almost Unbelievable: Moses West Built a Machine That Makes Water Out…",
+      "outlet": "Black Christian News Network",
+      "outlet_url": "",
+      "source_feed": "Black Christian News Network",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-29T10:10:06Z",
+      "first_seen": "2026-12-29T11:56:17Z",
+      "image": {
+        "url": "https://blackchristiannews.com/wp-content/uploads/2026/11/whyte-adult-children.jpg",
+        "via": "content:encoded"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "3a93f693b6e25fbb",
+      "title": "Chevy Chase, 83, Refuses to Cancel Live Roast Despite Heart Scare and Weight Loss",
+      "link": "https://www.jubileecast.com/articles/42387/20261229/chevy-chase-83-refuses-to-cancel-live-roast-despite-heart-scare-and-weight-loss.htm",
+      "summary": "Chevy Chase, 83, Refuses to Cancel Live Roast Despite Heart Scare and Weight Loss",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-29T09:39:37Z",
+      "first_seen": "2026-12-29T11:56:17Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33106/chevy-chase.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "dd31c91cabab1d13",
+      "title": "August Burns Red’s Jake Luhrs Slams Satanism in Metal Music but Says Christians Give Him the Most Hate",
+      "link": "https://www.jubileecast.com/articles/42386/20261229/august-burns-red-s-jake-luhrs-slams-satanism-in-metal-music-but-says-christians-give-him-the-most-hate.htm",
+      "summary": "August Burns Red’s Jake Luhrs Slams Satanism in Metal Music but Says Christians Give Him the Most Hate",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-29T09:33:52Z",
+      "first_seen": "2026-12-29T11:56:17Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33272/jake-luhrs.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "bd30384a543da66f",
+      "title": "Mozambique: More than 30 Christians killed in attack on Manlia community",
+      "link": "https://www.vaticannews.va/en/church/news/2026-12/mozambique-more-than-30-christians-killed-in-attack-on-manlia.html",
+      "summary": "Archbishop António Juliasse denounces the killing of 34 Christians in northern Mozambique, where communities have endured nine years of jihadist violence. Read all",
+      "outlet": "Vatican News",
+      "outlet_url": "",
+      "source_feed": "Vatican News",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T09:14:00Z",
+      "first_seen": "2026-12-29T11:56:17Z",
+      "image": {
+        "url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2026/12/22/23/1797977563365.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "889355a15fc0b249",
+      "title": "Gospel artist Tayo Oyewole brings musicians together at Doncaster concert",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY01ZN2JLWWZyV1VjWkZwUmZQMFhhaWhVenhIQjFKNkQwMVp1eUdQQi1XOGlfUXgtcDNHRXdjS09kM1hZNWFjTFZkVVZ5N1Z2RzVyWkJ4d2RmRTNucDV1RzVFdjZUdy01RV9yYWswNlBrU09CbXM3OEhSV1U4SEpRa0NoOE83Yk4xZV9wb24zbnZNOWpYNHVucnFiVVhJTG5OWE5UUjBLSDRoRjV4Z2ZzSk1IYnd0SU9tcjZyMkI5TGg?oc=5",
+      "summary": "Gospel artist Tayo Oyewole brings musicians together at Doncaster concert Doncaster Free Press",
+      "outlet": "Doncaster Free Press",
+      "outlet_url": "https://www.doncasterfreepress.co.uk",
+      "source_feed": "Google News: gospel artist",
+      "tier": 1,
+      "category": "gospel",
+      "published": "2026-12-29T09:01:00Z",
+      "first_seen": "2026-12-29T11:56:17Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-29T11:56:17Z"
+    },
+    {
+      "id": "bc0d5eaf1cee7927",
+      "title": "Max, a puppy welcomed into the papal household",
+      "link": "https://www.vaticannews.va/en/vatican-city/news/2026-12/max-puppy-welcomed-into-the-papal-household.html",
+      "summary": "An anonymous gift intended for Pope Leo XIV, a six-month-old Chow Chow named Max has been entrusted to the care of the entire papal household. Vatican News clarifies the circumstances of his arrival and publishes authentic photographs of the puppy. Read all",
+      "outlet": "Vatican News",
+      "outlet_url": "",
+      "source_feed": "Vatican News",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T09:01:00Z",
+      "first_seen": "2026-12-29T11:56:17Z",
+      "image": {
+        "url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/28/cane42026-12-28-il-cucciolo-di-chow-chow-di-sei-mesi-affidato-alle-cure-della-famiglia-pon.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "84868acafd56bb82",
+      "title": "LA's first Black Catholic church sees a new mission 100 years later",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBc3FIdXpqQTZNeVNKUG1PN1dHVGhtYlBqcHJTY2ppQ2NDcThHS0ZjMUhtZEYwcnJCdmVqMWNHMi1ORW90YWk5SExUQ2gydDZnLTJEVEM4MExjMjJQd1RRR0FLX0VBUQ?oc=5",
+      "summary": "LA's first Black Catholic church sees a new mission 100 years later Angelus News",
+      "outlet": "Angelus News",
+      "outlet_url": "https://angelusnews.com",
+      "source_feed": "Google News: Black church",
+      "tier": 1,
+      "category": "church",
+      "published": "2026-12-29T08:00:00Z",
+      "first_seen": "2026-12-29T11:56:17Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-29T11:56:17Z"
+    },
+    {
+      "id": "7ae15ca8694cd44c",
+      "title": "Korea’s 4 Faiths Say Heart Matters More Than AI",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMGJsLUgzaEdpVXZBODFodmlOa0k4bl9vUFVuTS1zV1NTQnNnMmdrSGxlRF8xQ2cyUzI5YlRYQTJNQ2dKZTNsaWIzOVlDaFlvNC1YTXc3WjNtcHdUYVVSYmYzNHhRV0lIVnlfYl9CUnJlUGpyaEQ3ZEJHd3Z1R3ktRkdvd2FrcDRYTkM5VmJaLUc0TjJadU83aVZZR01malRkSXROcXdFcXl4SjlO?oc=5",
+      "summary": "Korea’s 4 Faiths Say Heart Matters More Than AI shattered.io",
+      "outlet": "shattered.io",
+      "outlet_url": "https://shattered.io",
+      "source_feed": "Google News: faith and AI",
+      "tier": 1,
+      "category": "tech",
+      "published": "2026-12-29T06:19:17Z",
+      "first_seen": "2026-12-29T11:56:17Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-29T11:56:17Z"
+    },
+    {
+      "id": "2224040ac48961c3",
+      "title": "‘Avengers: Doomsday’ Plunges 68% as Disney Breaks $6 Billion Barrier and Hollywood Celebrates Second-Biggest Christmas Weekend Ever",
+      "link": "https://www.jubileecast.com/articles/42385/20261229/avengers-doomsday-plunges-68-as-disney-breaks-6-billion-barrier-and-hollywood-celebrates-second-biggest-christmas-weekend-ever.htm",
+      "summary": "‘Avengers: Doomsday’ Plunges 68% as Disney Breaks $6 Billion Barrier and Hollywood Celebrates Second-Biggest Christmas Weekend Ever",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-29T06:18:12Z",
+      "first_seen": "2026-12-29T11:56:17Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/31876/avengers-doomsday.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "a9de02c762db4ae4",
+      "title": "Hulvey Leaves Lecrae’s Reach Records for Sony’s Provident Entertainment in Surprise Year-End Announcement",
+      "link": "https://www.jubileecast.com/articles/42384/20261229/hulvey-leaves-lecrae-s-reach-records-for-sony-s-provident-entertainment-in-surprise-year-end-announcement.htm",
+      "summary": "Hulvey Leaves Lecrae’s Reach Records for Sony’s Provident Entertainment in Surprise Year-End Announcement",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-29T06:15:51Z",
+      "first_seen": "2026-12-29T11:56:17Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/28954/hulvey.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "77ff74ddcb961bd9",
+      "title": "Big Audio Dynamite Drummer Greg Roberts Dies Unexpectedly on Christmas Eve at 70 After Reading Fans’ Emotional Farewell Messages",
+      "link": "https://www.jubileecast.com/articles/42383/20261229/big-audio-dynamite-drummer-greg-roberts-dies-unexpectedly-on-christmas-eve-at-70-after-reading-fans-emotional-farewell-messages.htm",
+      "summary": "Big Audio Dynamite Drummer Greg Roberts Dies Unexpectedly on Christmas Eve at 70 After Reading Fans’ Emotional Farewell Messages",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-29T06:05:28Z",
+      "first_seen": "2026-12-29T11:56:17Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33271/greg-roberts.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "fc047f5f48cd0f34",
+      "title": "10 Most Surprising Christian Album Releases of 2026 That Made Billboard’s Top 50",
+      "link": "https://www.jubileecast.com/articles/42382/20261229/10-most-surprising-christian-album-releases-of-2026-that-made-billboard-s-top-50.htm",
+      "summary": "10 Most Surprising Christian Album Releases of 2026 That Made Billboard’s Top 50",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-29T06:00:14Z",
+      "first_seen": "2026-12-29T11:56:17Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/28305/jamie-macdonald.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "6d936ef8140cab62",
+      "title": "Mike Epps Joins Druski in Netflix Megachurch Comedy",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVczU1UTZzTDhlU2ZHaTdHTjRKVlJNLUR2R19JbTZMcGlXQkNQcVZyV2tRRDBDMW5vUnZjM1padmJQZFVhV2hCYXdDZDZvZ3ZvQkotNzlmQ2JNblpQWmZSdWJnWEJaZTJ6RGtoWTlJZmNPSVpfc1Fsa18wdG5EaUk?oc=5",
+      "summary": "Mike Epps Joins Druski in Netflix Megachurch Comedy cwibc.co.id",
+      "outlet": "cwibc.co.id",
+      "outlet_url": "https://cwibc.co.id",
+      "source_feed": "Google News: megachurch",
+      "tier": 1,
+      "category": "church",
+      "published": "2026-12-29T05:59:45Z",
+      "first_seen": "2026-12-29T11:56:17Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-29T11:56:17Z"
+    },
+    {
+      "id": "917e6d86bbe4c473",
+      "title": "Taylor Swift’s Mysterious NFL Disappearance Takes Unexpected Twist as Fans Question Whether She Was There All Along",
+      "link": "https://www.jubileecast.com/articles/42381/20261229/taylor-swift-s-mysterious-nfl-disappearance-takes-unexpected-twist-as-fans-question-whether-she-was-there-all-along.htm",
+      "summary": "Taylor Swift’s Mysterious NFL Disappearance Takes Unexpected Twist as Fans Question Whether She Was There All Along",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-29T05:56:48Z",
+      "first_seen": "2026-12-29T11:56:17Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32838/taylor-swift.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "8d7086a6f583883c",
+      "title": "CeCe Winans’ Son Abruptly Resigns as Lead Pastor, Declares Himself ‘Ineligible for Pastoral Ministry’ Following Personal Failures",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQNlQ3SjFCLTRiT1hDdEtTSEQwcmZkUmVqUkRpVlYtT1REWl8ybklTREJ0dWMzczJBdnlxdGl2TTRmaUJIMDR2UWZmVlJqdGpSYTlHdGpGYjROanBiTzM2RUpRRElVOHl6OWoweEFlc0toakJEclM3Nkd3Qlp4eHVzRjBMa0ZzNnJRRGh3cV9mcy1oQWJDclplMXRQVndEUVE1VUJ2RmpIUlU1TllSVGYzaDdrZ0xMZl94SkhGdnVFLTBkU3JLdnY3VzF1QURISmpYMVNXSDNQYmZ5aThmZmlvZ1hPOHBMTVBMUVVyNTh3Q05IOU1QblVCUXhDcnpKWXlyNkRsZ0NrMzVkMnQ3NVE?oc=5",
+      "summary": "CeCe Winans’ Son Abruptly Resigns as Lead Pastor, Declares Himself ‘Ineligible for Pastoral Ministry’ Following Personal Failures JubileeCast",
+      "outlet": "JubileeCast",
+      "outlet_url": "https://www.jubileecast.com",
+      "source_feed": "Google News: CeCe Winans",
+      "tier": 1,
+      "category": "artist",
+      "published": "2026-12-29T05:50:00Z",
+      "first_seen": "2026-12-29T11:56:17Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33270/alvin-love-iii.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "1c1e4e6314de306c",
+      "title": "Miley Cyrus Reunites With Once-Estranged Father Billy Ray for Christmas as Elizabeth Hurley Shares Surprising Family Photos",
+      "link": "https://www.jubileecast.com/articles/42379/20261229/miley-cyrus-reunites-with-once-estranged-father-billy-ray-for-christmas-as-elizabeth-hurley-shares-surprising-family-photos.htm",
+      "summary": "Miley Cyrus Reunites With Once-Estranged Father Billy Ray for Christmas as Elizabeth Hurley Shares Surprising Family Photos",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-29T05:44:08Z",
+      "first_seen": "2026-12-29T11:56:17Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32279/miley.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "2b99248051f7c35d",
+      "title": "Eric Metaxas: America is ‘living on fumes’ after abandoning biblical roots",
+      "link": "https://www.christianpost.com/video/eric-metaxas-the-us-is-living-on-fumes-after-abandoning-bible.html",
+      "summary": "Bestselling author Eric Metaxas says America has forgotten the biblical ideas and convictions that helped shape the nation, and he believes that loss has serious consequences for the future of freedom.",
+      "outlet": "The Christian Post",
+      "outlet_url": "",
+      "source_feed": "The Christian Post",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T05:20:00Z",
+      "first_seen": "2026-12-29T11:56:17Z",
+      "image": {
+        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/14/271446_w_550_310_899_242.jpg?v=20261229002401",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "aa36a5e136671981",
+      "title": "Trump calls Havana's bluff: Why Cuba's regime is a paper tiger",
+      "link": "https://www.christianpost.com/voices/trump-calls-havanas-bluff-why-cubas-regime-is-a-paper-tiger.html",
+      "summary": "For decades, Cuban students were taught that the whole nation would rise up against an American attack. But the revolution has exhausted the very people it would need to defend it.",
+      "outlet": "The Christian Post",
+      "outlet_url": "",
+      "source_feed": "The Christian Post",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T05:15:00Z",
+      "first_seen": "2026-12-29T11:56:17Z",
+      "image": {
+        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273268_w_550_367_605_554.jpg?v=20261229001638",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
     {
       "id": "bf1e19440fd416c4",
       "title": "Former Vestavia megachurch pastor launches new church in Hoo...",
@@ -19,6 +495,23 @@
       "breaking": true,
       "breaking_expires_at": "2026-12-29T15:52:11Z",
       "image_tried": "2026-12-29T03:52:11Z"
+    },
+    {
+      "id": "fb90ac6745ebe83b",
+      "title": "Mike Epps apologizes to Bishop T.D. Jakes over jokes in Netflix’s “Collect & Praise”",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWjRLUDBDR280T3dtOXhoeUl4NnIzaVdSLTFIOE9JaTZRWEl0LUU3a1pEcGRtLWdhZEpYVlR0Y2Vyb1BwbTVLb002ZG1rbzBzV09VSVc4YUlYcHpsLTF3a3VsalUzR2xZYlJvN1MxSkd4Q2NnQ0hNdHpENkpiVWpJVXRYc0RjTVk?oc=5",
+      "summary": "Mike Epps apologizes to Bishop T.D. Jakes over jokes in Netflix’s “Collect & Praise” TheGrio",
+      "outlet": "TheGrio",
+      "outlet_url": "https://thegrio.com",
+      "source_feed": "Google News: megachurch",
+      "tier": 1,
+      "category": "church",
+      "published": "2026-12-29T02:27:22Z",
+      "first_seen": "2026-12-29T11:56:17Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-29T11:56:17Z"
     },
     {
       "id": "675c82770e6827a4",
@@ -4856,7 +5349,7 @@
       "image": null,
       "breaking": true,
       "breaking_expires_at": "2026-12-26T22:27:04Z",
-      "image_tried": "2026-12-26T10:27:04Z"
+      "image_tried": "2026-12-29T11:56:17Z"
     },
     {
       "id": "c5ab77472ad2ef37",
@@ -4911,7 +5404,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-26T10:27:04Z"
+      "image_tried": "2026-12-29T11:56:17Z"
     },
     {
       "id": "8e7e0832e3f51482",
@@ -5156,7 +5649,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-26T10:27:04Z"
+      "image_tried": "2026-12-29T11:56:17Z"
     },
     {
       "id": "31ccbe23823f116c",
@@ -5249,7 +5742,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-26T10:27:04Z"
+      "image_tried": "2026-12-29T11:56:17Z"
     },
     {
       "id": "c06ddc8a24119938",
@@ -5266,7 +5759,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-26T10:27:04Z"
+      "image_tried": "2026-12-29T11:56:17Z"
     },
     {
       "id": "4e24712f924aafef",
@@ -5302,7 +5795,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-26T10:27:04Z"
+      "image_tried": "2026-12-29T11:56:17Z"
     },
     {
       "id": "2ab423feeca0106f",
@@ -5427,7 +5920,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-26T10:27:04Z"
+      "image_tried": "2026-12-29T11:56:17Z"
     },
     {
       "id": "a6acde5a2d52cbed",
@@ -10593,511 +11086,6 @@
       "first_seen": "2026-12-23T11:45:02Z",
       "image": {
         "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33189/prophet-brian-carn-jr.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "59d1ba5ed0eca286",
-      "title": "‘Where the Lord is, the Nord is’: Keyboard, gadgets set soundtrack for worship",
-      "link": "https://religionnews.com/2026/12/23/where-the-lord-is-the-nord-is-how-the-right-gear-creates-the-soundtrack-for-worship/",
-      "summary": "FORT WAYNE, Ind. (RNS) — From red Nord keyboards and Taylor guitars to drum shields and video cameras, churches rely on retailers like Sweetwater to get the right gear to bring worship to life.",
-      "outlet": "Religion News Service",
-      "outlet_url": "",
-      "source_feed": "Religion News Service",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T08:00:57Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": {
-        "url": "https://media.religionnews.com/uploads/2026/12/webRNS-sweetwater-music-7-20261222-797x640.jpg",
-        "via": "content:encoded"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "8a098471bbe4a419",
-      "title": "Chapter 4: The Matchmaking of the Elite – – Dating.dialog.org — The Silicon Valley Antichrist, Peter Thiel, AI, and the Prophetic Warning They Don’t Want You to Hear, Book 2: The Dialog Conspiracy by Daniel Whyte III",
-      "link": "https://blackchristiannews.com/chapter-4-the-matchmaking-of-the-elite-dating-dialog-org-the-silicon-valley-antichrist-peter-thiel-ai-and-the-prophetic-warning-they-dont-want-you-to-hear-book-2/?utm_source=rss&utm_medium=rss&utm_campaign=chapter-4-the-matchmaking-of-the-elite-dating-dialog-org-the-silicon-valley-antichrist-peter-thiel-ai-and-the-prophetic-warning-they-dont-want-you-to-hear-book-2",
-      "summary": "Daniel Whyte III: The Judas-Jezebel-Laodicean-Evangelical Church is silent because she has been bought by Judas’s 30 million pieces of silver. The post Chapter 4: The Matchmaking of the Elite – – Dating.dialog.org — The Silicon Valley Antichrist, Peter Thiel…",
-      "outlet": "Black Christian News Network",
-      "outlet_url": "",
-      "source_feed": "Black Christian News Network",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T06:48:20Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": {
-        "url": "https://blackchristiannews.com/wp-content/uploads/2026/11/image-10.png",
-        "via": "og:image"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "8b6c134aed812031",
-      "title": "Bellevue’s Christmas musical explores faith in age of AI in front of record crowd",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPN1ltZzdYUjdEd1hZV0Y2T0xSWmdOMkFmREIxdDlUNi1IRjlHQXNXS09ETWQ0RWhGWFlVRE1ETFVLR2t6QzlpU0xReEZFTENCeXY2QnZfX2V1Qm41WkZUZE5hNU1hZjI5dDB1eGNPckJxcDZINW5HNjRPV0xIb3Y1U0FYeUNpUEduTEg0N1BkMVpBT3VsU0t1dFpJQ2tOWWdMUzNkN3lJdWpmcUc1cTk5VlAwb3padkdSTGp6QVk3Uk82MUdsUnZSXw?oc=5",
-      "summary": "Bellevue’s Christmas musical explores faith in age of AI in front of record crowd The Owensboro Times",
-      "outlet": "The Owensboro Times",
-      "outlet_url": "https://www.owensborotimes.com",
-      "source_feed": "Google News: faith and AI",
-      "tier": 1,
-      "category": "tech",
-      "published": "2026-12-23T06:45:00Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-26T13:56:10Z"
-    },
-    {
-      "id": "0514dec6409031ee",
-      "title": "CeCe Winans named Entertainer of the Year by The Tennessean",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQzh1a0QzTFpKM0FyTThFanAtZnQtUHd1ZXlGRTZyUW54NW50ZEVNVjZqOE8tNm5pWGsxOEF5TnNOWmFpc1c3TWgzNWJjYzVaVHVfelpSS0pkWTlVV0NjMWZoTGFSd1h1ZmF1S0p5d21LbVVKRDA2c3JZWFNiWm5SWkpEOFF4MVlWdEZyWlBadi0xZw?oc=5",
-      "summary": "CeCe Winans named Entertainer of the Year by The Tennessean Gospel Music Association",
-      "outlet": "Gospel Music Association",
-      "outlet_url": "https://gospelmusic.org",
-      "source_feed": "Google News: gospel music",
-      "tier": 1,
-      "category": "gospel",
-      "published": "2026-12-23T06:44:41Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-26T13:56:10Z"
-    },
-    {
-      "id": "eeaa0c16d9f52f14",
-      "title": "Russell Brand Reportedly Wants to Start Prison Bible Study as He Faces First Christmas Behind Bars Following Rape Conviction",
-      "link": "https://www.jubileecast.com/articles/42179/20261223/russell-brand-reportedly-wants-to-start-prison-bible-study-as-he-faces-first-christmas-behind-bars-following-rape-conviction.htm",
-      "summary": "Russell Brand Reportedly Wants to Start Prison Bible Study as He Faces First Christmas Behind Bars Following Rape Conviction",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T06:19:56Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32191/russell-brand.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "8291bc6bc7fe75a3",
-      "title": "Monica’s Ex-Husband Shannon Brown Reportedly Makes Death Threat During Livestream as Family Seeks His Whereabouts",
-      "link": "https://www.jubileecast.com/articles/42178/20261223/monica-s-ex-husband-shannon-brown-reportedly-makes-death-threat-during-livestream-as-family-seeks-his-whereabouts.htm",
-      "summary": "Monica’s Ex-Husband Shannon Brown Reportedly Makes Death Threat During Livestream as Family Seeks His Whereabouts",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T06:18:22Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33188/monica.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "85b24b1cf23873be",
-      "title": "Doctors Gave Him a 10% Chance of Survival and Said He Might Never Speak — Now Kaleb Carson Has a No. 1 Gospel Hit",
-      "link": "https://www.jubileecast.com/articles/42177/20261223/doctors-gave-him-a-10-chance-of-survival-and-said-he-might-never-speak-—-now-kaleb-carson-has-a-no-1-gospel-hit.htm",
-      "summary": "Doctors Gave Him a 10% Chance of Survival and Said He Might Never Speak — Now Kaleb Carson Has a No. 1 Gospel Hit",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T06:11:00Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33187/kaleb-carson.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "920e153158622e73",
-      "title": "First Christmas Without Dolly Parton: Where to Watch Her Beloved Holiday Movies and Celebrate Her Legacy of Faith and Love",
-      "link": "https://www.jubileecast.com/articles/42176/20261223/first-christmas-without-dolly-parton-where-to-watch-her-beloved-holiday-movies-and-celebrate-her-legacy-of-faith-and-love.htm",
-      "summary": "First Christmas Without Dolly Parton: Where to Watch Her Beloved Holiday Movies and Celebrate Her Legacy of Faith and Love",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T06:02:22Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32762/dolly-parton.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "ace25378759cd9a5",
-      "title": "Clint Eastwood’s Cause of Death Revealed as Family Shares Details of His Final Moments",
-      "link": "https://www.jubileecast.com/articles/42175/20261223/clint-eastwood-s-cause-of-death-revealed-as-family-shares-details-of-his-final-moments.htm",
-      "summary": "Clint Eastwood’s Cause of Death Revealed as Family Shares Details of His Final Moments",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T06:00:10Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33186/clint-eastwood.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "78affffdfddd620a",
-      "title": "‘I Find That Creepy’: Narnia Director Greta Gerwig’s Remarks About Jesus Christ Resurface Amid Growing Christian Backlash",
-      "link": "https://www.jubileecast.com/articles/42174/20261223/i-find-that-creepy-narnia-director-greta-gerwig-s-remarks-about-jesus-christ-resurface-amid-growing-christian-backlash.htm",
-      "summary": "‘I Find That Creepy’: Narnia Director Greta Gerwig’s Remarks About Jesus Christ Resurface Amid Growing Christian Backlash",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T05:56:13Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33071/narnia-the-magicians-nephew.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "5ef57115d0ef407b",
-      "title": "Miami’s ‘Prayer Girl’ Is Getting Flown to the Fiesta Bowl",
-      "link": "https://relevantmagazine.com/culture/sports/miamis-prayer-girl-is-getting-flown-to-the-fiesta-bowl/",
-      "summary": "The Miami Hurricanes’ College Football Playoff run has a new lucky charm, and she’s going to Arizona on someone else’s dime. Late in Saturday’s first-round game at Hard Rock Stadium, Texas Tech led Miami 20–17 with 1:06 left and the ball. Plenty of Miami fans…",
-      "outlet": "Relevant",
-      "outlet_url": "",
-      "source_feed": "Relevant",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T05:18:15Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": {
-        "url": "https://relevantmagazine.com/wp-content/uploads/2026/12/miamipray.jpg",
-        "via": "og:image"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "48f78f3545cb3834",
-      "title": "No, Sharia is not just like Catholic canon law",
-      "link": "https://www.christianpost.com/voices/no-sharia-is-not-just-like-catholic-canon-law.html",
-      "summary": "Jiu jitsu works against an opponent who lunges. If we sacrifice our liberties to fight Islamism, we do their work for them. If we stand firm, they have nothing to grab.",
-      "outlet": "The Christian Post",
-      "outlet_url": "",
-      "source_feed": "The Christian Post",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T05:03:34Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": {
-        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273213_w_550_371_430_283.jpg?v=20261223000710",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "9c424fece5f503da",
-      "title": "Nigeria's Christians are still dying. Is Washington distracted?",
-      "link": "https://www.christianpost.com/voices/nigerias-christians-are-still-dying-is-washington-distracted.html",
-      "summary": "A year ago, the world seemed to be waking up to the slaughter of Christians in Nigeria. Today the killings continue, but the attention has faded.",
-      "outlet": "The Christian Post",
-      "outlet_url": "",
-      "source_feed": "The Christian Post",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T05:00:43Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": {
-        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273210_w_550_367.jpg?v=20261223000509",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "d447d660b9fe8529",
-      "title": "Ohio megachurch gives away 500 bikes to kids for Christmas: 'God sees them, loves them'",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZzNyUlRzaFlSdWVGdU8tVGxZelhqVmkxbVBvTUJzSGNMUUw5S0xYdG1JRF9aYW1KMVh1WUh5Sm9Qc1hDRWtBOFBIX0hQY1M0UXRnTVpQS0c3d3R2Q2ttcXVUR21menZyZzZiNnRLQmJFUzRqUUMxS3dHdTVFQzk2Ti1PMkpqdUJvcWM1dWgwcEYyUzhFSUNkc0lqZC14QjA?oc=5",
-      "summary": "Ohio megachurch gives away 500 bikes to kids for Christmas: 'God sees them, loves them' Christian Post",
-      "outlet": "Christian Post",
-      "outlet_url": "https://www.christianpost.com",
-      "source_feed": "Google News: megachurch",
-      "tier": 1,
-      "category": "church",
-      "published": "2026-12-23T05:00:34Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": {
-        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273220_w_550_360_508_277.jpg?v=20261222234529",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "2ca401850c6078d8",
-      "title": "Chapter 23: The Great Deletion — CHRIST, THE ANTICHRIST, AND AI, by Daniel Whyte III",
-      "link": "https://blackchristiannews.com/chapter-23-the-great-deletion-christ-the-antichrist-and-ai-by-daniel-whyte-iii/?utm_source=rss&utm_medium=rss&utm_campaign=chapter-23-the-great-deletion-christ-the-antichrist-and-ai-by-daniel-whyte-iii",
-      "summary": "Prophet Daniel Sterling Calls for the “AlGODrithm” Based on the 10 Commandments From the Mount and the Sermon on the The post Chapter 23: The Great Deletion — CHRIST, THE ANTICHRIST, AND AI, by Daniel Whyte III appeared first on Black Christian News Network…",
-      "outlet": "Black Christian News Network",
-      "outlet_url": "",
-      "source_feed": "Black Christian News Network",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T04:59:49Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": {
-        "url": "https://blackchristiannews.com/wp-content/uploads/2026/07/book-cover-christ-th-antichrist-and-ai.webp",
-        "via": "og:image"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "627e3a16206aaa26",
-      "title": "Is Taylor Swift Planning a Surprise Christmas Music Release?",
-      "link": "https://www.jubileecast.com/articles/42173/20261222/is-taylor-swift-planning-a-surprise-christmas-music-release.htm",
-      "summary": "Is Taylor Swift Planning a Surprise Christmas Music Release?",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T03:15:45Z",
-      "first_seen": "2026-12-23T03:56:39Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32902/taylor-swift.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "7d33895b2834065e",
-      "title": "Amy Duggar Calls Bill Gothard ‘Scum of the Earth’ as Jill and Jinger Break Their Silence Following His Death at 92",
-      "link": "https://www.jubileecast.com/articles/42172/20261222/amy-duggar-calls-bill-gothard-scum-of-the-earth-as-jill-and-jinger-break-their-silence-following-his-death-at-92.htm",
-      "summary": "Amy Duggar Calls Bill Gothard ‘Scum of the Earth’ as Jill and Jinger Break Their Silence Following His Death at 92",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T03:11:52Z",
-      "first_seen": "2026-12-23T03:56:39Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/30763/bill-gothard.png",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "3e541100b9a2cc88",
-      "title": "Justin Timberlake Admits ‘I Can’t Handle It All’ but Says He Doesn’t Need Professional Help After DWI Arrest",
-      "link": "https://www.jubileecast.com/articles/42171/20261222/justin-timberlake-admits-i-can-t-handle-it-all-but-says-he-doesn-t-need-professional-help-after-dwi-arrest.htm",
-      "summary": "Justin Timberlake Admits ‘I Can’t Handle It All’ but Says He Doesn’t Need Professional Help After DWI Arrest",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T03:06:53Z",
-      "first_seen": "2026-12-23T03:56:39Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/29248/justin-timberlake.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "9cdcfa3528850d19",
-      "title": "Clint Eastwood’s Death at 96 — What We Know About His Final Days",
-      "link": "https://www.jubileecast.com/articles/42170/20261222/clint-eastwood-s-death-at-96-—-what-we-know-about-his-final-days.htm",
-      "summary": "Clint Eastwood’s Death at 96 — What We Know About His Final Days",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T03:03:53Z",
-      "first_seen": "2026-12-23T03:56:39Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/30340/clint-eastwood.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "97812a762a5f51e8",
-      "title": "BREAKING! Even Tough, “Make My Day” guys have to die. Clint Eastwood Dead.",
-      "link": "https://blackchristiannews.com/even-tough-make-my-day-guys-have-to-die-clint-eastwood-dead/?utm_source=rss&utm_medium=rss&utm_campaign=even-tough-make-my-day-guys-have-to-die-clint-eastwood-dead",
-      "summary": "Clint Eastwood, the tough-guy star of Dirty Harry, has died at 96. Daniel Whyte III asks: if a tough guy like Clint Eastwood has to die, are you ready for your death? The post BREAKING! Even Tough, “Make My Day” guys have to die. Clint Eastwood Dead. appeared…",
-      "outlet": "Black Christian News Network",
-      "outlet_url": "",
-      "source_feed": "Black Christian News Network",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T02:55:18Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": {
-        "url": "https://blackchristiannews.com/wp-content/uploads/2026/12/clint-eastwood-full-face-wide.jpg",
-        "via": "og:image"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "5c1f7397fbde5a7a",
-      "title": "Clint Eastwood Dies at 96, Marking the End of an Era in Hollywood",
-      "link": "https://mycharisma.com/news/clint-eastwood-dies-at-96-marking-the-end-of-an-era-in-hollywood/",
-      "summary": "In an industry where stars come and go and cultural allegiances constantly shift, Clint Eastwood remained a Hollywood fixture for generations. Now, the man who brought some of American cinema’s most memorable characters to life has died at 96. As Fox News…",
-      "outlet": "Charisma News",
-      "outlet_url": "",
-      "source_feed": "Charisma News",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T02:50:56Z",
-      "first_seen": "2026-12-23T03:56:39Z",
-      "image": {
-        "url": "https://mycharisma.com/wp-content/uploads/2026/10/Demon-Slayer-Devotional-428x600.jpg",
-        "via": "content:encoded"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "00c3ebf0770e717a",
-      "title": "Check Your Heart: Erica Campbell Warns Offense Could Be Holding You Back",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSWpqbGZyQWRhaG02dldBcGI1WjdMdXZOVElsSDdiOHhaT0otamFzb2tKS0dCeXoyX0ktUWoyUjVKdExqMzB4ODhMcHlLTHh0UGpBakpCZ0lCdGUtZDBxblVieGo5OEdUbVF3OERFX3lNOGwxNEJneDZEOXRWWlZiUllMWmp2MnlyMEIyV1BLQQ?oc=5",
-      "summary": "Check Your Heart: Erica Campbell Warns Offense Could Be Holding You Back Get Up! Mornings With Erica Campbell",
-      "outlet": "Get Up! Mornings With Erica Campbell",
-      "outlet_url": "https://getuperica.com",
-      "source_feed": "Google News: Erica Campbell",
-      "tier": 1,
-      "category": "artist",
-      "published": "2026-12-23T02:41:10Z",
-      "first_seen": "2026-12-23T03:56:39Z",
-      "image": null,
-      "breaking": true,
-      "breaking_expires_at": "2026-12-23T15:56:39Z",
-      "image_tried": "2026-12-29T04:00:21Z"
-    },
-    {
-      "id": "cc7b0cba31800820",
-      "title": "Clint Eastwood Movies: His Best Acting Roles, Films He Directed and Major Awards",
-      "link": "https://www.jubileecast.com/articles/42169/20261222/clint-eastwood-movies-directed-films-awards.htm",
-      "summary": "Clint Eastwood Movies: His Best Acting Roles, Films He Directed and Major Awards",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T02:38:12Z",
-      "first_seen": "2026-12-23T03:56:39Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33186/clint-eastwood.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "285b77709ae1ee30",
-      "title": "Clint Eastwood Dies at 96: The Hollywood Legend's Films Kept Asking About Redemption",
-      "link": "https://www.jubileecast.com/articles/42168/20261222/clint-eastwood-dies-at-96.htm",
-      "summary": "Clint Eastwood Dies at 96: The Hollywood Legend's Films Kept Asking About Redemption",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T02:25:45Z",
-      "first_seen": "2026-12-23T03:56:39Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/30340/clint-eastwood.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "50bf418787e30ae7",
-      "title": "Deion Sanders Gives His Sons Firm Advice on Online Drama: \"We Don't Do That\"",
-      "link": "https://www.jubileecast.com/articles/42167/20261222/deion-sanders-advice-sons-shilo-online-drama.htm",
-      "summary": "Deion Sanders Gives His Sons Firm Advice on Online Drama: \"We Don't Do That\"",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T02:01:35Z",
-      "first_seen": "2026-12-23T03:56:39Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33185/deion-and-shiloh-sanders.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "3329136ca77550d7",
-      "title": "Celebrate Christmas With Exclusive Specials on Christmas Spirit and The Message",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1BaUYxU2dLLUZiVjRvbWxWX05sRWJYMVR2UzEtMHhxYlM5a2ZEV1lPbW9yZWVmVnlWZFdYYzN2Q0Iwd0FmQUpkLXJfV3hmLTlzWmJXalkwOTlBSUh4eVMzc0o5X1ZqQ3BLNFJ5d2NmYzBUZTVaM3dEbQ?oc=5",
-      "summary": "Celebrate Christmas With Exclusive Specials on Christmas Spirit and The Message SiriusXM",
-      "outlet": "SiriusXM",
-      "outlet_url": "https://www.siriusxm.com",
-      "source_feed": "Google News: Christian music",
-      "tier": 1,
-      "category": "christian-music",
-      "published": "2026-12-23T01:59:39Z",
-      "first_seen": "2026-12-23T04:29:14Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-26T10:27:04Z"
-    },
-    {
-      "id": "1827596b8cd1bcbc",
-      "title": "Justin Timberlake docuseries: 5 biggest revelations, from Britney Spears' abortion to childhood abuse",
-      "link": "https://www.christianpost.com/news/5-major-revelations-from-justin-timberlakes-new-docuseries.html",
-      "summary": "In his new Apple TV docuseries, Justin Timberlake accuses Britney Spears of having \"weaponized\" the abortion she had while they were dating and claims he was sexually abused as a toddler at a church day care, which he believes helped end his parents' marriage.",
-      "outlet": "The Christian Post",
-      "outlet_url": "",
-      "source_feed": "The Christian Post",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T01:15:40Z",
-      "first_seen": "2026-12-23T03:56:39Z",
-      "image": {
-        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273208_w_550_373_614_213.jpg?v=20261222211609",
         "via": "media:content"
       },
       "breaking": false,
