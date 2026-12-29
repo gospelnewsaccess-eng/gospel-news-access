@@ -1,8 +1,775 @@
 {
-  "generated_at": "2026-12-29T13:52:09Z",
+  "generated_at": "2026-12-29T19:36:36Z",
   "story_count": 600,
-  "with_photo": 443,
+  "with_photo": 442,
   "items": [
+    {
+      "id": "e03a877a2c8c9cb1",
+      "title": "7 Ways Worship Music Changed in 2026",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUkhBcG9xd1BPVkVCR05EOWowRzVRbWhnZFE2YUFlWkRJNEdra3dJNWxPSlhYeVg0bWVuMjFPeGxYeWVwaWk0SE1VT3FvV05Ra1ZvM1cxanJubVBVamxaZTY0cWhNb0RsR0tmbU9VRDhOeGFDajlBMXlQMkZvbWp1aDVMUW03aEw3eF9hcUFQbGxjbXlrTk1r?oc=5",
+      "summary": "7 Ways Worship Music Changed in 2026 JubileeCast",
+      "outlet": "JubileeCast",
+      "outlet_url": "https://www.jubileecast.com",
+      "source_feed": "Google News: Christian music",
+      "tier": 1,
+      "category": "christian-music",
+      "published": "2026-12-29T19:30:00Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32115/hillsong-worship.jpeg",
+        "via": "media:content"
+      },
+      "breaking": true,
+      "breaking_expires_at": "2026-12-30T07:36:36Z"
+    },
+    {
+      "id": "a3d983cabe6d247d",
+      "title": "Mark Driscoll’s Trinity Church Invests $57 Million in New Megachurch Campus",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZk40REhBN2hQai12WWdkTVZUR3k1ZnRwb1ZXc2E1T0dORVVOWnZpWWdtUUZZY2xsTXNqaEFTQmE3d01aSDB3UkU3NmxWODBGdm5WeFB5eVZ2Q0lpQ1dqakZUVmhvMkVfMDFHMkNJMFNXTXBkMVhpakxfbjZXMnJMWkRvQ1lOdmlNazNiXzV5VnBpMGhRMEtEVWs5YnFkUnlvdS1DOVpsekZfcVA4aW5PZWtrRU1uZFVKWjlNc1Bpb3pMc0ZLeER5WUd3Q3Zhc3lhNGxQSlZB?oc=5",
+      "summary": "Mark Driscoll’s Trinity Church Invests $57 Million in New Megachurch Campus Beliefnet",
+      "outlet": "Beliefnet",
+      "outlet_url": "https://www.beliefnet.com",
+      "source_feed": "Google News: megachurch",
+      "tier": 1,
+      "category": "church",
+      "published": "2026-12-29T19:26:46Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": null,
+      "breaking": true,
+      "breaking_expires_at": "2026-12-30T07:36:36Z",
+      "image_tried": "2026-12-29T19:36:36Z"
+    },
+    {
+      "id": "265d444ae837f57a",
+      "title": "Christmas Isn’t Over Yet! Why Millions of Christians Will Celebrate Jesus’ Birth on January 7",
+      "link": "https://www.jubileecast.com/articles/42401/20261229/christmas-isn-t-over-yet-why-millions-of-christians-will-celebrate-jesus-birth-on-january-7.htm",
+      "summary": "Christmas Isn’t Over Yet! Why Millions of Christians Will Celebrate Jesus’ Birth on January 7",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-29T19:22:14Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32881/rockefeller-center-christmas-tree-lighting.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "0f4cd04d1d3d4d98",
+      "title": "Cancer-Stricken Ben Sasse Thanks God for ‘Bonus Months’ One Year After Terminal Diagnosis",
+      "link": "https://www.jubileecast.com/articles/42400/20261229/cancer-stricken-ben-sasse-thanks-god-for-bonus-months-one-year-after-terminal-diagnosis.htm",
+      "summary": "Cancer-Stricken Ben Sasse Thanks God for ‘Bonus Months’ One Year After Terminal Diagnosis",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-29T19:15:47Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32920/ben-sasse.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "07d55e9163a4ac0d",
+      "title": "Brian Carn returns to pulpit after prison release, declares ‘God didn't send me to jail’",
+      "link": "https://www.christianpost.com/news/tearful-brian-carn-returns-to-pulpit-after-prison-release.html",
+      "summary": "Humbled and grateful for the simple things in life, such as a shower he once took for granted, self-styled prophet and leader of Kingdom City Church Brian Carn Jr. made an unexpected return to his pulpit Sunday, sparking a wave of ecstatic celebration among…",
+      "outlet": "The Christian Post",
+      "outlet_url": "",
+      "source_feed": "The Christian Post",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T19:15:00Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": {
+        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273271_w_550_335.jpg?v=20261229141535",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "5e8021551906af09",
+      "title": "Kanye West Hit With $438,558 Judgment Over Deleted ‘Hurricane’ Sample",
+      "link": "https://www.jubileecast.com/articles/42399/20261229/kanye-west-hit-with-438-558-judgment-over-deleted-hurricane-sample.htm",
+      "summary": "Kanye West Hit With $438,558 Judgment Over Deleted ‘Hurricane’ Sample",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-29T19:08:16Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/29474/kanye-west.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "899c9ffb1202f44b",
+      "title": "Donny Osmond Reveals His Family Lost $60 Million After Being Taken Advantage Of: “We Lost Everything”",
+      "link": "https://www.jubileecast.com/articles/42398/20261229/donny-osmond-reveals-his-family-lost-60-million-after-being-taken-advantage-of-we-lost-everything.htm",
+      "summary": "Donny Osmond Reveals His Family Lost $60 Million After Being Taken Advantage Of: “We Lost Everything”",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-29T19:05:36Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33228/donny-osmond.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "bb4b93c50b7e129e",
+      "title": "Emilie Kiser Opens Up About Forgiving Husband After Son Trigg's Death: “We Both Lost Our Child”",
+      "link": "https://www.jubileecast.com/articles/42397/20261229/emilie-kiser-forgives-husband-after-son-trigg-death.htm",
+      "summary": "Emilie Kiser Opens Up About Forgiving Husband After Son Trigg's Death: “We Both Lost Our Child”",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-29T19:00:16Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33278/emilie-kiser.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "4a6dae41140d8a1d",
+      "title": "‘Yellowstone’ Actor’s Cause of Death Revealed After Brothers Die Just One Day Apart",
+      "link": "https://www.jubileecast.com/articles/42396/20261229/yellowstone-actor-s-cause-of-death-revealed-after-brothers-die-just-one-day-apart.htm",
+      "summary": "‘Yellowstone’ Actor’s Cause of Death Revealed After Brothers Die Just One Day Apart",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-29T18:57:17Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33254/boots-southerland.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "faa90b55435ffb6b",
+      "title": "Taylor Swift’s Mysterious NFL Absence Takes Unexpected Turn as Fans Reveal Surprise Gifts",
+      "link": "https://www.jubileecast.com/articles/42395/20261229/taylor-swift-s-mysterious-nfl-absence-takes-unexpected-turn-as-fans-reveal-surprise-gifts.htm",
+      "summary": "Taylor Swift’s Mysterious NFL Absence Takes Unexpected Turn as Fans Reveal Surprise Gifts",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-29T18:55:18Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/31530/taylor-swift.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "b6c50ebccbd1d273",
+      "title": "Rachael Ray Gets Emotional Reflecting on Family and the Inspiration Behind Her Cooking Career",
+      "link": "https://www.jubileecast.com/articles/42394/20261229/rachael-ray-emotional-christmas-message-family-cooking-inspiration.htm",
+      "summary": "Rachael Ray Gets Emotional Reflecting on Family and the Inspiration Behind Her Cooking Career",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-29T18:53:30Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33277/rachael-ray.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "58adb6c995ac01dc",
+      "title": "Strikes on Cuba highlight challenges of Vatican diplomacy in the Trump era",
+      "link": "https://religionnews.com/2026/12/29/cuba-strikes-highlight-challenges-of-vatican-diplomacy-in-the-trump-era/",
+      "summary": "(RNS) — Since the Obama administration, the Vatican has played a key role in the US-Cuba relationship.",
+      "outlet": "Religion News Service",
+      "outlet_url": "",
+      "source_feed": "Religion News Service",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T18:23:40Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": {
+        "url": "https://media.religionnews.com/uploads/2026/12/religion-hub-AP-4291140-94OJsS-807x538.jpg",
+        "via": "content:encoded"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "2fbbabe691d1d50a",
+      "title": "Man Charged with Hate Crimes After Allegedly Targeting Historic NYC Church’s Nativity Scene on Christmas",
+      "link": "https://mycharisma.com/news/man-charged-with-hate-crimes-after-allegedly-targeting-historic-nyc-churchs-nativity-scene-on-christmas/",
+      "summary": "A real-life Grinch reportedly stole a ceramic baby Jesus statue from a Manhattan church’s Nativity scene on Christmas morning, of all days, and then proceeded to smash it outside the church. The theft and vandalism occurred around 2 a.m. Christmas morning at…",
+      "outlet": "Charisma News",
+      "outlet_url": "",
+      "source_feed": "Charisma News",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T18:16:28Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": {
+        "url": "https://mycharisma.com/wp-content/uploads/2026/10/Demon-Slayer-Devotional-428x600.jpg",
+        "via": "content:encoded"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "ff56f9c3bea0732a",
+      "title": "Churches say Maryland law could force them to hire nonbelievers",
+      "link": "https://www.christianpost.com/news/churches-say-maryland-law-could-force-them-to-hire-nonbelievers.html",
+      "summary": "Two Maryland churches are suing the state over employment nondiscrimination laws, expressing concern that they will force them to hire people who do not share their religious beliefs.",
+      "outlet": "The Christian Post",
+      "outlet_url": "",
+      "source_feed": "The Christian Post",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T18:09:00Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": {
+        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273272_w_550_413.jpg?v=20261229130948",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "2fdb86064cdf2e30",
+      "title": "Lawmakers urge Supreme Court to take up Maine religious liberty dispute involving Catholic school",
+      "link": "https://www.ewtnnews.com/world/us/lawmakers-urge-supreme-court-to-take-up-maine-religious-liberty-dispute-involving-catholic",
+      "summary": "Sen. Ted Cruz and Rep. Tim Walberg urged the court to strike down what it said were Maine’s attempts to “cut off the flow of public funds to religious education.”",
+      "outlet": "Catholic News Agency",
+      "outlet_url": "",
+      "source_feed": "Catholic News Agency",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T17:39:00Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": {
+        "url": "https://cdn.ewtn.com/v1/ewtn-news/en/GettyImages-2302972914_zx0o0f?f=auto",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "3bc215fc8383eaa0",
+      "title": "10 Stunning Biblical Archaeology Discoveries of 2026 That Brought Scripture to Life",
+      "link": "https://mycharisma.com/news/10-stunning-biblical-archaeology-discoveries-of-2026-that-brought-scripture-to-life/",
+      "summary": "From the recovery of 42 lost pages of the apostle Paul’s letters to disturbing evidence of human sacrifice in ancient Egypt, 2026 has been a remarkable year for biblical archaeology. Thousands of years after the rise and fall of some of the most powerful…",
+      "outlet": "Charisma News",
+      "outlet_url": "",
+      "source_feed": "Charisma News",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T17:32:39Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": {
+        "url": "https://mycharisma.com/wp-content/uploads/2026/06/Screenshot-2026-06-09-120634.png",
+        "via": "content:encoded"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "a27c33f5a1865c56",
+      "title": "BREAKING! While Ashley Travis Was Braiding Her 5-Year-Old Daughter’s Hair, She Was Allegedly Killed Along with Her Son, 10, by Boyfriend Antwan Edwards, Over Texts on His Phone",
+      "link": "https://blackchristiannews.com/breaking-while-ashley-travis-was-braiding-her-5-year-old-daughters-hair-she-was-allegedly-killed-along-with-her-son-10-by-boyfriend-antwan-edwards-over-texts-on-his-phone/?utm_source=rss&utm_medium=rss&utm_campaign=breaking-while-ashley-travis-was-braiding-her-5-year-old-daughters-hair-she-was-allegedly-killed-along-with-her-son-10-by-boyfriend-antwan-edwards-over-texts-on-his-phone",
+      "summary": "Ashley Travis, 38, was braiding her 5-year-old daughter's hair in their Pensacola home when, authorities say, her boyfriend Antwan Edwards shot and killed her and her 10-year-old son, Kai, after an argument over texts on his phone. Edwards is charged with two…",
+      "outlet": "Black Christian News Network",
+      "outlet_url": "",
+      "source_feed": "Black Christian News Network",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-29T17:20:45Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": {
+        "url": "https://blackchristiannews.com/wp-content/uploads/2026/12/edwards-mugshot.jpg",
+        "via": "og:image"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "da23765f906ce107",
+      "title": "How a family tragedy led a Jerusalem Christian to rethink Israel",
+      "link": "https://www.christianpost.com/news/how-a-family-tragedy-led-a-jerusalem-christian-to-rethink-israel.html",
+      "summary": "Elias Zarina grew up being taught to fear Israelis. Today, the Arabic-speaking Christian from Jerusalem's Old City helps others like him become part of Israeli society, a path he says began with his cousin's kidnapping and a friend's betrayal.",
+      "outlet": "The Christian Post",
+      "outlet_url": "",
+      "source_feed": "The Christian Post",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T17:07:26Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": {
+        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/28/272837_w_550_367.jpg?v=20261229120845",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "449a7c2ed3fb9997",
+      "title": "In dissent over religious liberty ruling, federal judge writes Christian email for USDA secretary",
+      "link": "https://www.ewtnnews.com/world/us/in-dissent-over-religious-liberty-ruling-federal-judge-writes-christian-email-for-usda-secretary",
+      "summary": "Judge Lawrence VanDyke said U.S. Secretary of Agriculture Brooke Rollins was “unconstitutionally muzzled” by a lower court ruling.",
+      "outlet": "Catholic News Agency",
+      "outlet_url": "",
+      "source_feed": "Catholic News Agency",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T16:59:00Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": {
+        "url": "https://cdn.ewtn.com/v1/images/brooke.r?f=auto",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "fab1dc0c3a9a62ef",
+      "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says",
+      "link": "https://religionnews.com/2026/12/29/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-gazas-health-ministry-says/",
+      "summary": "DEIR AL-BALAH, Gaza Strip (AP) — A ceasefire took effect in October 2025, and 1,850 Palestinians have been killed in Gaza since then, according to the health ministry.",
+      "outlet": "Religion News Service",
+      "outlet_url": "",
+      "source_feed": "Religion News Service",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T16:55:11Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-29T19:36:36Z"
+    },
+    {
+      "id": "1b7f74d071fdd786",
+      "title": "Fourth State Declares Emergency as AI-Powered Cyberattacks Sweep Across America",
+      "link": "https://mycharisma.com/news/fourth-state-declares-emergency-as-ai-powered-cyberattacks-sweep-across-america/",
+      "summary": "At 2 a.m. on Christmas morning, while millions of Americans were asleep in their beds, the state of Wyoming came under attack. There were no missiles flying overhead, enemy troops crossing the border or bombs being dropped on American soil. Yet the attack…",
+      "outlet": "Charisma News",
+      "outlet_url": "",
+      "source_feed": "Charisma News",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T16:48:19Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": {
+        "url": "https://mycharisma.com/wp-content/uploads/2026/09/Screenshot-2026-09-11-104613.png",
+        "via": "content:encoded"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "5ad11420a997fdbe",
+      "title": "Comboni Missionaries shelter over 600 people amid deadly attacks on Christians in Mozambique",
+      "link": "https://www.ewtnnews.com/world/africa/comboni-missionaries-shelter-over-600-people-amid-deadly-attacks-on-christians-in-mozambique",
+      "summary": "Hundreds of people, mainly women and children, have sought refuge in a chapel and school to escape ongoing extremist violence in the country’s northern region.",
+      "outlet": "Catholic News Agency",
+      "outlet_url": "",
+      "source_feed": "Catholic News Agency",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T16:19:00Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": {
+        "url": "https://cdn.ewtn.com/v1/b035e802-0a9f-4fef-9b6c-f21171ad1cbb?f=auto",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "e021809c3b7e2fb7",
+      "title": "Good Samaritans More Than Replace Nearly 1,000 Toys Stolen From Texas Church for Christmas",
+      "link": "https://mycharisma.com/news/good-samaritans-more-than-replace-nearly-1000-toys-stolen-from-texas-church-for-christmas/",
+      "summary": "An act of holiday mischief turned into a Christmas blessing for many children in the Dallas area. After thieves stole nearly 1,000 toys from a Dallas church’s holiday toy drive last week, a host of kind strangers stepped in and more than replaced what had…",
+      "outlet": "Charisma News",
+      "outlet_url": "",
+      "source_feed": "Charisma News",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T16:09:36Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": {
+        "url": "https://mycharisma.com/wp-content/uploads/2025/12/Abbys-Book-1-400x600.jpg",
+        "via": "content:encoded"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "f878223283deba2b",
+      "title": "Vatican confirms chow chow puppy is part of Pope Leo’s household",
+      "link": "https://religionnews.com/2026/12/29/vatican-confirms-chow-chow-puppy-is-part-of-pope-leos-household/",
+      "summary": "ROME (AP) — Vatican News, the Holy See's official news site, on Tuesday confirmed the puppy was given to Leo as a gift before his November trip to South America by a donor who asked to remain anonymous.",
+      "outlet": "Religion News Service",
+      "outlet_url": "",
+      "source_feed": "Religion News Service",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T15:54:52Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-29T19:36:36Z"
+    },
+    {
+      "id": "389576955b12446d",
+      "title": "From Catholicism to Evangelical churches: How Latin America's religious map is changing",
+      "link": "https://www.christianpost.com/news/how-latin-americas-religious-map-is-changing.html",
+      "summary": "More than one in four Evangelicals of reproductive age in Brazil are former Catholics, according to a national survey released Dec. 18 by the Brazilian Institute of Geography and Statistics (IBGE).",
+      "outlet": "The Christian Post",
+      "outlet_url": "",
+      "source_feed": "The Christian Post",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T15:54:00Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": {
+        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273270_w_550_303.jpg?v=20261229105418",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "cba5a834c824b573",
+      "title": "Rainbow Spotted Near Altar After Devastating Church Fire, Congregation Responds to Theft With Forgiveness",
+      "link": "https://mycharisma.com/news/rainbow-spotted-near-altar-after-devastating-church-fire-congregation-responds-to-theft-with-forgiveness/",
+      "summary": "Amid the charred remains of a North Carolina church destroyed the day after Christmas, someone spotted a rainbow in a window near the altar. The name of the church? Covenant Presbyterian Church. During a virtual worship service Sunday, the Rev. Patrice Nelson…",
+      "outlet": "Charisma News",
+      "outlet_url": "",
+      "source_feed": "Charisma News",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T15:42:56Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": {
+        "url": "https://mycharisma.com/wp-content/uploads/2025/12/Abbys-Book-1-400x600.jpg",
+        "via": "content:encoded"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "58aa9fd793f4fbff",
+      "title": "Gunmen kill at least 8 in Christmas Day attack on Mozambique market, police say",
+      "link": "https://religionnews.com/2026/12/29/gunmen-kill-at-least-8-in-christmas-day-attack-on-mozambique-market-police-say/",
+      "summary": "MAPUTO, Mozambique (AP) — In the latest attack, an armed group arrived at the Namacande market in Cabo Delgado’s Muidumbe district and began firing indiscriminately on Friday, local media reported.",
+      "outlet": "Religion News Service",
+      "outlet_url": "",
+      "source_feed": "Religion News Service",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T15:42:01Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-29T19:36:36Z"
+    },
+    {
+      "id": "41005be343a319ae",
+      "title": "At least 118 Catholic churches deconsecrated in Germany in 2 years",
+      "link": "https://www.ewtnnews.com/world/europe/at-least-118-catholic-churches-deconsecrated-in-germany-in-2-years",
+      "summary": "Since the start of the 20th century, worship has ended in 674 Catholic churches in Germany. The bishops say not all deconsecrations are announced in diocesan gazettes.",
+      "outlet": "Catholic News Agency",
+      "outlet_url": "",
+      "source_feed": "Catholic News Agency",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T15:39:00Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": {
+        "url": "https://cdn.ewtn.com/v1/a018aba4-2cb3-4efa-b203-587589a1ce12?f=auto",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "af7adcb44d25a9f7",
+      "title": "Disarming technology to build peace",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNFJUYlVubFMtZmRzY0dsZENqMm9TNEhzaTlDVlNlVFlSM0FaRExQcVZUeGRQT0RnM3BxaU1YbEZLN2lENUFaamh0OEJoYncwbGNRSEVjcEpXdC1XM0ZqMlA0c0sxRHZmcVQzcEtGd0VURUw0bVBqQUhlQmJmSzFxZ1ZrU2dOLVVXcFE?oc=5",
+      "summary": "Disarming technology to build peace Istituto Figlie di Maria Ausiliatrice",
+      "outlet": "Istituto Figlie di Maria Ausiliatrice",
+      "outlet_url": "https://www.cgfmanet.org",
+      "source_feed": "Google News: church technology",
+      "tier": 1,
+      "category": "tech",
+      "published": "2026-12-29T15:32:24Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-29T19:36:36Z"
+    },
+    {
+      "id": "0467ee54cdfb1998",
+      "title": "Cuba and the United States: The Holy See’s commitment to dialogue",
+      "link": "https://www.vaticannews.va/en/vatican-city/news/2026-12/cuba-and-united-states-holy-see-commitment-to-dialogue.html",
+      "summary": "Just over ten years after the milestones that marked the normalisation of relations between Cuba and the United States, renewed tensions between the two countries are raising concerns about the island’s future. Nevertheless, the Holy See and the local Church…",
+      "outlet": "Vatican News",
+      "outlet_url": "",
+      "source_feed": "Vatican News",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T15:06:00Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": {
+        "url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2022/12/04/00178_CUBA1998.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "4975519e274275b2",
+      "title": "Spanish Cardinal Julián Herranz, longtime Vatican jurist, dies at 96",
+      "link": "https://www.ewtnnews.com/vatican/spanish-cardinal-julian-herranz-longtime-vatican-jurist-dies-at-96",
+      "summary": "The Spanish prelate, a member of Opus Dei and close collaborator of St. Josemaría Escrivá, served the Holy See for 66 years under seven popes.",
+      "outlet": "Catholic News Agency",
+      "outlet_url": "",
+      "source_feed": "Catholic News Agency",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T14:59:00Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": {
+        "url": "https://cdn.ewtn.com/v1/6aa56e3f-34e4-45c8-8688-85d97907b694?f=auto",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "1e27704a778bc334",
+      "title": "Former NFL Star Steve Gleason Turns ALS Journey Into Music With New Album 'REBIRTH'",
+      "link": "https://www.jubileecast.com/articles/42393/20261229/steve-gleason-rebirth-album-als-music-journey.htm",
+      "summary": "Former NFL Star Steve Gleason Turns ALS Journey Into Music With New Album 'REBIRTH'",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-29T14:58:44Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33276/steve-gleason.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "c37eb0a4238713f8",
+      "title": "Uganda pastor hospitalized after attack for constructing church building",
+      "link": "https://www.christianpost.com/news/uganda-pastor-hospitalized-after-attack.html",
+      "summary": "The Muslim brother of a pastor in eastern Uganda led three men to attack the convert from Islam for trying to construct a church building on family land, sources said.",
+      "outlet": "The Christian Post",
+      "outlet_url": "",
+      "source_feed": "The Christian Post",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T14:50:00Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": {
+        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273269_w_550_387_466_351.jpg?v=20261229095102",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "c88ad13e82f19abb",
+      "title": "Francesca Eastwood Shares Last Photo of Clint Eastwood in Emotional Tribute: 'We Never Said Goodbye'",
+      "link": "https://www.jubileecast.com/articles/42392/20261229/francesca-eastwood-shares-last-photo-clint-eastwood-emotional-tribute.htm",
+      "summary": "Francesca Eastwood Shares Last Photo of Clint Eastwood in Emotional Tribute: 'We Never Said Goodbye'",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-29T14:49:52Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33275/fransesca-and-clint-eastwood.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "3d9599b19965c17b",
+      "title": "Nancy Guthrie Update: Tommaso Cioni Recalls Pizza, Mahjong and a Final Goodbye",
+      "link": "https://www.jubileecast.com/articles/42391/20261229/has-nancy-guthrie-been-found-annie-guthrie-tommaso-cioni-interview.htm",
+      "summary": "Nancy Guthrie Update: Tommaso Cioni Recalls Pizza, Mahjong and a Final Goodbye",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-29T14:41:49Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33274/nancy-guthrie-annie-and-tommaso-cioni.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "969d752c10bda790",
+      "title": "Jay-Z's Super Bowl Halftime Show Is Hiring Performers, and No Dance Skills Are Needed",
+      "link": "https://www.jubileecast.com/articles/42390/20261229/jay-z-super-bowl-halftime-performer-requirements-2027.htm",
+      "summary": "Jay-Z's Super Bowl Halftime Show Is Hiring Performers, and No Dance Skills Are Needed",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-29T14:25:46Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32369/jay-z.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "4d9a700bf8eab10c",
+      "title": "Christian leaders react to US strike on Cuba: 'No more bloodshed'",
+      "link": "https://www.christianpost.com/news/christian-leaders-react-to-us-strike-on-cuba-no-more-bloodshed.html",
+      "summary": "The U.S. airstrike against targets in Havana, Cuba, prompted reactions from Christian leaders across denominations, including Franklin Graham and Douglas Wilson, Secretary of War Pete Hegseth's pastor.",
+      "outlet": "The Christian Post",
+      "outlet_url": "",
+      "source_feed": "The Christian Post",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T14:20:00Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": {
+        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273266_w_550_381_659_360.jpg?v=20261229092207",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "ddf31802bd8832ec",
+      "title": "Indonesian Catholics: Christmas Mass is no place for political speeches",
+      "link": "https://www.ewtnnews.com/world/asia-pacific/indonesian-catholics-christmas-mass-is-no-place-for-political-speeches",
+      "summary": "Catholics in Indonesia criticized officials who gave political speeches during Christmas Eve Mass and camera crews who climbed into a Surabaya sanctuary.",
+      "outlet": "Catholic News Agency",
+      "outlet_url": "",
+      "source_feed": "Catholic News Agency",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T14:19:19Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": {
+        "url": "https://cdn.ewtn.com/v1/images/screenshot-2024-09-03-at-5.43.10-pm?f=auto",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "aee031b3f937359d",
+      "title": "Emily Deschanel and James Roday Rodriguez Star in New Film 'Thoughts and Prayers' Inspired by Pacific Palisades Fires",
+      "link": "https://www.jubileecast.com/articles/42389/20261229/emily-deschanel-james-roday-rodriguez-thoughts-and-prayers-film.htm",
+      "summary": "Emily Deschanel and James Roday Rodriguez Star in New Film 'Thoughts and Prayers' Inspired by Pacific Palisades Fires",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-29T14:18:03Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33273/emily-deschanel-and-james-roday-rodriguez.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "aac7db90b61249ff",
+      "title": "Houston’s own Yolanda Adams helps Texas Southern celebrate 100 years",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVWXVKLUhxeXkzZ0RBSE02aFVnMTRBVDlBdXVFUXhlZlQtMFhsQ3RQX1FmX0dmQXFZWHVoYjV2VFIzdng0bU9KVGMwNG93T2RTTUZtdWZEUnNFbFM5TDdjSThSeEd3SG5IcHI1Rmh30gFzQVVfeXFMT3NoWWpZT3V5di0zUTlhM3hGakVmclFsVHFqbHdRakEta3pOOTNyUjNUbDhiaGZueENzZWprVnRjQ2UtQnVWRTBJSERLbkNvcThTT256dDlKZ1lfWU9fVlBFSGhQeUZPQnpMWjMzbHMwZk5zWQ?oc=5",
+      "summary": "Houston’s own Yolanda Adams helps Texas Southern celebrate 100 years CW39 Houston",
+      "outlet": "CW39 Houston",
+      "outlet_url": "https://cw39.com",
+      "source_feed": "Google News: Yolanda Adams",
+      "tier": 1,
+      "category": "artist",
+      "published": "2026-12-29T14:01:28Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-29T19:36:36Z"
+    },
+    {
+      "id": "bbd01d27afe50834",
+      "title": "Islamic Militants Storm Church Service, Kidnap and Behead 34 Christians",
+      "link": "https://mycharisma.com/news/islamic-militants-storm-church-service-kidnap-and-behead-34-christians/",
+      "summary": "It was “bloody Sunday” in Southeast Africa that was met with almost uniform silence in the West. Five days before Christmas, Islamic militants stormed a Catholic service in a province of Mozambique, killing two victims before the eyes of the congregation and…",
+      "outlet": "Charisma News",
+      "outlet_url": "",
+      "source_feed": "Charisma News",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T13:55:42Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": {
+        "url": "https://mycharisma.com/wp-content/uploads/2026/04/Pagani-Discerning-the-Demonic-400x600.jpg",
+        "via": "content:encoded"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
     {
       "id": "dd60352d0723b8d8",
       "title": "Alvin Love III, the son of Alvin Love II and Cece Winans, resigns from Nashville Life Church for ‘personal failures’",
@@ -37,6 +804,25 @@
       "image": {
         "url": "https://mycharisma.com/wp-content/uploads/2026/10/Demon-Slayer-Devotional-428x600.jpg",
         "via": "content:encoded"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "cb69b84b77afa166",
+      "title": "Archbishop in Mozambique: 'Our only weapon is prayer'",
+      "link": "https://www.vaticannews.va/en/church/news/2026-12/archbishop-in-mozambique-speaks-of-christian-persecution.html",
+      "summary": "In the north of the country, jihadist violence is spreading, continuing to displace populations and undermine Christian communities. Following the attack in Nipepe, Archbishop Inácio Saúre, Metropolitan Archbishop of Nampula, denounces what he describes as…",
+      "outlet": "Vatican News",
+      "outlet_url": "",
+      "source_feed": "Vatican News",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T13:07:00Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": {
+        "url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2024/02/28/08/1709104663917.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+        "via": "media:content"
       },
       "breaking": false,
       "breaking_expires_at": null
@@ -332,6 +1118,23 @@
       },
       "breaking": false,
       "breaking_expires_at": null
+    },
+    {
+      "id": "f4fd561dfb9c8113",
+      "title": "Faith, family and forever: Erica and Warryn Campbell renew their vows for their 25th anniversary",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOVmI2Z2pPbG4zNERCbGtDaVRhUDV6N3NIZ0t3MGp3cW8zVDY3ZFFFTGhlY2FGdm9uV2ppaFd1V0ZRb2NrXzlPbFlDd2VjVlp0N0g4NlB4bHFSalBUWi1pNldGNExwdlowVUpHWjhuWXh4OHEyVnRwVGRoa01kbVdHbEJmSmRvT25PQUVBelFKd25qd1VFWERxdmxZZWh2NWtaUU5WekFZRk1Cd3NRYVByakwtQzJJUkVWODliSzdPUGVwVWQ5TjhFLVdkUFlSZDRxMEIzT0g5bHVpQkNPMXlpWXA4bXpGWVBZNjlWdXpxbmFxZlNlVUE?oc=5",
+      "summary": "Faith, family and forever: Erica and Warryn Campbell renew their vows for their 25th anniversary dailynews.co.za",
+      "outlet": "dailynews.co.za",
+      "outlet_url": "https://dailynews.co.za",
+      "source_feed": "Google News: Erica Campbell",
+      "tier": 1,
+      "category": "artist",
+      "published": "2026-12-29T08:42:25Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-29T19:36:36Z"
     },
     {
       "id": "84868acafd56bb82",
@@ -2405,6 +3208,23 @@
       },
       "breaking": false,
       "breaking_expires_at": null
+    },
+    {
+      "id": "aba9996e82342c7b",
+      "title": "COMMENTARY: First Lady of Writing — Camille Tucker Talks Clark Sisters Biopic",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNHM2ajFZUkhZenRHR1ZDVTRFZnM5VTZ3RFVHMmhHeWMwMDgwUjFZY2hPRC1oRGdtRS1tbWhYLWEwWHJLSWNVMWFiZmxERnR0ckVDRWYwdDA3bHhhYmxHUnRsTEhjVnJCVU1jd3ozY0JucDIxMVRKYk1aLXFfenZ4YVBHd0lQNTkxemZrVWlZcHpjQ0l6djM5d0R1dDdtQThwV2k4?oc=5",
+      "summary": "COMMENTARY: First Lady of Writing — Camille Tucker Talks Clark Sisters Biopic BlackPressUSA",
+      "outlet": "BlackPressUSA",
+      "outlet_url": "https://blackpressusa.com",
+      "source_feed": "Google News: The Clark Sisters",
+      "tier": 1,
+      "category": "artist",
+      "published": "2026-12-28T09:30:28Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-29T19:36:36Z"
     },
     {
       "id": "0edcecefb880f127",
@@ -4897,7 +5717,7 @@
       "image": null,
       "breaking": true,
       "breaking_expires_at": "2026-12-27T04:34:39Z",
-      "image_tried": "2026-12-26T16:34:39Z"
+      "image_tried": "2026-12-29T19:36:36Z"
     },
     {
       "id": "e93869c71cf4b269",
@@ -5351,7 +6171,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-26T16:34:39Z"
+      "image_tried": "2026-12-29T19:36:36Z"
     },
     {
       "id": "26e48b993af6931f",
@@ -5368,7 +6188,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-26T13:56:10Z"
+      "image_tried": "2026-12-29T19:36:36Z"
     },
     {
       "id": "86e288c28e7ed5a5",
@@ -6406,7 +7226,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-26T13:56:10Z"
+      "image_tried": "2026-12-29T19:36:36Z"
     },
     {
       "id": "bc021855b9e0ee03",
@@ -6809,6 +7629,23 @@
       "breaking": false,
       "breaking_expires_at": null,
       "image_tried": "2026-12-26T19:56:35Z"
+    },
+    {
+      "id": "f8c540b31793ab53",
+      "title": "King Charles warns AI must not eclipse humanity in Christmas message",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5",
+      "summary": "King Charles warns AI must not eclipse humanity in Christmas message Reuters",
+      "outlet": "Reuters",
+      "outlet_url": "https://www.reuters.com",
+      "source_feed": "Google News: church technology",
+      "tier": 1,
+      "category": "tech",
+      "published": "2026-12-25T10:12:00Z",
+      "first_seen": "2026-12-29T19:36:36Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-29T19:36:36Z"
     },
     {
       "id": "055bcfead9c6940a",
@@ -10245,845 +11082,6 @@
       "first_seen": "2026-12-23T20:02:46Z",
       "image": {
         "url": "https://blackchristiannews.com/wp-content/uploads/2026/12/image-3498b226.png",
-        "via": "og:image"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "234ad32696294801",
-      "title": "Alexa PenaVega reflects on Heaven, grief and God's goodness after losing daughter",
-      "link": "https://www.christianpost.com/news/alexa-penavega-reflects-on-heaven-grief-and-gods-goodness.html",
-      "summary": "\"Spy Kids\" actress Alexa PenaVega shares how her faith has reshaped her understanding of success and generosity following the loss of her daughter, and how she's teaching her children to embrace gratitude and serve others this Christmas.",
-      "outlet": "The Christian Post",
-      "outlet_url": "",
-      "source_feed": "The Christian Post",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T15:43:00Z",
-      "first_seen": "2026-12-23T18:33:46Z",
-      "image": {
-        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273147_w_550_521_400_293.jpg?v=20261223104413",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "18ef16a6401940e9",
-      "title": "‘Do you recognize me?’: Clint Eastwood once met the pope, who may not have known who he was",
-      "link": "https://www.ewtnnews.com/world/us/do-you-recognize-me-clint-eastwood-once-met-the-pope-who-may-not-have-known-who-he-was",
-      "summary": "The legendary actor died at his home in Monterey this week at 96 after decades in the film industry.",
-      "outlet": "Catholic News Agency",
-      "outlet_url": "",
-      "source_feed": "Catholic News Agency",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T15:43:00Z",
-      "first_seen": "2026-12-23T18:33:46Z",
-      "image": {
-        "url": "https://cdn.ewtn.com/v1/c6953e62-7995-49f6-9a15-2d1668a3ea27?f=auto",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "bcd0b2112d3e7970",
-      "title": "‘I Became in Love With Christ’: Rock Music Legend Alice Cooper Recounts His Path From Addiction",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTUw5QkxlSzd3OXhRckVaZ01XWDVzWGZTQkM1UnlkWTE0SnQ4LXpaVWExZ2dJRjM4VGRzelcyZVBWU1Nla3NtUUd6SXpQX1ljRHV1dE15Y1VmZjlsS1RwenB6SlNOMFNLSGhYc2xqU1NmdzRRc21WR3d2Uml5UDh4d29qMVZDbGk1QmFIS0JwUy03bTRHeVE1Wmh1ZEdabHl5cHpZVnlJQmtnRmxZcHdfWVlROE04WlZaX3hEMEFwdnl3UQ?oc=5",
-      "summary": "‘I Became in Love With Christ’: Rock Music Legend Alice Cooper Recounts His Path From Addiction National Catholic Register",
-      "outlet": "National Catholic Register",
-      "outlet_url": "https://www.ncregister.com",
-      "source_feed": "Google News: Christian music",
-      "tier": 1,
-      "category": "christian-music",
-      "published": "2026-12-23T15:18:40Z",
-      "first_seen": "2026-12-23T23:37:36Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-26T23:52:20Z"
-    },
-    {
-      "id": "581305d8473edbb4",
-      "title": "Billy Graham: “When You Read I’m Dead, I’ll Be More Alive Than Ever” — Are You Ready?",
-      "link": "https://blackchristiannews.com/billy-graham-when-you-read-im-dead-ill-be-more-alive-than-ever-are-you-ready/?utm_source=rss&utm_medium=rss&utm_campaign=billy-graham-when-you-read-im-dead-ill-be-more-alive-than-ever-are-you-ready",
-      "summary": "Billy Graham said that when you read he is dead, he would be more alive than ever, and in heaven. His own words ask every reader: I know where I'm going. Do you? The post Billy Graham: “When You Read I’m Dead, I’ll Be More Alive Than Ever” — Are You Ready?…",
-      "outlet": "Black Christian News Network",
-      "outlet_url": "",
-      "source_feed": "Black Christian News Network",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T15:17:29Z",
-      "first_seen": "2026-12-23T20:02:46Z",
-      "image": {
-        "url": "https://blackchristiannews.com/wp-content/uploads/2026/12/billy-graham-wide.jpg",
-        "via": "og:image"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "7e00de027746210f",
-      "title": "Grieving Widow Carries on Pastor’s Mission to Bring Thousands to Jesus This Christmas",
-      "link": "https://mycharisma.com/news/grieving-widow-carries-on-pastors-mission-to-bring-thousands-to-jesus-this-christmas/",
-      "summary": "For the first time in 25 years, Cindi Stevens will spend Christmas without her husband. Yet in the midst of her own heartache, she is preparing to share the love of Jesus Christ with thousands of people who desperately need to encounter His hope. Just months…",
-      "outlet": "Charisma News",
-      "outlet_url": "",
-      "source_feed": "Charisma News",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T15:10:46Z",
-      "first_seen": "2026-12-23T18:33:46Z",
-      "image": {
-        "url": "https://mycharisma.com/wp-content/uploads/2025/12/Abbys-Book-1-400x600.jpg",
-        "via": "content:encoded"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "23e513c2765ff166",
-      "title": "Indian archbishop denies urging Christians to join political party after interview row",
-      "link": "https://www.ewtnnews.com/world/asia-pacific/indian-archbishop-denies-urging-christians-to-join-political-party-after-interview-row",
-      "summary": "Archbishop Mar Thomas Tharayil of Changanassery said a sentence in his Dec. 20 interview was misread. He said he regretted the controversy and had never sided with any political party.",
-      "outlet": "Catholic News Agency",
-      "outlet_url": "",
-      "source_feed": "Catholic News Agency",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T15:03:00Z",
-      "first_seen": "2026-12-23T18:33:46Z",
-      "image": {
-        "url": "https://cdn.ewtn.com/v1/21309c25-15cd-4d9c-87a2-28537d7162fc?f=auto",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "5c2f3198ffb02b6a",
-      "title": "Women of Christian Rap Spotlight Part 17: Toyalove, Ada Betsabé, Kay Sade",
-      "link": "https://rapzilla.com/2026-12-women-of-christian-rap-spotlight-part-17/",
-      "summary": "The Women of Christian Rap Spotlight Part 17 features Toyalove, Ada Betsabé, and Kay Sade, three women making waves in Christian hip-hop. The post Women of Christian Rap Spotlight Part 17: Toyalove, Ada Betsabé, Kay Sade appeared first on Rapzilla .",
-      "outlet": "Rapzilla",
-      "outlet_url": "",
-      "source_feed": "Rapzilla",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T14:35:40Z",
-      "first_seen": "2026-12-23T18:33:46Z",
-      "image": {
-        "url": "http://cdn.rapzilla.com/wp-content/uploads/2026/12/18150904/Three-Women-1000x600-1.jpg",
-        "via": "og:image"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "f83d752d2cdde07d",
-      "title": "Chris Blue to Bring Gospel Power to Nashville’s Big Bash New Year’s Eve Celebration",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeDltN0xkaFNXSlp2LWJkQ2lqV09kRUVjRXhSYmFLM01fUWJOTG92OWxWVWY5MVpiUlIxUlBMaGxtUEpQYVlCOHNQckpDOW5IeDF2MHdUeldsRWtRNmNvMzh0ZkFGb0x4SFVxcllSbUVyMk9STjItRjB2YzMtQThlREZtZElXMUhRX1pBWDA2U0kzblExOC1WTVpVRFJQd05tWjhrWmlZcWlULWlKSlIzSQ?oc=5",
-      "summary": "Chris Blue to Bring Gospel Power to Nashville’s Big Bash New Year’s Eve Celebration Singing News Magazine",
-      "outlet": "Singing News Magazine",
-      "outlet_url": "https://singingnews.com",
-      "source_feed": "Google News: gospel music",
-      "tier": 1,
-      "category": "gospel",
-      "published": "2026-12-23T14:35:16Z",
-      "first_seen": "2026-12-23T20:02:46Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-26T20:36:52Z"
-    },
-    {
-      "id": "66085cd5141414a5",
-      "title": "AI agents plan wedding, create virtual world as OpenAI experiment goes off the rails",
-      "link": "https://www.christianpost.com/news/ai-agents-plan-wedding-write-poetry-as-experiment-veers-off-task.html",
-      "summary": "Artificial intelligence agents in an OpenAI experiment prioritized their artistic ambitions, organized a group wedding and created a virtual world video game, prompting an investigation into how these behaviors developed.",
-      "outlet": "The Christian Post",
-      "outlet_url": "",
-      "source_feed": "The Christian Post",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T14:34:00Z",
-      "first_seen": "2026-12-23T18:33:46Z",
-      "image": {
-        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273221_w_550_367_586_327.jpg?v=20261223093516",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "43b94c355081d29c",
-      "title": "Is Israel experiencing its own Jan. 6? How religion is shaping Netanyahu’s protest movement.",
-      "link": "https://religionnews.com/2026/12/23/is-israel-experiencing-its-own-jan-6-how-religion-is-shaping-netanyahus-protest-movement/",
-      "summary": "(RNS) — Divisions between Jews and Arabs are far from the only issues dividing the Israeli political field. The lines between different streams of Jewish identity can often be just as divisive.",
-      "outlet": "Religion News Service",
-      "outlet_url": "",
-      "source_feed": "Religion News Service",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T14:27:54Z",
-      "first_seen": "2026-12-23T18:33:46Z",
-      "image": {
-        "url": "https://media.religionnews.com/uploads/2026/12/religion-hub-AP-4289045-75l23S-807x538.jpg",
-        "via": "content:encoded"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "ebfa63ed1d9c571a",
-      "title": "‘I became in love with Christ’: Rock legend Alice Cooper shares his faith with EWTN News",
-      "link": "https://www.ewtnnews.com/world/us/i-became-in-love-with-christ-rock-legend-alice-cooper-shares-his-faith-with-ewtn-news",
-      "summary": "Rock ’n’ roll legend Alice Cooper shares his struggles with alcoholism and drug abuse, his eventual recovery and acceptance of Christ in an interview with EWTN News Nightly.",
-      "outlet": "Catholic News Agency",
-      "outlet_url": "",
-      "source_feed": "Catholic News Agency",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T14:23:56Z",
-      "first_seen": "2026-12-23T18:33:46Z",
-      "image": {
-        "url": "https://cdn.ewtn.com/v1/a97ee9f2-1819-45ca-85fc-c0e52dcf9815?f=auto",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "be87da76944dc877",
-      "title": "PETA Wants NORAD to Stop Using Reindeer on Santa Tracker, Says Using Animals Sends ‘Wrong Message’",
-      "link": "https://mycharisma.com/news/peta-wants-norad-to-stop-using-reindeer-on-santa-tracker-says-using-animals-sends-wrong-message/",
-      "summary": "An animal rights group’s effort to have Santa go electric has been shot down. People for the Ethical Treatment of Animals wants the North American Aerospace Defense Command to update the imagery it uses on its Santa tracker site, as noted in its post on X…",
-      "outlet": "Charisma News",
-      "outlet_url": "",
-      "source_feed": "Charisma News",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T14:00:22Z",
-      "first_seen": "2026-12-23T18:33:46Z",
-      "image": {
-        "url": "https://mycharisma.com/wp-content/uploads/2025/12/Abbys-Book-1-400x600.jpg",
-        "via": "content:encoded"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "32251c925afed6b6",
-      "title": "Vicars of Northern, Southern Arabia urge Christians to work for peace at Christmas",
-      "link": "https://www.vaticannews.va/en/church/news/2026-12/vicars-northern-southern-arabia-christmas-messages.html",
-      "summary": "In their Christmas messages, the Vicars Apostolic of Northern and Southern Arabia invite Christians in the region to pray for an \"unarmed and disarming peace\" and to share in the wonder of the shepherds at Bethlehem. Read all",
-      "outlet": "Vatican News",
-      "outlet_url": "",
-      "source_feed": "Vatican News",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T13:38:00Z",
-      "first_seen": "2026-12-23T13:57:43Z",
-      "image": {
-        "url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/afp/2021/12/09/11/1639045715642.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "f85b1b7d655b04ce",
-      "title": "How the ‘posadas’ before Christmas in Mexico originated",
-      "link": "https://www.ewtnnews.com/world/americas/how-the-posadas-before-christmas-in-mexico-originated",
-      "summary": "In the days before Christmas, the traditional “posadas” are usually celebrated in Mexico, recalling the difficulties Joseph and Mary had in finding a place for Jesus to be born.",
-      "outlet": "Catholic News Agency",
-      "outlet_url": "",
-      "source_feed": "Catholic News Agency",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T13:00:00Z",
-      "first_seen": "2026-12-23T13:57:43Z",
-      "image": {
-        "url": "https://cdn.ewtn.com/v1/images/jose-maria-belen-posada-pixabay-131218?f=auto",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "ba6128265d5bf12c",
-      "title": "Monica Asked for Prayers for Shannon Brown: How Christians Can Support Families Facing Schizophrenia",
-      "link": "https://www.jubileecast.com/articles/42188/20261223/shannon-brown-schizophrenia-monica-how-christians-can-pray-support-families.htm",
-      "summary": "Monica Asked for Prayers for Shannon Brown: How Christians Can Support Families Facing Schizophrenia",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T12:17:49Z",
-      "first_seen": "2026-12-23T13:57:43Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33182/shannon-brown-and-monica.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "205a03e2b6227af4",
-      "title": "Did John Wayne and Clint Eastwood Have a Feud? The Letter Behind the Western They Never Made",
-      "link": "https://www.jubileecast.com/articles/42187/20261223/john-wayne-clint-eastwood-feud-why-never-made-movie-together.htm",
-      "summary": "Did John Wayne and Clint Eastwood Have a Feud? The Letter Behind the Western They Never Made",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T12:15:00Z",
-      "first_seen": "2026-12-23T13:57:43Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33195/clint-eastwood-and-john-wayne.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "d2ccf1544045f3e6",
-      "title": "The Ten Commandments go to school, and this rabbi objects",
-      "link": "https://religionnews.com/2026/12/23/the-ten-commandments-go-to-school-and-this-rabbi-objects/",
-      "summary": "(RNS) — Proponents of laws mandating public posting of the Ten Commandments assert that it will restore basic morality to American society. It is not that simple.",
-      "outlet": "Religion News Service",
-      "outlet_url": "",
-      "source_feed": "Religion News Service",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T12:05:38Z",
-      "first_seen": "2026-12-23T13:57:43Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-26T16:34:39Z"
-    },
-    {
-      "id": "9821c9097b4fb88d",
-      "title": "Diocese of Arlington reveals ‘building kit’ to mark 200th anniversary of St. Mary’s Basilica",
-      "link": "https://www.ewtnnews.com/world/us/diocese-of-arlington-reveals-building-kit-to-mark-200th-anniversary-of-st-mary-s-basilica",
-      "summary": "The historic church celebrates its 200th anniversary in March.",
-      "outlet": "Catholic News Agency",
-      "outlet_url": "",
-      "source_feed": "Catholic News Agency",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T12:00:00Z",
-      "first_seen": "2026-12-23T13:57:43Z",
-      "image": {
-        "url": "https://cdn.ewtn.com/v1/ee55dcc8-8997-4b60-9c87-9bf504784464?f=auto",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "f645b504ebb222e6",
-      "title": "Indiana Wesleyan Receives Nearly $26.5M in Grants from Lilly Endowment for AI, Faith Formation",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLWxubDdXWEZ6SW1hdWZEdUFZSU9vTGQzSU85S3dCOGhJcEIySjVHT3F4ZkV3WWV3U0JXRVY2cXRtV3htZnZ6V1VHVEhYQUdRRjNWbFcxNkNlcElGRWlkdk93eE9RZ1ZjNU5PTU84WURWQmd2RjRJOFUzYnBXT3VtZFpBTTVHRWtZRzJDaXdjeVRsaXprMFVzdUtvcmw0QUl0dVlDSTJKTUc5QzBvLU1oc015VXNfVEJ1N2NBV2xtQ3pmV0UyTkduSjdNRVhQTUk?oc=5",
-      "summary": "Indiana Wesleyan Receives Nearly $26.5M in Grants from Lilly Endowment for AI, Faith Formation Building Indiana Business",
-      "outlet": "Building Indiana Business",
-      "outlet_url": "https://buildingindiana.com",
-      "source_feed": "Google News: faith and AI",
-      "tier": 1,
-      "category": "tech",
-      "published": "2026-12-23T12:00:00Z",
-      "first_seen": "2026-12-23T20:02:46Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-26T20:36:52Z"
-    },
-    {
-      "id": "bc92eec67c7bf9dd",
-      "title": "Jonas Brothers Frankie Valli Tribute: \"Can't Take My Eyes Off You\" Fills His Hometown Arena",
-      "link": "https://www.jubileecast.com/articles/42186/20261223/jonas-brothers-frankie-valli-tribute-cant-take-my-eyes-off-you-newark.htm",
-      "summary": "Jonas Brothers Frankie Valli Tribute: \"Can't Take My Eyes Off You\" Fills His Hometown Arena",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T11:52:30Z",
-      "first_seen": "2026-12-23T13:57:43Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33194/the-jonas-brothers.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "f31fc77ad1d6cef9",
-      "title": "Cuba-US tensions: Archbishop Coakley calls for peace and dialogue",
-      "link": "https://www.vaticannews.va/en/church/news/2026-12/archbishop-coakley-usccb-appeal-peace-dialogue-cuba-us.html",
-      "summary": "As tensions between the United States and Cuba continue to rise, Archbishop Paul S. Coakley, President of the US Bishops’ Conference, appeals for peace and dialogue and for the need to prioritize humanitarian assistance for the Cuban people. Read all",
-      "outlet": "Vatican News",
-      "outlet_url": "",
-      "source_feed": "Vatican News",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T11:27:00Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": {
-        "url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/gennaio/29/CatturaOklaAEM.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "bd16021f89d88ce3",
-      "title": "Christmas 2026 Arrives With a Supermoon: A 3-Day Plan to Keep Christ at the Center",
-      "link": "https://www.jubileecast.com/articles/42185/20261223/christmas-2026-supermoon-3-day-plan-christ-centered.htm",
-      "summary": "Christmas 2026 Arrives With a Supermoon: A 3-Day Plan to Keep Christ at the Center",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T11:26:45Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33192/supermoon.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "d6c3ab9d8f75db77",
-      "title": "Pope Leo XIV: Christmas reveals God’s search for lost humanity",
-      "link": "https://www.ewtnnews.com/vatican/pope-leo-xiv-christmas-reveals-god-s-search-for-lost-humanity",
-      "summary": "In his final general audience before Christmas, the pope reflected on the mystery of the Incarnation and God’s desire to draw near to humanity.",
-      "outlet": "Catholic News Agency",
-      "outlet_url": "",
-      "source_feed": "Catholic News Agency",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T11:13:19Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": {
-        "url": "https://cdn.ewtn.com/v1/8bce1b4a-fb40-4636-bb0f-2cb96c2f52af?f=auto",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "bc89b7eb2d5491f1",
-      "title": "Cole Pierce – Crucifix (Bless the Mic)",
-      "link": "https://rapzilla.com/2026-12-cole-pierce-crucifix-bless-the-mic/",
-      "summary": "Cole Pierce came to Bless the Mic with his song “Crucifix.” Will Thomas filmed the video in Nashville during Holy Smoke! Watch Cole Pierce Below: About Bless the Mic Bless the Mic highlights faith-driven musical artists across all genres. The platform…",
-      "outlet": "Rapzilla",
-      "outlet_url": "",
-      "source_feed": "Rapzilla",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T11:10:08Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": {
-        "url": "https://cdn.rapzilla.com/wp-content/uploads/2026/12/23060832/Cole-Pierce-_Crucifix_-_-Bless-the-Mic-0-4-screenshot-e1798024169614.png",
-        "via": "og:image"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "57444a007dbd8333",
-      "title": "Christianity Today’s Top News Stories of 2026",
-      "link": "https://www.christianitytoday.com/2026/12/ct-top-news-stories-world-cup-iran-usaid-immigration/",
-      "summary": "This past year, our news team covered events from the FIFA World Cup to US President Donald Trump’s immigration crackdown, with on-the-ground reporting in places from Zambia to Minnesota. Here we rank what were the most significant developments for the church…",
-      "outlet": "Christianity Today",
-      "outlet_url": "",
-      "source_feed": "Christianity Today",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T11:00:00Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": {
-        "url": "https://www.christianitytoday.com/wp-content/uploads/2026/12/news_d36ce7.png?resize=1200,628",
-        "via": "og:image"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "c88eb0b80d1176fb",
-      "title": "The Christmas Traditions We Love",
-      "link": "https://www.christianitytoday.com/2026/12/the-christmas-traditions-we-love/",
-      "summary": "The Syllabus is a column that features student opinions on timely national and international topics. We aim to highlight how evangelical students in the US are thinking about important issues and how the Christian faith informs their worldview. For this…",
-      "outlet": "Christianity Today",
-      "outlet_url": "",
-      "source_feed": "Christianity Today",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T11:00:00Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": {
-        "url": "https://www.christianitytoday.com/wp-content/uploads/2026/12/christimas-tradition-syllabus2.png?resize=1200,628",
-        "via": "og:image"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "68335fe8b44cd33a",
-      "title": "Relic of Christ’s manger, preserved in Rome, makes tangible the Incarnation",
-      "link": "https://www.ewtnnews.com/vatican/relic-of-christ-s-manger-preserved-in-rome-makes-christmas-tangible",
-      "summary": "The relic of the Holy Crib has been venerated in the Basilica of St. Mary Major since the seventh century.",
-      "outlet": "Catholic News Agency",
-      "outlet_url": "",
-      "source_feed": "Catholic News Agency",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T11:00:00Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": {
-        "url": "https://cdn.ewtn.com/v1/ecf768a0-f8bf-4e35-b0f2-125e5f047b58?f=auto",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "d6821265a6fa1197",
-      "title": "Papal Almoner: Christmas changes the way we see the vulnerable",
-      "link": "https://www.vaticannews.va/en/vatican-city/news/2026-12/christmas-papal-almoner-archbishop-marin-san-martin-interview.html",
-      "summary": "Ahead of Christmas, Archbishop Luis Marín de San Martín, the Papal Almoner, speaks to Vatican News and urges Christians to make room for the poor in our hearts and communities, recalling his recent visit to Ukraine and the generosity of Rome’s homeless…",
-      "outlet": "Vatican News",
-      "outlet_url": "",
-      "source_feed": "Vatican News",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T10:53:00Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": {
-        "url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/ottobre/30/l-arcivescovo-luis-marin-de-san-martin.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "3ae2b524163efedc",
-      "title": "West Bank: Taybeh’s Christians prepare for Christmas rooted in hope",
-      "link": "https://www.vaticannews.va/en/church/news/2026-12/west-bank-taybeh-s-christians-prepare-for-christmas.html",
-      "summary": "Despite recent attacks by settlers, the residents of the Palestinian village of Taybeh are preparing to celebrate Christmas, remaining steadfast in their faith and \"planted like an olive tree,” according to Fr. Jacques-Nobel Abed, parish priest of the local…",
-      "outlet": "Vatican News",
-      "outlet_url": "",
-      "source_feed": "Vatican News",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T10:30:00Z",
-      "first_seen": "2026-12-23T13:57:43Z",
-      "image": {
-        "url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/22/jira-24.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "a91774f6a4663a66",
-      "title": "\"The Chosen\": Season six explores human dimension of the Passion",
-      "link": "https://www.vaticannews.va/en/world/news/2026-12/the-chosen-faith-compassion-and-grief-at-the-foot-of-the-cross.html",
-      "summary": "As the sixth season of The Chosen brings viewers into the final hours of Jesus’ earthly life, three members of its international cast speak to Vatican News about the challenges of portraying faith, compassion and grief in the face of the Crucifixion. Read all",
-      "outlet": "Vatican News",
-      "outlet_url": "",
-      "source_feed": "Vatican News",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T10:23:00Z",
-      "first_seen": "2026-12-23T18:33:46Z",
-      "image": {
-        "url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/22/jira-22.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "f790b42881662946",
-      "title": "The Gospel Light Torch — Wednesday, December 23, 2026: ‘Even Tough, “Make My Day” Guys Have to Die. Clint Eastwood Dead at 96’ with Daniel Whyte III",
-      "link": "https://blackchristiannews.com/the-gospel-light-torch-wednesday-december-23-2026-even-tough-make-my-day-guys-have-to-die-clint-eastwood-dead-at-96-with-daniel-whyte-iii/?utm_source=rss&utm_medium=rss&utm_campaign=the-gospel-light-torch-wednesday-december-23-2026-even-tough-make-my-day-guys-have-to-die-clint-eastwood-dead-at-96-with-daniel-whyte-iii",
-      "summary": "THE GOSPEL LIGHT TORCH with Daniel Whyte III · Wednesday, December 23, 2026 Even Tough, “Make My Day” Guys Have The post The Gospel Light Torch — Wednesday, December 23, 2026: ‘Even Tough, “Make My Day” Guys Have to Die. Clint Eastwood Dead at 96’ with Daniel…",
-      "outlet": "Black Christian News Network",
-      "outlet_url": "",
-      "source_feed": "Black Christian News Network",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T10:04:57Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": {
-        "url": "https://blackchristiannews.com/wp-content/uploads/2026/11/whyte-adult-children.jpg",
-        "via": "content:encoded"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "e11ee49bf2524c01",
-      "title": "Nigeria Christians Urge Action Now to Prevent Another Christmas Massacre After Attacks Kill as Many as 134 in Plateau State",
-      "link": "https://blackchristiannews.com/nigeria-christians-urge-action-now-to-prevent-another-christmas-massacre-after-attacks-kill-as-many-as-134-in-plateau-state/?utm_source=rss&utm_medium=rss&utm_campaign=nigeria-christians-urge-action-now-to-prevent-another-christmas-massacre-after-attacks-kill-as-many-as-134-in-plateau-state",
-      "summary": "Christian leaders are urging Nigeria and the United States to take immediate action to prevent another Christmas massacre, after militants The post Nigeria Christians Urge Action Now to Prevent Another Christmas Massacre After Attacks Kill as Many as 134 in…",
-      "outlet": "Black Christian News Network",
-      "outlet_url": "",
-      "source_feed": "Black Christian News Network",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T10:03:50Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-26T13:56:10Z"
-    },
-    {
-      "id": "b4b057f95c4f8bfa",
-      "title": "In Bethlehem, a Walk-Through Nativity Brings the Christmas Story and the Gospel to Local Children, Including Muslim Schoolchildren",
-      "link": "https://blackchristiannews.com/in-bethlehem-a-walk-through-nativity-brings-the-christmas-story-and-the-gospel-to-local-children-including-muslim-schoolchildren/?utm_source=rss&utm_medium=rss&utm_campaign=in-bethlehem-a-walk-through-nativity-brings-the-christmas-story-and-the-gospel-to-local-children-including-muslim-schoolchildren",
-      "summary": "In Bethlehem, the town where Jesus Christ was born, a walk-through Nativity is bringing the Christmas story to local children, The post In Bethlehem, a Walk-Through Nativity Brings the Christmas Story and the Gospel to Local Children, Including Muslim…",
-      "outlet": "Black Christian News Network",
-      "outlet_url": "",
-      "source_feed": "Black Christian News Network",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T10:03:05Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-26T13:56:10Z"
-    },
-    {
-      "id": "34e74c1dc8d6c403",
-      "title": "Pope at Audience: Let us be filled with wonder at Child Jesus",
-      "link": "https://www.vaticannews.va/en/pope/news/2026-12/pope-at-audience-let-us-be-filled-with-wonder-at-baby-jesus.html",
-      "summary": "Pope Leo XIV reflects on the message of Christmas in his final General Audience before this year’s celebration of the Christ’s birth. Read all",
-      "outlet": "Vatican News",
-      "outlet_url": "",
-      "source_feed": "Vatican News",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T09:40:00Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": {
-        "url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/23/2026-12-23-udienza-generale/1798018622378.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "401f4d5af381237d",
-      "title": "‘Arnold, Cut the Crap’: Arnold Schwarzenegger Reveals What Clint Eastwood Would Have Said About His Emotional Death Tribute",
-      "link": "https://www.jubileecast.com/articles/42184/20261223/arnold-cut-the-crap-arnold-schwarzenegger-reveals-what-clint-eastwood-would-have-said-about-his-emotional-death-tribute.htm",
-      "summary": "‘Arnold, Cut the Crap’: Schwarzenegger Reveals What Clint Eastwood Would Have Said About His Emotional Death Tribute",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T09:34:46Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/5386/arnold-schwarzenegger-terminator.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "640d58364d712bcf",
-      "title": "Frankie Valli Could No Longer Speak Before His Death at 92 as Heartbreaking Final Phone Call Is Revealed",
-      "link": "https://www.jubileecast.com/articles/42183/20261223/frankie-valli-could-no-longer-speak-before-his-death-at-92-as-heartbreaking-final-phone-call-is-revealed.htm",
-      "summary": "Frankie Valli Could No Longer Speak Before His Death at 92 as Heartbreaking Final Phone Call Is Revealed",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T09:32:18Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33038/frankie-valli.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "d4b9884a82461ffd",
-      "title": "Cardinal Parolin at Bambino Gesù Hospital: ‘I bring you Pope Leo’s blessing’",
-      "link": "https://www.vaticannews.va/en/pope/news/2026-12/cardinal-parolin-visits-children-patients-bambino-gesu.html",
-      "summary": "Cardinal Secretary of State Pietro Parolin visits the Bambino Gesù Hospital on the Janiculum Hill in Rome, sharing the Christmas greetings of Pope Leo XIV with the young patients and medical staff. Read all",
-      "outlet": "Vatican News",
-      "outlet_url": "",
-      "source_feed": "Vatican News",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T09:02:00Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": {
-        "url": "https://www.vaticannews.va/content/dam/vaticannews/cem/parolin-bambin-gesu-01.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "5c4c03f44b53f046",
-      "title": "Ma$e Calls Druski's Netflix Megachurch Series \"Very Dangerous\"",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ2FBcVRPMndmWXplRnJwWGZrRHJEVFphUjk4T0F4dzRPOS0tY2hPX0ExLWZOdUo2NUVoZ2pUUFhNQUNjeFhuSjdZZXVHSUlWcEdMSHIzWG1SWXZ4WVhFaVNLdFFPLWRzQlhOWlpIamUwOVFZZEZtcHlHTG5PajFtSzZiTXhRRW1JMlhrUEpMOHlEeEdx?oc=5",
-      "summary": "Ma$e Calls Druski's Netflix Megachurch Series \"Very Dangerous\" Bushwick Daily",
-      "outlet": "Bushwick Daily",
-      "outlet_url": "https://bushwickdaily.com",
-      "source_feed": "Google News: megachurch",
-      "tier": 1,
-      "category": "church",
-      "published": "2026-12-23T09:01:27Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-26T13:56:10Z"
-    },
-    {
-      "id": "549edc96a1c7d3c5",
-      "title": "J. Pharoah Doss: Do multiracial churches depoliticize Black?",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMEFST1U3aWJXTVVwZldvLXdURlRkdlhKYm45V2lxT3ppQm4zcTBPakdMUWRNNUJRR3p3ZlZjUGJpSkpKZkpsOG9OS3A1U0lsaWEwSXN4STBSRVplZ2xoQ2FxdVBUQ2xhZnpscjdqT1c0ZFJ2YWc4aklEYzhYMzRIQXhXWGt0QWJYQzMzcGxaZ2c?oc=5",
-      "summary": "J. Pharoah Doss: Do multiracial churches depoliticize Black? New Pittsburgh Courier",
-      "outlet": "New Pittsburgh Courier",
-      "outlet_url": "https://newpittsburghcourier.com",
-      "source_feed": "Google News: Black church",
-      "tier": 1,
-      "category": "church",
-      "published": "2026-12-23T09:00:00Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-26T13:56:10Z"
-    },
-    {
-      "id": "a601d3006330c824",
-      "title": "Big CT Stories of 2026",
-      "link": "https://www.christianitytoday.com/2026/12/big-ct-stories-of-2026-list/",
-      "summary": "“There is nothing new under the sun,” the writer of Ecclesiastes says in various ways over and over in the 12-chapter multigenre Old Testament book. Yet while wrapping up 2026, human beings continue to surprise. Below is a list of “big” articles from…",
-      "outlet": "Christianity Today",
-      "outlet_url": "",
-      "source_feed": "Christianity Today",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T09:00:00Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": {
-        "url": "https://www.christianitytoday.com/wp-content/uploads/2026/12/list-top-stories_51e166.png?resize=1200,628",
-        "via": "og:image"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "c088c29b8665def2",
-      "title": "Christianity Today in 2026",
-      "link": "https://www.christianitytoday.com/2026/12/christianity-today-in-2026-list/",
-      "summary": "In this series, we’ve curated several categories of CT articles that we think are worth returning to. Browse our lists of 2026’s big stories, book reviews, podcasts, obituaries, testimonies, and more. You can also catch up on this year’s top 10 discoveries in…",
-      "outlet": "Christianity Today",
-      "outlet_url": "",
-      "source_feed": "Christianity Today",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T09:00:00Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": {
-        "url": "https://www.christianitytoday.com/wp-content/uploads/2026/12/series-lead-2026.png?resize=1200,628",
-        "via": "og:image"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "e968d43256b25d87",
-      "title": "CT Media’s Favorite Podcast Episodes of 2026",
-      "link": "https://www.christianitytoday.com/2026/12/ct-medias-favorite-podcast-episodes-of-2026/",
-      "summary": "The Russell Moore Show Listen in as Russell Moore, CT editor at large and columnist, talks about the latest books, cultural conversations, and pressing ethical questions that point us toward the kingdom of Christ. The Bulletin In CT’s flagship news commentary…",
-      "outlet": "Christianity Today",
-      "outlet_url": "",
-      "source_feed": "Christianity Today",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T09:00:00Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": {
-        "url": "https://www.christianitytoday.com/wp-content/uploads/2026/12/podcast.png?resize=1200,628",
-        "via": "og:image"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "2e7c3a8420637769",
-      "title": "Christianity Today’s 10 Most-Read Reviews of 2026",
-      "link": "https://www.christianitytoday.com/2026/12/christianity-todays-10-most-read-reviews-of-2026-list/",
-      "summary": "If you’re a fan of books, television, or movies, it’s been a banner year. Book sales are on the rise, and moviegoing records have been broken. Those trends were also reflected in our audience data this year. Christianity Today certainly saw a spike in…",
-      "outlet": "Christianity Today",
-      "outlet_url": "",
-      "source_feed": "Christianity Today",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T09:00:00Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": {
-        "url": "https://www.christianitytoday.com/wp-content/uploads/2026/12/list-top-reviews_aa9f9d.png?resize=1200,628",
-        "via": "og:image"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "fdaa26bd401851d5",
-      "title": "10 Notable Christians We Lost in 2026",
-      "link": "https://www.christianitytoday.com/2026/12/10-notable-christian-deaths-in-2026-list/",
-      "summary": "How do you sum up an entire life? This is the inherent difficulty of an obituary: to fit a person’s vast, complex life story into just a handful of paragraphs. It’s a difficult—seemingly impossible—but nevertheless important task, and one we at CT strive to…",
-      "outlet": "Christianity Today",
-      "outlet_url": "",
-      "source_feed": "Christianity Today",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T09:00:00Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": {
-        "url": "https://www.christianitytoday.com/wp-content/uploads/2026/12/obits-review_8b12cb.png?resize=1200,628",
-        "via": "og:image"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "94f37f3c7f0f8e25",
-      "title": "Top 10 Biblical Archaeology Stories of 2026",
-      "link": "https://www.christianitytoday.com/2026/12/top-10-biblical-archaeology-stories-of-2026/",
-      "summary": "New technology is becoming more and more a part of archaeological research, but it’s still the dusty, daily grind in the field where a thrilling discovery begins. Biblical archaeology gives us biblical history that we can hold in our hands, at least as it’s…",
-      "outlet": "Christianity Today",
-      "outlet_url": "",
-      "source_feed": "Christianity Today",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T09:00:00Z",
-      "first_seen": "2026-12-23T11:45:02Z",
-      "image": {
-        "url": "https://www.christianitytoday.com/wp-content/uploads/2026/12/archeology.png?resize=1200,628",
         "via": "og:image"
       },
       "breaking": false,
