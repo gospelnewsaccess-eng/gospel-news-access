@@ -132,12 +132,11 @@
     },
     "Google News: Erica Campbell": {
       "consecutive_zero": 0,
-      "consecutive_error": 1,
+      "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-29T03:53:10Z",
-      "last_item_count": 0,
-      "last_status": "error",
-      "last_error": "HTTP 429"
+      "last_checked": "2026-12-29T04:00:22Z",
+      "last_item_count": 100,
+      "last_status": "ok"
     },
     "Google News: Koryn Hawthorne": {
       "consecutive_zero": 0,
@@ -432,6 +431,6 @@
       "flagged_since": "2026-12-23T18:39:14Z"
     }
   },
-  "updated_at": "2026-12-29T03:52:11Z",
+  "updated_at": "2026-12-29T04:00:21Z",
   "flagged_feeds": []
 }
