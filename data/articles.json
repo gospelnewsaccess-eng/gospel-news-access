@@ -1,8 +1,323 @@
 {
-  "generated_at": "2026-12-29T19:49:47Z",
+  "generated_at": "2026-12-29T23:51:44Z",
   "story_count": 600,
   "with_photo": 442,
   "items": [
+    {
+      "id": "a72aed13a5fffd79",
+      "title": "Florida bishops, various Catholic groups urge prayers for Cuba",
+      "link": "https://www.ewtnnews.com/world/us/bishops-in-florida-catholic-groups-urge-prayers-amid-u-s-airstrikes-on-cuba",
+      "summary": "“We place the destiny of Cuba under the protection of its Mother and Patroness, Our Lady of Charity of El Cobre, Queen of Peace,” Miami Archbishop Thomas Wenski said.",
+      "outlet": "Catholic News Agency",
+      "outlet_url": "",
+      "source_feed": "Catholic News Agency",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T23:20:36Z",
+      "first_seen": "2026-12-29T23:51:44Z",
+      "image": {
+        "url": "https://cdn.ewtn.com/v1/images/img-6218?f=auto",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "653b9c2cc47bae8d",
+      "title": "The Stories You Loved in 2026",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fZnpKR0NwazloQVM3M0NNSV9Ed2RfNVRGM1VWdFo3Um1IQ0R6bmZRcFIwcVZJblZBNXNEOFBESEFOYnU4bWE5SXAyem04U3lZRWRIdVh1bTgyUk83V0NHeWlBM0RBQjF5czEwRFM4VmJNQQ?oc=5",
+      "summary": "The Stories You Loved in 2026 Hope 103.2",
+      "outlet": "Hope 103.2",
+      "outlet_url": "https://hope1032.com.au",
+      "source_feed": "Google News: Christian music",
+      "tier": 1,
+      "category": "christian-music",
+      "published": "2026-12-29T23:06:35Z",
+      "first_seen": "2026-12-29T23:51:44Z",
+      "image": null,
+      "breaking": true,
+      "breaking_expires_at": "2026-12-30T11:51:44Z",
+      "image_tried": "2026-12-29T23:51:44Z"
+    },
+    {
+      "id": "ae71aedc77e7a5a1",
+      "title": "Alabama pastor who quit Birmingham-area Baptist congregation starts new church",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbXNxdHljbWw3dnlwaXFnSHJ4SUtYc1RtVDU3YlVIanJmTjBYVXFFT1hJYkphRk8zX3RWVWQyVTllZE5XWGN2d3U0bkt2eW5CbEMweGx4ZVdwWGRsdlVuU2c1bkVKWG1pWWFLN3FCaTlCcnhpLVAycmtvQVNXcmswUjYzNkFVT1RmS24xd2lPWWl3Q0JTU2pITmhoRTJyR3lrSUdxZA?oc=5",
+      "summary": "Alabama pastor who quit Birmingham-area Baptist congregation starts new church The Roys Report",
+      "outlet": "The Roys Report",
+      "outlet_url": "https://roysreport.com",
+      "source_feed": "Google News: megachurch",
+      "tier": 1,
+      "category": "church",
+      "published": "2026-12-29T23:02:23Z",
+      "first_seen": "2026-12-29T23:51:44Z",
+      "image": null,
+      "breaking": true,
+      "breaking_expires_at": "2026-12-30T11:51:44Z",
+      "image_tried": "2026-12-29T23:51:44Z"
+    },
+    {
+      "id": "6411fdca92c0cf8d",
+      "title": "Reflections on the deadly shooting at a California Sikh gurdwara",
+      "link": "https://religionnews.com/2026/12/29/reflections-on-the-deadly-shooting-at-a-california-sikh-gurdwara/",
+      "summary": "(RNS) — While a recent attack on a gurdwara in Sacramento, California, was deemed not a hate crime, it's one in a long line of violent incidents at places of worship.",
+      "outlet": "Religion News Service",
+      "outlet_url": "",
+      "source_feed": "Religion News Service",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T22:27:22Z",
+      "first_seen": "2026-12-29T23:51:44Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-29T23:51:44Z"
+    },
+    {
+      "id": "fdf0cdca2dfb5e02",
+      "title": "Funeral workers drive off intruders desecrating Catholic church in France",
+      "link": "https://www.ewtnnews.com/world/europe/funeral-workers-drive-off-intruders-desecrating-catholic-church-in-france",
+      "summary": "The attackers also damaged the altar cloth, partly burned it, and set lit candles in a circle on the floor with an unidentified liquid nearby.",
+      "outlet": "Catholic News Agency",
+      "outlet_url": "",
+      "source_feed": "Catholic News Agency",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T21:55:13Z",
+      "first_seen": "2026-12-29T23:51:44Z",
+      "image": {
+        "url": "https://cdn.ewtn.com/v1/0154e4ad-63ba-4feb-a7f2-5b26a40cc2b9?f=auto",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "81750cb397f1279c",
+      "title": "Evangelical federation launched to strengthen church self-regulation in Burkina Faso",
+      "link": "https://www.christianpost.com/news/evangelical-federation-launched-in-burkina-faso.html",
+      "summary": "Evangelical churches in Burkina Faso have established a fifth national federation, bringing together more than 20 churches, missions and ministries in an initiative aimed at strengthening cooperation, harmonizing ministerial practices and preventing doctrinal…",
+      "outlet": "The Christian Post",
+      "outlet_url": "",
+      "source_feed": "The Christian Post",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T21:50:35Z",
+      "first_seen": "2026-12-29T23:51:44Z",
+      "image": {
+        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273277_w_550_367_604_239.jpg?v=20261229165237",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "3f519f60cc5b112f",
+      "title": "Montana Supreme Court strikes down laws restricting Medicaid funding for abortion",
+      "link": "https://www.christianpost.com/news/montana-supreme-court-invalidates-pro-life-laws.html",
+      "summary": "The Montana Supreme Court has sided against pro-life laws designed to prevent the use of Medicaid funds to pay for abortions, prompting reactions from both sides of the abortion debate.",
+      "outlet": "The Christian Post",
+      "outlet_url": "",
+      "source_feed": "The Christian Post",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T21:26:00Z",
+      "first_seen": "2026-12-29T23:51:44Z",
+      "image": {
+        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273276_w_550_367_760_443.jpg?v=20261229162840",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "3e15f30cc7eea6b7",
+      "title": "Jelly Roll’s Ex-Wife Bunnie XO Reveals Shocking Post-Surgery Footage",
+      "link": "https://www.jubileecast.com/articles/42405/20261229/jelly-roll-s-ex-wife-bunnie-xo-reveals-shocking-post-surgery-footage.htm",
+      "summary": "Jelly Roll’s Ex-Wife Bunnie XO Reveals Shocking Post-Surgery Footage",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-29T21:13:44Z",
+      "first_seen": "2026-12-29T23:51:44Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/30720/bunnie-xo.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "c5d1bab8cded48dc",
+      "title": "‘Seinfeld’ and ‘Days of Our Lives’ Actor Barry Cutler Dies at 79 After Gallstone Treatment Takes Tragic Turn",
+      "link": "https://www.jubileecast.com/articles/42404/20261229/seinfeld-and-days-of-our-lives-actor-barry-cutler-dies-at-79-after-gallstone-treatment-takes-tragic-turn.htm",
+      "summary": "‘Seinfeld’ and ‘Days of Our Lives’ Actor Barry Cutler Dies at 79 After Gallstone Treatment Takes Tragic Turn",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-29T21:10:50Z",
+      "first_seen": "2026-12-29T23:51:44Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33279/barry-cutler.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "e95429351d69df58",
+      "title": "Prince’s Half-Brother Faces Arrest Over Alleged $300,000 Debt Despite Being Heir to Singer’s $156 Million Fortune",
+      "link": "https://www.jubileecast.com/articles/42403/20261229/prince-s-half-brother-faces-arrest-over-alleged-300-000-debt-despite-being-heir-to-singer-s-156-million-fortune.htm",
+      "summary": "Prince’s Half-Brother Faces Arrest Over Alleged $300,000 Debt Despite Being Heir to Singer’s $156 Million Fortune",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-29T21:08:14Z",
+      "first_seen": "2026-12-29T23:51:44Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/5251/prince.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "01411f3955a0d207",
+      "title": "As 2027 Approaches, Why Are Millions Of People Feverishly Preparing For The End Of Society As We Know It Today?",
+      "link": "https://mycharisma.com/news/as-2027-approaches-why-are-millions-of-people-feverishly-preparing-for-the-end-of-society-as-we-know-it-today/",
+      "summary": "Sales of generators, emergency food and guns are way up as anxiety about what is going to happen in 2027 reaches a fever pitch. An unprecedented wave of AI-assisted cyberattacks all over the world has people concerned that major systems could start going down…",
+      "outlet": "Charisma News",
+      "outlet_url": "",
+      "source_feed": "Charisma News",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T20:56:33Z",
+      "first_seen": "2026-12-29T23:51:44Z",
+      "image": {
+        "url": "https://mycharisma.com/wp-content/uploads/2026/09/Screenshot-2026-09-11-104613.png",
+        "via": "content:encoded"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "a683f46233628649",
+      "title": "CeCe Winans’ son Alvin Love III resigns as lead pastor of Nashville Life Church",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPckdVMlJNT2FJNXBxVFpFV3BNZ0llT2hEZ0g3RkxKNW9GLTN2aldYY0JnU3R0cEFFeGY2d1R1aVFNNzZXRXNDd3RJSmZfay1HYl8xT20yd09FQkpVeE9nT1hLeE9GY3NZZmFjY0xteHo3cHJSRVhESVczeFdiUzlUZmtVd3NNdUdxX0VQbzQwVThXWXlPaFBZQQ?oc=5",
+      "summary": "CeCe Winans’ son Alvin Love III resigns as lead pastor of Nashville Life Church Christian Post",
+      "outlet": "Christian Post",
+      "outlet_url": "https://www.christianpost.com",
+      "source_feed": "Google News: CeCe Winans",
+      "tier": 1,
+      "category": "artist",
+      "published": "2026-12-29T20:43:00Z",
+      "first_seen": "2026-12-29T23:51:44Z",
+      "image": {
+        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273275_w_550_329.jpg?v=20261229154414",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "e94c228a7f14debe",
+      "title": "End of Cuba’s tyranny would bring Nicaragua closer to freedom, exiled Nicaraguan leaders assert",
+      "link": "https://www.ewtnnews.com/world/americas/end-of-cuba-s-tyranny-would-bring-nicaragua-closer-to-freedom-say-nicaraguan-leaders",
+      "summary": "Félix Maradiaga, a former political prisoner in Nicaragua, says the end of Cuba’s tyrannical regime “would also bring Nicaraguans closer to freedom and democracy.”",
+      "outlet": "Catholic News Agency",
+      "outlet_url": "",
+      "source_feed": "Catholic News Agency",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T20:34:54Z",
+      "first_seen": "2026-12-29T23:51:44Z",
+      "image": {
+        "url": "https://cdn.ewtn.com/v1/4fdcbd85-6b93-4552-8c4d-f695ddbfbb62?f=auto",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "e8d6a6d7e81e0805",
+      "title": "Massive Earthquake Near Noah’s Ark Site Followed by 742 Aftershocks: Is Bible Prophecy Unfolding?",
+      "link": "https://mycharisma.com/news/massive-earthquake-near-noahs-ark-site-followed-by-742-aftershocks-is-bible-prophecy-unfolding/",
+      "summary": "The ground is shaking in the very region where God gave humanity a second chance following the great Flood. Two powerful earthquakes and more than 740 aftershocks have rocked eastern Turkey, damaging hundreds of homes and displacing more than 1,300 people in…",
+      "outlet": "Charisma News",
+      "outlet_url": "",
+      "source_feed": "Charisma News",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T20:20:17Z",
+      "first_seen": "2026-12-29T23:51:44Z",
+      "image": {
+        "url": "https://mycharisma.com/wp-content/uploads/2026/09/Screenshot-2026-09-11-104613.png",
+        "via": "content:encoded"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "1939a6be0e7ed9ea",
+      "title": "Man who smashed baby Jesus statue in NYC charged with hate crime: 'Angry at God'",
+      "link": "https://www.christianpost.com/news/man-who-smashed-baby-jesus-statue-in-nyc-charged-with-hate-crime.html",
+      "summary": "Tristan Gaynor, 45, was charged with a hate crime Monday after stealing a baby Jesus statue and smashing it outside a New York City church on Christmas Day.",
+      "outlet": "The Christian Post",
+      "outlet_url": "",
+      "source_feed": "The Christian Post",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T20:13:00Z",
+      "first_seen": "2026-12-29T23:51:44Z",
+      "image": {
+        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273273_w_550_367.jpg?v=20261229151334",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "5ba48666bc94348e",
+      "title": "Catholic bishops criticize Trump policies",
+      "link": "https://religionnews.com/2026/12/29/catholic-bishops-criticize-trump-policies/",
+      "summary": "(RNS) — When opposing his policies, the bishops have avoided personally attacking Trump or trying to mobilize their flock to push for changes in policy.",
+      "outlet": "Religion News Service",
+      "outlet_url": "",
+      "source_feed": "Religion News Service",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T19:55:04Z",
+      "first_seen": "2026-12-29T23:51:44Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-29T23:51:44Z"
+    },
+    {
+      "id": "3062eb22489ee14e",
+      "title": "Cuba’s people do not want war but the U.S. attack gave them hope, Cuban priest says",
+      "link": "https://www.ewtnnews.com/world/americas/cuba-s-people-do-not-want-war-but-the-u-s-attack-gave-them-hope-cuban-priest-says",
+      "summary": "From Camagüey, Father Alberto Reyes indicated that the Cuban people have read the attack \"as proof that there really is an intention to pressure for democratic change in Cuba.”",
+      "outlet": "Catholic News Agency",
+      "outlet_url": "",
+      "source_feed": "Catholic News Agency",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-29T19:41:18Z",
+      "first_seen": "2026-12-29T23:51:44Z",
+      "image": {
+        "url": "https://cdn.ewtn.com/v1/images/p.alberto.reyes?f=auto",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
     {
       "id": "e03a877a2c8c9cb1",
       "title": "7 Ways Worship Music Changed in 2026",
@@ -5381,7 +5696,7 @@
       "image": null,
       "breaking": true,
       "breaking_expires_at": "2026-12-27T08:36:52Z",
-      "image_tried": "2026-12-26T20:36:52Z"
+      "image_tried": "2026-12-29T23:51:44Z"
     },
     {
       "id": "a88669a138bb4799",
@@ -5398,7 +5713,7 @@
       "image": null,
       "breaking": true,
       "breaking_expires_at": "2026-12-27T08:36:52Z",
-      "image_tried": "2026-12-26T20:36:52Z"
+      "image_tried": "2026-12-29T23:51:44Z"
     },
     {
       "id": "d09a10212e122a8c",
@@ -5605,7 +5920,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-26T19:56:35Z"
+      "image_tried": "2026-12-29T23:51:44Z"
     },
     {
       "id": "54b6958d4a5e0869",
@@ -7628,7 +7943,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-26T19:56:35Z"
+      "image_tried": "2026-12-29T23:51:44Z"
     },
     {
       "id": "f8c540b31793ab53",
@@ -10449,7 +10764,7 @@
       "image": null,
       "breaking": true,
       "breaking_expires_at": "2026-12-24T08:02:46Z",
-      "image_tried": "2026-12-26T20:36:52Z"
+      "image_tried": "2026-12-29T23:51:44Z"
     },
     {
       "id": "2787fc49250fcd8b",
@@ -10768,321 +11083,6 @@
       "image": {
         "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32707/avengers-doomsday.jpeg",
         "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "11160869dc8daed1",
-      "title": "Dad of girl threatened by Liang's accused killer says school's inaction may have cost chef his life",
-      "link": "https://www.christianpost.com/news/parents-furious-school-hid-knife-threat-by-jacky-liang-suspect.html",
-      "summary": "The parents of a girl allegedly threatened with a knife by one of the suspects charged in the killing of Jacky Liang say they are furious that New York City's Department of Education never informed them about the incident, with the girl's father believing…",
-      "outlet": "The Christian Post",
-      "outlet_url": "",
-      "source_feed": "The Christian Post",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T17:35:00Z",
-      "first_seen": "2026-12-23T18:33:46Z",
-      "image": {
-        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273217_w_550_367_584_473.jpg?v=20261223123559",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "7a05f482f4679076",
-      "title": "Pope Leo speaks with Zelensky and expresses hope for a lasting ceasefire",
-      "link": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-speaks-with-zelensky-expresses-hope-for-lasting-peace.html",
-      "summary": "In a telephone conversation with Ukrainian President Volodymyr Zelensky ahead of Christmas, Pope Leo XIV reiterates solidarity with the Ukrainian people and expresses hope that a truce over the festive period may pave the way for a definitive ceasefire. Read…",
-      "outlet": "Vatican News",
-      "outlet_url": "",
-      "source_feed": "Vatican News",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T17:30:00Z",
-      "first_seen": "2026-12-23T18:33:46Z",
-      "image": {
-        "url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/ansa/2025/12/09/11/1765276012219.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "f7e12484b66c0c17",
-      "title": "One of the Saddest Most Convoluted Stories of Church Financial Desperation Ever Told",
-      "link": "https://blackchristiannews.com/one-of-the-saddest-most-convoluted-stories-of-church-financial-desperation-ever-told/?utm_source=rss&utm_medium=rss&utm_campaign=one-of-the-saddest-most-convoluted-stories-of-church-financial-desperation-ever-told",
-      "summary": "Federal prosecutors seek more than $7.2 million tied to an alleged IRS fraud scheme involving a Georgia bishop who denies wrongdoing and says he is an innocent victim. No criminal charges have been reported. The post One of the Saddest Most Convoluted Stories…",
-      "outlet": "Black Christian News Network",
-      "outlet_url": "",
-      "source_feed": "Black Christian News Network",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T17:24:47Z",
-      "first_seen": "2026-12-23T20:02:46Z",
-      "image": {
-        "url": "https://blackchristiannews.com/wp-content/uploads/2026/12/phelp.jpeg",
-        "via": "og:image"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "dfcfa73b50a12ffe",
-      "title": "Kevin Hart Says His Mom Hid Rent Checks in a Bible to Get Him to Read It",
-      "link": "https://relevantmagazine.com/culture/kevin-hart-says-his-mom-hid-rent-checks-in-a-bible-to-get-him-to-read-it/",
-      "summary": "When Kevin Hart was broke and about to lose his apartment, his mom agreed to help. She just had one condition, and she wouldn’t budge on it. Hart told the story recently on The Graham Norton Show, sitting next to his Jumanji: Open World co-stars Dwayne…",
-      "outlet": "Relevant",
-      "outlet_url": "",
-      "source_feed": "Relevant",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T17:20:35Z",
-      "first_seen": "2026-12-23T20:02:46Z",
-      "image": {
-        "url": "https://relevantmagazine.com/wp-content/uploads/2026/12/kevinhart.jpg",
-        "via": "og:image"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "82022f6bd54abda0",
-      "title": "Andrew Stanley Says He’d Be a Better Comedian if He’d Had Worse Parents",
-      "link": "https://relevantmagazine.com/culture/andrew-stanley-says-hed-be-a-better-comedian-if-hed-had-worse-parents/",
-      "summary": "When Andrew Stanley was growing up, his dad would spend hours making sure his kids could watch a movie. Andy Stanley — yes, that Andy Stanley — would rip a DVD onto his computer, edit out the scenes he didn’t want his children to see and give them the revised…",
-      "outlet": "Relevant",
-      "outlet_url": "",
-      "source_feed": "Relevant",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T17:14:08Z",
-      "first_seen": "2026-12-23T20:02:46Z",
-      "image": {
-        "url": "https://relevantmagazine.com/wp-content/uploads/2026/12/andrewstanley.jpg",
-        "via": "og:image"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "7f342c7b0fc07d89",
-      "title": "Kaleb Carson: Grapevine Gospel Singer's Leukemia Survival Story",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMHRRRDlpdlh1SUw3ODdqV1JTS0VTSkswbkQ4SXJpTUNJRW9SVDdoQWIweWZGdnMyRk9vYjk3SlF0Zjc3TEFjUDNiaGlHZ3RIa3Vfb1VSMktKY2M5SlZRc25ad1Itb0drWU4tZGNoNlp6eWdnUFE5WEI1OHFMRkVkWjhDd0U?oc=5",
-      "summary": "Kaleb Carson: Grapevine Gospel Singer's Leukemia Survival Story Hoodline",
-      "outlet": "Hoodline",
-      "outlet_url": "https://hoodline.com",
-      "source_feed": "Google News: gospel artist",
-      "tier": 1,
-      "category": "gospel",
-      "published": "2026-12-23T17:08:35Z",
-      "first_seen": "2026-12-23T20:02:46Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-26T20:36:52Z"
-    },
-    {
-      "id": "32fa78a9a863e49b",
-      "title": "Are Race Relations in the Church Getting Better or Worse?",
-      "link": "https://www.christianitytoday.com/2026/12/race-relations/",
-      "summary": "Martin Luther King Jr. famously called Sunday at 11 a.m. the most segregated hour in Christian America. Over the years, pockets of believers have tried to change that. Most recently, conversations and activism around racial justice surged in 2020 but seem to…",
-      "outlet": "Christianity Today",
-      "outlet_url": "",
-      "source_feed": "Christianity Today",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T17:07:00Z",
-      "first_seen": "2026-12-23T18:33:46Z",
-      "image": {
-        "url": "https://www.christianitytoday.com/wp-content/uploads/2026/12/roundtable.jpg?resize=1200,628",
-        "via": "og:image"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "e98ec7d269574ad5",
-      "title": "New York prosecutor charges 31-year-old man with hate crimes after vandalism of Catholic church",
-      "link": "https://www.ewtnnews.com/world/us/new-york-prosecutor-charges-31-year-old-man-with-hate-crimes-after-vandalism-of-catholic-church",
-      "summary": "Queens County District Attorney Melinda Katz’s office said that 31-year-old Aaron Chalas-Rodrigues had been accused of multiple acts of vandalism.",
-      "outlet": "Catholic News Agency",
-      "outlet_url": "",
-      "source_feed": "Catholic News Agency",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T17:03:00Z",
-      "first_seen": "2026-12-23T18:33:46Z",
-      "image": {
-        "url": "https://cdn.ewtn.com/v1/ewtn-news/en/Screenshot_2026-08-06_at_10.13.04_AM_vuy5wm?f=auto",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "e355d6f30c7cee4e",
-      "title": "How Christmas cards from strangers changed an Atlanta couple’s life",
-      "link": "https://religionnews.com/2026/12/23/how-christmas-cards-from-strangers-changed-an-atlanta-couples-life/",
-      "summary": "(RNS) — As longtime members of the Jehovah’s Witnesses, Andrew and Karen Bagley spent most of their lives shunning Christmas. After leaving the church, they’ve embraced the holiday by asking strangers to exchange Christmas cards with them. It’s part of their…",
-      "outlet": "Religion News Service",
-      "outlet_url": "",
-      "source_feed": "Religion News Service",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T16:57:46Z",
-      "first_seen": "2026-12-23T18:33:46Z",
-      "image": {
-        "url": "https://media.religionnews.com/uploads/2026/12/webRNS-bagleys-christmas-1-20261222-508x640.jpg",
-        "via": "content:encoded"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "994268a723be3076",
-      "title": "Apartment complex sued for banning Nativity, but allowing menorah",
-      "link": "https://www.christianpost.com/news/apartment-complex-sued-for-banning-nativity-but-allowing-menorah.html",
-      "summary": "A Florida residential community and its management company are being sued for allegedly barring a Nativity scene from a common area while allowing a menorah during Hanukkah.",
-      "outlet": "The Christian Post",
-      "outlet_url": "",
-      "source_feed": "The Christian Post",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T16:43:00Z",
-      "first_seen": "2026-12-23T18:33:46Z",
-      "image": {
-        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273212_w_550_366.jpg?v=20261223114341",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "0967836bedca60c2",
-      "title": "Christian Lopez brings Christmas music, hometown spirit and giving to Apollo Theatre - journal-news.net",
-      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPYjNkSFVOcUI4aFdLX1dRR24ya1hPYTE5UmVoUzdIcGU5V0FEVXNIN2tRRTBQVUNfRVFGdFJMWk1QMkZWNVJuYTVnZldENEEwWlNsY3FIS3AyckJkRWZONTlTbkVIN1EyQTBVQm5jQUhHdWZjYmY2WHd6dXV5dHlxZWRhMURiMFBETmpBbUFZUERSaUhGR09uNVhjUXRNWlpXb0V2X29Jc2otRHJNeG1PMHY3Z201VFlOMlFpcHZqeW1XWWlwWWpTQXRwSVROTUNHZEQtYkVTNVZab05WZGlZOU5SNDIwQUZfVC1DUERlX0hNNVdUZnhJQVdSb0FJQ0lONk1JZGh3UFJBNl9ZVGhxc0xfYTBCTGZMRGc?oc=5",
-      "summary": "Christian Lopez brings Christmas music, hometown spirit and giving to Apollo Theatre journal-news.net",
-      "outlet": "journal-news.net",
-      "outlet_url": "https://www.journal-news.net",
-      "source_feed": "Google News: Christian music",
-      "tier": 1,
-      "category": "christian-music",
-      "published": "2026-12-23T16:42:00Z",
-      "first_seen": "2026-12-23T23:37:36Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-26T23:52:20Z"
-    },
-    {
-      "id": "41a09497eff55548",
-      "title": "The SRG/ILS Group Announces The Signing Of Gospel Music Icon Kurt Carr",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSXdDcEVCc2I2cWFpN21SMGdnUVppUzZWZTgyemhPUDBCVElDWjB4Q096WjZnTnFUZDRaUmUwcmhJNEF4NVlYZi0yRXZSdnhMdmdDa0F2MGttS3ZnT1JzRlg4cGJNRUUwOEp2SHg5NWtVVjdBME82VUl1elk2NXA0TnZKYTFVMGlkbGUzX0NjMV9PWW9nNWF4eXBzZGZJMkRob2lSMC1CTERrM1VJMDlz?oc=5",
-      "summary": "The SRG/ILS Group Announces The Signing Of Gospel Music Icon Kurt Carr CelebrityAccess",
-      "outlet": "CelebrityAccess",
-      "outlet_url": "https://celebrityaccess.com",
-      "source_feed": "Google News: gospel music",
-      "tier": 1,
-      "category": "gospel",
-      "published": "2026-12-23T16:28:28Z",
-      "first_seen": "2026-12-23T20:02:46Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-26T20:36:52Z"
-    },
-    {
-      "id": "46eab2cbb164e5e6",
-      "title": "India’s rights commission reverses order on school Christmas celebrations",
-      "link": "https://www.ewtnnews.com/world/asia-pacific/india-s-rights-commission-reverses-order-on-school-christmas-celebrations",
-      "summary": "The full bench said the Dec. 11 order by member Priyank Kanoongo went beyond complaints about a Sikh week of mourning. It has asked Punjab to respond within four weeks.",
-      "outlet": "Catholic News Agency",
-      "outlet_url": "",
-      "source_feed": "Catholic News Agency",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T16:23:00Z",
-      "first_seen": "2026-12-23T18:33:46Z",
-      "image": {
-        "url": "https://cdn.ewtn.com/v1/316c76cf-7dda-4f15-8404-c35f56bba8e1?f=auto",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "e49c607233284f69",
-      "title": "Bebe & CeCe Winans Detroit tickets on sale at Fox Theatre",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeWlqSHJjSWl3SER0MFhwOERWeWxQd3RHSWxNaUdrelR4dnJndUZGanZ0MkRJbG1oelh2NUpPYWMweFd4OVJpQ0xzN0lqSVZsaWVwVnpLa21OMVhKcWNQY1NHMnlZMG9IaEVrOGRjRnVTejdzdkN1OTcwWG5PZTBGSTBOSmFUVVZITnRfN1pJME5aYWJ6MXc?oc=5",
-      "summary": "Bebe & CeCe Winans Detroit tickets on sale at Fox Theatre TicketNews",
-      "outlet": "TicketNews",
-      "outlet_url": "https://www.ticketnews.com",
-      "source_feed": "Google News: CeCe Winans",
-      "tier": 1,
-      "category": "artist",
-      "published": "2026-12-23T16:18:21Z",
-      "first_seen": "2026-12-26T20:36:52Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-26T20:36:52Z"
-    },
-    {
-      "id": "fe00ff3ce834ebdb",
-      "title": "BREAKING! Brian Carn Jr. of Kingdom City Church was transferred out of federal prison in Bennettsville, South Carolina, to a halfway house under the supervision of the Raleigh Residential Reentry Management Office in North Carolina.",
-      "link": "https://blackchristiannews.com/breaking-brian-carn-jr-of-kingdom-city-church-was-transferred-out-of-federal-prison-in-bennettsville-south-carolina-to-a-halfway-house-under-the-supervision-of-the-raleigh-residential-reentry-mana/?utm_source=rss&utm_medium=rss&utm_campaign=breaking-brian-carn-jr-of-kingdom-city-church-was-transferred-out-of-federal-prison-in-bennettsville-south-carolina-to-a-halfway-house-under-the-supervision-of-the-raleigh-residential-reentry-mana",
-      "summary": "Brian Carn Jr. was transferred from federal prison in Bennettsville, South Carolina, to a halfway house supervised from Raleigh, North Carolina. Federal officials say he remains an inmate, is not free to preach Sunday, and has a May 12, 2027 release date. The…",
-      "outlet": "Black Christian News Network",
-      "outlet_url": "",
-      "source_feed": "Black Christian News Network",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T16:10:00Z",
-      "first_seen": "2026-12-23T20:02:46Z",
-      "image": {
-        "url": "https://blackchristiannews.com/wp-content/uploads/2026/04/brian-carn.webp",
-        "via": "og:image"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "9933114a9d2d9661",
-      "title": "Kenyan Religious Sisters who are legal practitioners visit women’s prison",
-      "link": "https://www.vaticannews.va/en/africa/news/2026-12/kenyan-religious-sisters-who-are-legal-practitioners-visit-women.html",
-      "summary": "Members of the Catholic Sisters in the Legal Profession (CASILEP) have visited the Thika Women’s Prison to show hope and compassion to women serving their term behind bars. This visit was held as part of the 16 days of Activism on Gender-Based Violence, and…",
-      "outlet": "Vatican News",
-      "outlet_url": "",
-      "source_feed": "Vatican News",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T16:09:00Z",
-      "first_seen": "2026-12-23T18:33:46Z",
-      "image": {
-        "url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/23/2026-12-23-kenya.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "ed09a55e8fbe3470",
-      "title": "BREAKING NEWS UPDATE! THE EVANGELICAL FILES: Southern Baptist Church Leader and Southeastern Baptist Seminary Board Chairman was released  from jail on December 10, 2026, after posting a $2 million secured bond bail.     Southeastern Baptist Theological Seminary Board Chairman, Carlos Goodrich was Arrested and Charged with 5 felony sex charges involving a 14-year-old boy.",
-      "link": "https://blackchristiannews.com/breaking-news-update-the-evangelical-files-southern-baptist-church-leader-and-southeastern-baptist-seminary-board-chairman-was-released-from-jail-on-december-10-2026-after-posting-a-2-million-se/?utm_source=rss&utm_medium=rss&utm_campaign=breaking-news-update-the-evangelical-files-southern-baptist-church-leader-and-southeastern-baptist-seminary-board-chairman-was-released-from-jail-on-december-10-2026-after-posting-a-2-million-se",
-      "summary": "P.S. Whyte says he does not believe pedophiles — child rapers — will be in Heaven, because they will be The post BREAKING NEWS UPDATE! THE EVANGELICAL FILES: Southern Baptist Church Leader and Southeastern Baptist Seminary Board Chairman was released from…",
-      "outlet": "Black Christian News Network",
-      "outlet_url": "",
-      "source_feed": "Black Christian News Network",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T15:55:26Z",
-      "first_seen": "2026-12-23T20:02:46Z",
-      "image": {
-        "url": "https://blackchristiannews.com/wp-content/uploads/2026/12/image-3498b226.png",
-        "via": "og:image"
       },
       "breaking": false,
       "breaking_expires_at": null
