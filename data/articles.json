@@ -1,8 +1,327 @@
 {
-  "generated_at": "2026-12-30T03:52:22Z",
+  "generated_at": "2026-12-30T08:12:45Z",
   "story_count": 600,
-  "with_photo": 438,
+  "with_photo": 437,
   "items": [
+    {
+      "id": "b958516f555eb7ed",
+      "title": "Michigan’s oldest Quran, family Bibles: New lawmakers on the books they will be sworn in on",
+      "link": "https://religionnews.com/2026/12/30/michigans-oldest-quran-family-bibles-new-congress-members-on-the-book-they-will-use-for-the-congressional-oath/",
+      "summary": "(RNS) – While throughout history, many US lawmakers have used Bibles, there are no restrictions on the texts Congress members can use for their oath of office.",
+      "outlet": "Religion News Service",
+      "outlet_url": "",
+      "source_feed": "Religion News Service",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-30T08:05:35Z",
+      "first_seen": "2026-12-30T08:12:45Z",
+      "image": {
+        "url": "https://media.religionnews.com/uploads/2026/12/webRNS-Abdul-El-Sayed-swearing-in-book-20261229-807x422.jpg",
+        "via": "content:encoded"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "20cf181025c57670",
+      "title": "The top religion news stories of 2026",
+      "link": "https://religionnews.com/2026/12/30/the-top-religion-news-stories-of-2026/",
+      "summary": "(RNS) — A US pope clashed with the president, Muslim Americans made historic political gains and AI brought religious leaders and Silicon Valley into an uneasy dialogue.",
+      "outlet": "Religion News Service",
+      "outlet_url": "",
+      "source_feed": "Religion News Service",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-30T08:05:24Z",
+      "first_seen": "2026-12-30T08:12:45Z",
+      "image": {
+        "url": "http://religionnews.com/wp-content/uploads/2026/05/webRNS-Leo-Encyclical-AI-807x538.jpg",
+        "via": "content:encoded"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "951cacfe767b8517",
+      "title": "Prince Harry and Meghan Reportedly Eye Australian Home as William Rift Threatens Awkward Royal Encounter",
+      "link": "https://www.jubileecast.com/articles/42414/20261230/prince-harry-and-meghan-reportedly-eye-australian-home-as-william-rift-threatens-awkward-royal-encounter.htm",
+      "summary": "Prince Harry and Meghan Reportedly Eye Australian Home as William Rift Threatens Awkward Royal Encounter",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-30T06:28:39Z",
+      "first_seen": "2026-12-30T08:12:45Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/15885/prince-harry-and-meghan-markle.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "8090d679d47402bf",
+      "title": "Marvel Fans May Have Been Fooled as Viral ‘Avengers: Secret Wars’ Trailer Raises Major Red Flags",
+      "link": "https://www.jubileecast.com/articles/42413/20261230/marvel-fans-may-have-been-fooled-as-viral-avengers-secret-wars-trailer-raises-major-red-flags.htm",
+      "summary": "Marvel Fans May Have Been Fooled as Viral ‘Avengers: Secret Wars’ Trailer Raises Major Red Flags",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-30T06:23:52Z",
+      "first_seen": "2026-12-30T08:12:45Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33153/avengers-secret-wars.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "39c57c8fea44b7f2",
+      "title": "CeCe Winans’ Church Breaks Silence on Son’s Sudden Resignation",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbW1GYkRtUjBHQXVDSHVwUl9TczhKMUZOZE5SMGxoLU1hNDVrT1p2SGNKTkNWd3JPQnN1S0NEeWx0RWs2UVBTSnUyUFpiWXk1NHV1QjZQTzI2QWVCOUQ3LTl0WFZ4cDVXVTJfWF8xODBIQmJIOTZxYldBdHBFblVTLXgzNFRBTGwza0JWaU9EYkpDa1BVY0N5Qm9SQXdrZ1E5eXA3MGNkUlptTUFiamN4T2NiRHotS0Yz?oc=5",
+      "summary": "CeCe Winans’ Church Breaks Silence on Son’s Sudden Resignation JubileeCast",
+      "outlet": "JubileeCast",
+      "outlet_url": "https://www.jubileecast.com",
+      "source_feed": "Google News: CeCe Winans",
+      "tier": 1,
+      "category": "artist",
+      "published": "2026-12-30T06:18:00Z",
+      "first_seen": "2026-12-30T08:12:45Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33270/alvin-love-iii.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "291f0c07df3969df",
+      "title": "Mike Epps Apologizes to T.D. Jakes After His Netflix Character Declares the Bishop Will Never Enter Heaven",
+      "link": "https://www.jubileecast.com/articles/42411/20261230/mike-epps-apologizes-to-t-d-jakes-after-his-netflix-character-declares-the-bishop-will-never-enter-heaven.htm",
+      "summary": "Mike Epps Apologizes to T.D. Jakes After His Netflix Character Declares the Bishop Will Never Enter Heaven",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-30T06:17:16Z",
+      "first_seen": "2026-12-30T08:12:45Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33235/mike-epps.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "5e7cb993973c01bb",
+      "title": "DC Talk’s Kevin Max Takes Pregnant Wife to Disturbing Horror Film Featuring Child Abuse, Then Shares Unexpected Message About Jesus",
+      "link": "https://www.jubileecast.com/articles/42410/20261230/dc-talk-s-kevin-max-takes-pregnant-wife-to-disturbing-horror-film-featuring-child-abuse-then-shares-unexpected-message-about-jesus.htm",
+      "summary": "DC Talk’s Kevin Max Takes Pregnant Wife to Disturbing Horror Film Featuring Child Abuse, Then Shares Unexpected Message About Jesus",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-30T06:12:34Z",
+      "first_seen": "2026-12-30T08:12:45Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/20226/kevin-max.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "d9f56d91de681c70",
+      "title": "Taylor Swift Reveals She Quietly Walked Away From Social Media Algorithms Years Ago",
+      "link": "https://www.jubileecast.com/articles/42409/20261230/taylor-swift-reveals-she-quietly-walked-away-from-social-media-algorithms-years-ago.htm",
+      "summary": "Taylor Swift Reveals She Quietly Walked Away From Social Media Algorithms Years Ago",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-30T06:09:27Z",
+      "first_seen": "2026-12-30T08:12:45Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32372/taylor-swift.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "720f379a55882648",
+      "title": "Céline Dion to Reveal How Close She Came to Losing Her Career Forever in Explosive New Documentary",
+      "link": "https://www.jubileecast.com/articles/42408/20261230/céline-dion-to-reveal-how-close-she-came-to-losing-her-career-forever-in-explosive-new-documentary.htm",
+      "summary": "Céline Dion to Reveal How Close She Came to Losing Her Career Forever in Explosive New Documentary",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-30T06:03:28Z",
+      "first_seen": "2026-12-30T08:12:45Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/30806/celine-dion.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "f6553734f75030d4",
+      "title": "Candace Cameron Bure Reveals Eating Disorder Thoughts Still Haunt Her After Decades-Long Struggle",
+      "link": "https://www.jubileecast.com/articles/42407/20261230/candace-cameron-bure-reveals-eating-disorder-thoughts-still-haunt-her-after-decades-long-struggle.htm",
+      "summary": "Christian Actress Candace Cameron Bure Reveals Eating Disorder Thoughts Still Haunt Her After Decades-Long Struggle",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-30T06:00:56Z",
+      "first_seen": "2026-12-30T08:12:45Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32340/candace-cameron-bure.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "b3ff90a28240e921",
+      "title": "St. Meinrad receives $2.5 milliiom grant to launch fellowship for young adults on faith and AI",
+      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOT0RaNTkxR2NUWV9wUmo4RThYeG9TckxQOVF2d2ZOZXZ3UnNrd0p4djJ3dmRraXM3NE5tODVrNFR3bkNmVTRRVGJhWjN1UUN6Mmk4OUphc0kwOTFOaVRBempHRmJUajlOazI0SWwwTXpvUHhiS1VKZXVBOG5YRG1wY3JfQ2U5MFJpUkxfYmhLN2R3S3J2TUFqNmlTY3ZJT0tSc1FrSlhfTWVveDBGUlpZMTUyOU1sWml6SFM1eVl1VmJSOE05cnpiaUR5MHp0Q0FEX3NHRlBTNVMxMjA1RW0wczBjbkpjODE0bFpmd1FsRXI1emNmQUFpTTVOVFFGTWcyMTI2SEtjaFQxSG1yUWdGdjlqMkZDQk5ZV1NVQUd0MFFZRExSeWVsYnVuREY?oc=5",
+      "summary": "St. Meinrad receives $2.5 milliiom grant to launch fellowship for young adults on faith and AI Dubois County Herald",
+      "outlet": "Dubois County Herald",
+      "outlet_url": "https://www.duboiscountyherald.com",
+      "source_feed": "Google News: faith and AI",
+      "tier": 1,
+      "category": "tech",
+      "published": "2026-12-30T06:00:00Z",
+      "first_seen": "2026-12-30T08:12:45Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-30T08:12:45Z"
+    },
+    {
+      "id": "b14b8bdeb86fd85c",
+      "title": "Mazzy Star's Suki Ewers Dies at 66, Leaving Hope Sandoval as Band’s Only Surviving Original Member",
+      "link": "https://www.jubileecast.com/articles/42406/20261230/mazzy-star-tragedy-suki-ewers-dies-at-66-leaving-hope-sandoval-as-band-s-only-surviving-original-member.htm",
+      "summary": "Mazzy Star Tragedy: Suki Ewers Dies at 66, Leaving Hope Sandoval as Band’s Only Surviving Original Member",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-30T05:54:58Z",
+      "first_seen": "2026-12-30T08:12:45Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33280/suki-ewers.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "030489376e0322b0",
+      "title": "In Leaked Audio, Meta AI Chief Alexandr Wang Calls Humans ‘So Stupid and Retards’ Says AI Will Be Better at Making Money and Building Businesses; Wang Apologizes for His Language",
+      "link": "https://blackchristiannews.com/in-leaked-audio-meta-ai-chief-alexandr-wang-calls-humans-so-stupid-and-retards-says-ai-will-be-better-at-making-money-and-building-businesses-wang-apologizes-for-his-language/?utm_source=rss&utm_medium=rss&utm_campaign=in-leaked-audio-meta-ai-chief-alexandr-wang-calls-humans-so-stupid-and-retards-says-ai-will-be-better-at-making-money-and-building-businesses-wang-apologizes-for-his-language",
+      "summary": "Meta’s chief AI officer, Alexandr Wang, has apologized for his language after The New York Times published excerpts from a The post In Leaked Audio, Meta AI Chief Alexandr Wang Calls Humans ‘So Stupid and Retards’ Says AI Will Be Better at Making Money and…",
+      "outlet": "Black Christian News Network",
+      "outlet_url": "",
+      "source_feed": "Black Christian News Network",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-30T05:54:35Z",
+      "first_seen": "2026-12-30T08:12:45Z",
+      "image": {
+        "url": "https://blackchristiannews.com/wp-content/uploads/2026/12/wang.jpg",
+        "via": "og:image"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "2d441ec933163794",
+      "title": "Texas District Attorney Declines to Prosecute Christian Authors Heather Thompson Day (Former Christianity Today Podcaster) and Seth Day (Former Assistant Professor of Psychology at Southwestern Adventist University) for Child Abuse Charges in Cleburne, Texas",
+      "link": "https://blackchristiannews.com/texas-district-attorney-declines-to-prosecute-christian-authors-seth-day-and-heather-thompson-day/?utm_source=rss&utm_medium=rss&utm_campaign=texas-district-attorney-declines-to-prosecute-christian-authors-seth-day-and-heather-thompson-day",
+      "summary": "It is a sad, strange story, and for now, the legal part has ended in silence—with charges dropped and no The post Texas District Attorney Declines to Prosecute Christian Authors Heather Thompson Day (Former Christianity Today Podcaster) and Seth Day (Former…",
+      "outlet": "Black Christian News Network",
+      "outlet_url": "",
+      "source_feed": "Black Christian News Network",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-30T05:50:04Z",
+      "first_seen": "2026-12-30T08:12:45Z",
+      "image": {
+        "url": "https://blackchristiannews.com/wp-content/uploads/2026/12/Heather-Seth-Day.jpeg",
+        "via": "og:image"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "ccc06da2c19910d4",
+      "title": "New year, new creation: What the Bible says about real change",
+      "link": "https://www.christianpost.com/voices/new-year-new-creation-what-the-bible-says-about-real-change.html",
+      "summary": "The new year is more than a turn of the calendar page. For believers in Jesus Christ, it's a reminder of the renewal they can live out every day.",
+      "outlet": "The Christian Post",
+      "outlet_url": "",
+      "source_feed": "The Christian Post",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-30T05:01:40Z",
+      "first_seen": "2026-12-30T08:12:45Z",
+      "image": {
+        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273274_w_550_367.jpg?v=20261229234928",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "4bf2d1c1d9072ee6",
+      "title": "9 states that shut the door on Trump's Federal Scholarship Tax Credit program",
+      "link": "https://www.christianpost.com/news/9-states-that-shut-the-door-on-trumps-scholarship-tax-credit.html",
+      "summary": "With just days left in 2026, the Jan. 1, 2027, deadline for states to opt in to the Federal Scholarship Tax Credit (FSTC) program, also known as the Education Freedom Tax Credit, is fast approaching. Here are the nine states that have declined to opt in to…",
+      "outlet": "The Christian Post",
+      "outlet_url": "",
+      "source_feed": "The Christian Post",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-30T05:00:38Z",
+      "first_seen": "2026-12-30T08:12:45Z",
+      "image": {
+        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273267_w_550_366_577_120.jpg?v=20261229234849",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "5a8d0d4d25fcef8a",
+      "title": "Watch The Black Church in Detroit series looks ahead to 2027, “Faith in Detroit” | American Black Journal Season 54",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcXcyR2xsRXlSUTl5VWpEbVNGTjhlcDYtbF9KdmtqTmVrUmZFc3RXZlJ0VVdHem5lekk5LXJDSE44eUgxaTNvX0FzQzU1WE51dVdTWG5RdXIxcFhjNWFoaWpMdVFpZmJWdmxxcmVuaDNVM21oU2pfZmw3Z21wOWQwWG5vWE52d0xBQWdkVUZkWkhJOUdEMWltRUtYeEdxWGZkUDdoMmROd0l2S2FuQTIyN2xvclZ6YUc2UThhUkpQUG1UQktwTFpCbG9PbWk5UGZJMVQ4MjlYNlQ?oc=5",
+      "summary": "Watch The Black Church in Detroit series looks ahead to 2027, “Faith in Detroit” | American Black Journal Season 54 PBS SoCal",
+      "outlet": "PBS SoCal",
+      "outlet_url": "https://www.pbssocal.org",
+      "source_feed": "Google News: Black church",
+      "tier": 1,
+      "category": "church",
+      "published": "2026-12-30T04:28:07Z",
+      "first_seen": "2026-12-30T08:12:45Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-30T08:12:45Z"
+    },
     {
       "id": "a72aed13a5fffd79",
       "title": "Florida bishops, various Catholic groups urge prayers for Cuba",
@@ -332,6 +651,23 @@
       "breaking": false,
       "breaking_expires_at": null,
       "image_tried": "2026-12-29T23:51:44Z"
+    },
+    {
+      "id": "3d03262c3b6123f7",
+      "title": "'AI Pastor' Justin Lester Explains Why Christians Should Embrace Artificial Intelligence, Not Fear It",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU3U0WVhHZmM5S2lRXzFQM1l3b3FmLUxoa0pKTUt2ckJOV1ZBN3RZM0Y5eE9rcnVlXy1hbFU5a0pZWDVCMTZaWndJWW1NajFoTGM4TFdCWFhfUThNRXlnaEdlMlNrYllLWFJLSkxIZzNaQ0JvMjh2MGZuTTUxSWdMdU54dHJRbXVoNzk3WFU4czJEUEo3NERLSmo2aWo2RXpjTDVTdkh1eE9Ob203MWFKWFZQTE9lSDBGT08xV3hKTzZZN2M2NWNWVE4zNkFsREdl?oc=5",
+      "summary": "'AI Pastor' Justin Lester Explains Why Christians Should Embrace Artificial Intelligence, Not Fear It Crosswalk.com",
+      "outlet": "Crosswalk.com",
+      "outlet_url": "https://www.crosswalk.com",
+      "source_feed": "Google News: faith and AI",
+      "tier": 1,
+      "category": "tech",
+      "published": "2026-12-29T19:46:00Z",
+      "first_seen": "2026-12-30T08:12:45Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-30T08:12:45Z"
     },
     {
       "id": "3062eb22489ee14e",
@@ -5493,7 +5829,7 @@
       "image": null,
       "breaking": true,
       "breaking_expires_at": "2026-12-27T18:14:56Z",
-      "image_tried": "2026-12-27T06:14:56Z"
+      "image_tried": "2026-12-30T08:12:45Z"
     },
     {
       "id": "3f7d36f5543e004a",
@@ -5709,7 +6045,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-27T06:14:56Z"
+      "image_tried": "2026-12-30T08:12:45Z"
     },
     {
       "id": "47987a95de92935f",
@@ -10191,7 +10527,7 @@
       "image": null,
       "breaking": true,
       "breaking_expires_at": "2026-12-24T16:35:56Z",
-      "image_tried": "2026-12-27T06:14:56Z"
+      "image_tried": "2026-12-30T08:12:45Z"
     },
     {
       "id": "de00dfac0e992bba",
@@ -10227,7 +10563,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-27T06:14:56Z"
+      "image_tried": "2026-12-30T08:12:45Z"
     },
     {
       "id": "6a71e37bf1526a2e",
@@ -10318,7 +10654,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-27T06:14:56Z"
+      "image_tried": "2026-12-30T08:12:45Z"
     },
     {
       "id": "0af1883a20c9cd97",
@@ -10335,7 +10671,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-27T06:14:56Z"
+      "image_tried": "2026-12-30T08:12:45Z"
     },
     {
       "id": "fcfe9ab33a7db53d",
@@ -10481,7 +10817,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-27T06:14:56Z"
+      "image_tried": "2026-12-30T08:12:45Z"
     },
     {
       "id": "c5bcbfd356dc3e47",
@@ -10644,7 +10980,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-27T06:14:56Z"
+      "image_tried": "2026-12-30T08:12:45Z"
     },
     {
       "id": "a58be9f04248c4c0",
@@ -10736,344 +11072,6 @@
       "first_seen": "2026-12-23T20:02:46Z",
       "image": {
         "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/29470/king-charles-iii.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "7fc5ec4c88e5a7af",
-      "title": "Proposals in Scotland could end Christmas carols in school assemblies, group warns",
-      "link": "https://www.christianpost.com/news/proposals-in-scotland-could-end-christmas-carols-in-school-shows.html",
-      "summary": "Scottish schools could ban Christmas carols from assemblies under new government proposals, rights group Christian Concern warned on Tuesday (Dec. 22).",
-      "outlet": "The Christian Post",
-      "outlet_url": "",
-      "source_feed": "The Christian Post",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T19:24:00Z",
-      "first_seen": "2026-12-23T23:37:36Z",
-      "image": {
-        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273226_w_550_309_549_285.jpg?v=20261223142914",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "a3f81229dc9116d2",
-      "title": "Spiritual abuse difficult to define, psychologist says",
-      "link": "https://www.ewtnnews.com/world/europe/spiritual-abuse-difficult-to-define-psychologist-says",
-      "summary": "Miguel Perlado said the border between a healthy spirituality and an abusive one depends on the way in which authority is exercised, identifying several warning signs of spiritual abuse.",
-      "outlet": "Catholic News Agency",
-      "outlet_url": "",
-      "source_feed": "Catholic News Agency",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T19:23:58Z",
-      "first_seen": "2026-12-23T20:02:46Z",
-      "image": {
-        "url": "https://cdn.ewtn.com/v1/1d66f20e-9279-442b-97b3-32727b5d5777?f=auto",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "fa2cac0873a29fa4",
-      "title": "Ancient Egyptian Tombs Reveal New Clues About Pharaoh Linked to Moses",
-      "link": "https://mycharisma.com/news/ancient-egyptian-tombs-reveal-new-clues-about-pharaoh-linked-to-moses/",
-      "summary": "Thousands of years after Moses confronted Pharaoh with the power of the living God, a stunning archaeological discovery is bringing renewed attention to the Egyptian dynasty often associated with the biblical Exodus. As reported by the Daily Mail…",
-      "outlet": "Charisma News",
-      "outlet_url": "",
-      "source_feed": "Charisma News",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T19:10:12Z",
-      "first_seen": "2026-12-23T20:02:46Z",
-      "image": {
-        "url": "https://mycharisma.com/wp-content/uploads/2026/06/Screenshot-2026-06-09-120634.png",
-        "via": "content:encoded"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "da4edd3a443193b7",
-      "title": "Boy Accused of Killing NYC Chef Jacky Liang at Age 12 Allegedly Threatened Classmate With Knife at 10 — Father Says School Could Have Prevented Chef’s Death",
-      "link": "https://www.jubileecast.com/articles/42202/20261223/boy-accused-of-killing-nyc-chef-jacky-liang-at-age-12-allegedly-threatened-classmate-with-knife-at-10-—-father-says-school-could-have-prevented-chef-s-death.htm",
-      "summary": "Boy Accused of Killing NYC Chef Jacky Liang at Age 12 Allegedly Threatened Classmate With Knife at 10 — Father Says School Could Have Prevented Chef’s Death",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T19:04:32Z",
-      "first_seen": "2026-12-23T20:02:46Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33025/jacky-liang.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "4faef4926630b6ba",
-      "title": "Washington megachurch Pursuit expands to historic Seattle church accused of failing abuse victims in $24 million lawsuit",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMFY4TDNUZ1VDZkVtb3BtQ1RRdE51cy1lMDhwdXFXck4tV3lhcUNCcE01TTl3Q2hXTzNZLVZKU2FxRkEyaUd6VUZNM01QMXg1ejhQWGRXaE5sU1JjMUZSOXZPUFJBcEMxOWxDcGw2Zk5sbWU5NnVTdXV6YjNrTnRwQ1E2c3c4Wnh0dFl6R0dBZzFtZ3I2S1ZVUjJWblhCTDVkSV9QQ3FVbmx4SkpsZ2xLZko0TWRKNUQtemZoeUwzRUV6TEl4bk96YWRDbGM3RlJLbGs3OWdiNUFSYVk?oc=5",
-      "summary": "Washington megachurch Pursuit expands to historic Seattle church accused of failing abuse victims in $24 million lawsuit The Roys Report",
-      "outlet": "The Roys Report",
-      "outlet_url": "https://roysreport.com",
-      "source_feed": "Google News: megachurch",
-      "tier": 1,
-      "category": "church",
-      "published": "2026-12-23T19:02:12Z",
-      "first_seen": "2026-12-23T20:02:46Z",
-      "image": null,
-      "breaking": true,
-      "breaking_expires_at": "2026-12-24T08:02:46Z",
-      "image_tried": "2026-12-29T23:51:44Z"
-    },
-    {
-      "id": "2787fc49250fcd8b",
-      "title": "Leonardo DiCaprio Walks Away From Huge Payday as Brad Pitt’s Netflix Sequel Brings Sharon Tate Back From the Dead",
-      "link": "https://www.jubileecast.com/articles/42201/20261223/leonardo-dicaprio-walks-away-from-huge-payday-as-brad-pitt-s-netflix-sequel-brings-sharon-tate-back-from-the-dead.htm",
-      "summary": "Leonardo DiCaprio Walks Away From Huge Payday as Brad Pitt’s Netflix Sequel Brings Sharon Tate Back From the Dead",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T18:55:12Z",
-      "first_seen": "2026-12-23T20:02:46Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/31351/brad-pitt.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "db7c3b1dff7ae7fb",
-      "title": "Taylor Swift Reportedly Hands Out $800 in Cash to Stadium Workers as Christmas Gifts After Chiefs’ Loss to Patriots",
-      "link": "https://www.jubileecast.com/articles/42200/20261223/taylor-swift-reportedly-hands-out-800-in-cash-to-stadium-workers-as-christmas-gifts-after-chiefs-loss-to-patriots.htm",
-      "summary": "Taylor Swift Reportedly Hands Out $800 in Cash to Stadium Workers as Christmas Gifts After Chiefs’ Loss to Patriots",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T18:42:00Z",
-      "first_seen": "2026-12-23T20:02:46Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33172/taylor-swift.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "68968782adf19685",
-      "title": "Connoisseur Media’s 94.3 WQCM Flips To Christian AC Following Sale",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUzVCMTBPX2RUUzBmQUJGaTZQWGZFVHdQT3pjb1dZVVEyenZIN19EWjBpdVppZzB6VS1TZlBoUnJGQllMSmdBZ1NsS0s5SzZwUFNoMHY1Ull6UXM0UGxfcnVxcXBtYmJmZms3ZmM5b2pJNXFpc1d1bkJNRDFRaWFmWVcxT0hDdE0?oc=5",
-      "summary": "Connoisseur Media’s 94.3 WQCM Flips To Christian AC Following Sale Barrett Media",
-      "outlet": "Barrett Media",
-      "outlet_url": "https://barrettmedia.com",
-      "source_feed": "Google News: Christian music",
-      "tier": 1,
-      "category": "christian-music",
-      "published": "2026-12-23T18:40:15Z",
-      "first_seen": "2026-12-27T19:54:32Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-27T19:54:32Z"
-    },
-    {
-      "id": "512757b33c88b5c0",
-      "title": "Pope Leo XIV speaks with Zelenskyy, voices hope for lasting ceasefire",
-      "link": "https://www.ewtnnews.com/vatican/pope-leo-xiv-speaks-with-zelenskyy-voices-hope-for-lasting-ceasefire",
-      "summary": "The pope expressed solidarity with the Ukrainian people and welcomed the humanitarian operation in Oleshky ahead of Christmas.",
-      "outlet": "Catholic News Agency",
-      "outlet_url": "",
-      "source_feed": "Catholic News Agency",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T18:38:14Z",
-      "first_seen": "2026-12-23T20:02:46Z",
-      "image": {
-        "url": "https://cdn.ewtn.com/v1/images/zelen.dec.9.2025?f=auto",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "7bd47f40a37a6173",
-      "title": "Jim Putman, senior pastor of Real Life Ministries, is charged with poaching",
-      "link": "https://www.christianpost.com/news/jim-putman-pastor-of-real-life-ministries-charged-with-poaching.html",
-      "summary": "Jim Putman, founder and senior pastor of the multi-campus Real Life Ministries in Idaho, is currently facing multiple charges for illegal hunting using bait and an illegal weapon.",
-      "outlet": "The Christian Post",
-      "outlet_url": "",
-      "source_feed": "The Christian Post",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-23T18:38:00Z",
-      "first_seen": "2026-12-23T20:02:46Z",
-      "image": {
-        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273225_w_550_324.jpg?v=20261223133909",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "98cbb9dc244e86ed",
-      "title": "Aled Jones Was Never Meant to Record “Walking in the Air” — The Surprising Story Behind the Christmas Classic 40 Years Later",
-      "link": "https://www.jubileecast.com/articles/42199/20261223/aled-jones-was-never-meant-to-record-walking-in-the-air-—-the-surprising-story-behind-the-christmas-classic-40-years-later.htm",
-      "summary": "Aled Jones Was Never Meant to Record “Walking in the Air” — The Surprising Story Behind the Christmas Classic 40 Years Later",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T18:37:46Z",
-      "first_seen": "2026-12-23T18:33:46Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33199/aled-jones.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "a7bf4c51abd6756c",
-      "title": "CBS to Ring in 2027 With a Song About Jesus as ABC Prepares Historic ‘American Idol’ Surprise",
-      "link": "https://www.jubileecast.com/articles/42198/20261223/cbs-to-ring-in-2027-with-a-song-about-jesus-as-abc-prepares-historic-american-idol-surprise.htm",
-      "summary": "CBS to Ring in 2027 With a Song About Jesus as ABC Prepares Historic ‘American Idol’ Surprise",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T18:34:43Z",
-      "first_seen": "2026-12-23T18:33:46Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/14795/chris-blue.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "79e28ff7676d5451",
-      "title": "Has Shannon Brown Been Found? Monica Reveals Years of Alleged Abuse as Family Searches for Former NBA Champion Ahead of Christmas",
-      "link": "https://www.jubileecast.com/articles/42197/20261223/has-shannon-brown-been-found-monica-reveals-years-of-alleged-abuse-as-family-searches-for-former-nba-champion-ahead-of-christmas.htm",
-      "summary": "Has Shannon Brown Been Found? Monica Reveals Years of Alleged Abuse as Family Searches for Former NBA Champion Ahead of Christmas",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T18:30:41Z",
-      "first_seen": "2026-12-23T18:33:46Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33188/monica.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "180b75faf7e9f97b",
-      "title": "Clint Eastwood Vanished From the Public Eye Nearly Three Years Before His Death — The Surprising Reason Behind His Final Appearance",
-      "link": "https://www.jubileecast.com/articles/42196/20261223/clint-eastwood-vanished-from-the-public-eye-nearly-three-years-before-his-death-—-the-surprising-reason-behind-his-final-appearance.htm",
-      "summary": "Clint Eastwood Vanished From the Public Eye Nearly Three Years Before His Death — The Surprising Reason Behind His Final Appearance",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T18:27:54Z",
-      "first_seen": "2026-12-23T18:33:46Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33186/clint-eastwood.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "7b51f0ff83e43737",
-      "title": "Kanye West Drops Wedding Bombshell After Four Years of Marriage to Bianca Censori — Was Kim Kardashian Behind the Lavish Celebration?",
-      "link": "https://www.jubileecast.com/articles/42195/20261223/kanye-west-drops-wedding-bombshell-after-four-years-of-marriage-to-bianca-censori-—-was-kim-kardashian-behind-the-lavish-celebration.htm",
-      "summary": "Kanye West Drops Wedding Bombshell After Four Years of Marriage to Bianca Censori — Was Kim Kardashian Behind the Lavish Celebration?",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T18:26:20Z",
-      "first_seen": "2026-12-23T18:33:46Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33179/bianca-censori-and-kanye-west.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "9a070565e01c7ff5",
-      "title": "\"Godspeed, Old Friend\": Nancy Sinatra Remembers Her 50-Year Friendship With Frankie Valli",
-      "link": "https://www.jubileecast.com/articles/42194/20261223/nancy-sinatra-frankie-valli-friendship-tribute.htm",
-      "summary": "\"Godspeed, Old Friend\": Nancy Sinatra Remembers Her 50-Year Friendship With Frankie Valli",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T18:11:06Z",
-      "first_seen": "2026-12-23T18:33:46Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33198/nancy-sinatra-and-frankie-vallie.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "a1d2ccc80f4309d0",
-      "title": "Will There Be an Avengers: Doomsday Director's Cut? Joe Russo Gives a Clear Answer",
-      "link": "https://www.jubileecast.com/articles/42193/20261223/avengers-doomsday-directors-cut-joe-russo-answer.htm",
-      "summary": "Will There Be an Avengers: Doomsday Director's Cut? Joe Russo Gives a Clear Answer",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T18:04:33Z",
-      "first_seen": "2026-12-23T18:33:46Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33120/dr-doom.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "ba1a31cc463a80b8",
-      "title": "Tim McGraw Shares His Family's Christmas Eve Tradition: \"Love Pouring Through the House\"",
-      "link": "https://www.jubileecast.com/articles/42192/20261223/tim-mcgraw-christmas-eve-tradition-spaghetti-faith-hill.htm",
-      "summary": "Tim McGraw Shares His Family's Christmas Eve Tradition: \"Love Pouring Through the House\"",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T18:01:21Z",
-      "first_seen": "2026-12-23T18:33:46Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/14462/tim-mcgraw-and-faith-hill.jpg",
         "via": "media:content"
       },
       "breaking": false,
