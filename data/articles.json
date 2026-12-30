@@ -1,8 +1,177 @@
 {
-  "generated_at": "2026-12-30T19:51:18Z",
+  "generated_at": "2026-12-30T22:16:36Z",
   "story_count": 600,
-  "with_photo": 447,
+  "with_photo": 449,
   "items": [
+    {
+      "id": "baf69196c5701da7",
+      "title": "Lyon, France, church fire: 2 suspects sought after blaze damages Catholic parish",
+      "link": "https://www.ewtnnews.com/world/europe/lyon-france-church-fire-2-suspects-sought-after-blaze-damages-catholic-parish",
+      "summary": "Parishioners gathered for Mass the morning after the fire with questions about what happened, and their priest has since been receiving many messages of support.",
+      "outlet": "Catholic News Agency",
+      "outlet_url": "",
+      "source_feed": "Catholic News Agency",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-30T21:50:13Z",
+      "first_seen": "2026-12-30T22:16:36Z",
+      "image": {
+        "url": "https://cdn.ewtn.com/v1/4631f572-0870-422c-8363-6854b5c0361f?f=auto",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "c00a674606b2f011",
+      "title": "Uri Regev Refuses To Abandon Hope for a Liberal Israel",
+      "link": "https://religionnews.com/2026/12/30/uri-regev-refuses-to-abandon-hope-for-a-liberal-israel/",
+      "summary": "Thomas Paine could have been describing Israel: ‘These are the times that try men’s souls.’ Rabbi Uri Regev shows us what precisely is at stake.",
+      "outlet": "Religion News Service",
+      "outlet_url": "",
+      "source_feed": "Religion News Service",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-30T21:27:51Z",
+      "first_seen": "2026-12-30T22:16:36Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-30T22:16:36Z"
+    },
+    {
+      "id": "855860edf6174a80",
+      "title": "‘Seinfeld’ Actor Barry Cutler Went to Hospital for a Gallstone and Never Came Home — Family Reveals Tragic Cause of Death",
+      "link": "https://www.jubileecast.com/articles/42437/20261230/seinfeld-actor-barry-cutler-went-to-hospital-for-a-gallstone-and-never-came-home-—-family-reveals-tragic-cause-of-death.htm",
+      "summary": "‘Seinfeld’ Actor Barry Cutler Went to Hospital for a Gallstone and Never Came Home — Family Reveals Tragic Cause of Death",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-30T21:20:50Z",
+      "first_seen": "2026-12-30T22:16:36Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33279/barry-cutler.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "29561eaa3c6b4d99",
+      "title": "Parents' fight against school district's overnight rooming policy revived by appeals court",
+      "link": "https://www.christianpost.com/news/parents-lawsuit-over-overnight-rooming-policy-revived-in-court.html",
+      "summary": "A federal appellate court has reversed a lower court decision siding against parents challenging a Colorado school district’s policy allowing trans-identified students to share sleeping arrangements on overnight school trips with students who share their…",
+      "outlet": "The Christian Post",
+      "outlet_url": "",
+      "source_feed": "The Christian Post",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-30T21:13:00Z",
+      "first_seen": "2026-12-30T22:16:36Z",
+      "image": {
+        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273286_w_550_309.jpg?v=20261230161354",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "00ca98af47603eff",
+      "title": "Laid to rest in Philadelphia, Cardinal Rigali hailed as ‘genuine Churchman’ fully devoted to Christ",
+      "link": "https://www.ewtnnews.com/world/us/in-philadelphia-cardinal-rigali-is-laid-to-rest",
+      "summary": "The late cardinal “now shares fully into the incorporation of the paschal mystery of Jesus,” Cardinal Timothy Dolan said at his funeral Mass on Dec. 30.",
+      "outlet": "Catholic News Agency",
+      "outlet_url": "",
+      "source_feed": "Catholic News Agency",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-30T20:42:35Z",
+      "first_seen": "2026-12-30T22:16:36Z",
+      "image": {
+        "url": "https://cdn.ewtn.com/v1/91be1edd-cca2-4d5a-afc9-cd3ca21d2121?f=auto",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "d9627ae8cccbc145",
+      "title": "Jennifer Welch explains laughing about desecrating Charlie Kirk's body: 'I love blasphemy'",
+      "link": "https://www.christianpost.com/news/jennifer-welch-defends-laughing-about-desecrating-charlie-kirk.html",
+      "summary": "Liberal podcast host Jennifer Welch recently discussed the firestorm of backlash she faced in November for laughing at a joke about desecrating the late Turning Point USA founder Charlie Kirk's corpse.",
+      "outlet": "The Christian Post",
+      "outlet_url": "",
+      "source_feed": "The Christian Post",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-30T20:30:00Z",
+      "first_seen": "2026-12-30T22:16:36Z",
+      "image": {
+        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273284_w_550_309.jpg?v=20261230153053",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "7f7b6a725b243495",
+      "title": "This year, Pope Leo XIV stepped into his own, but major tests await in 2027",
+      "link": "https://religionnews.com/2026/12/30/this-year-pope-leo-xiv-stepped-into-his-own-but-major-tests-await-in-2027/",
+      "summary": "VATICAN CITY (RNS) — After taking on Trump, confronting the AI revolution and drawing millions of faithful, Pope Leo XIV faces a year that could test his leadership on clerical abuse, Vatican reform and set the stage for a possible homecoming visit for the…",
+      "outlet": "Religion News Service",
+      "outlet_url": "",
+      "source_feed": "Religion News Service",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-30T20:22:55Z",
+      "first_seen": "2026-12-30T22:16:36Z",
+      "image": {
+        "url": "https://religionnews.com/wp-content/uploads/2026/05/webRNS-Leo-Magnifica-Humanitas2-807x538.jpg",
+        "via": "content:encoded"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "90f3ae5ef0b8a82e",
+      "title": "Liberal Hate Barrage Backfires as Christian, Pro-America Ranch That Refused Muslim Halal Requests Can’t Fill Orders Fast Enough",
+      "link": "https://mycharisma.com/news/liberal-hate-barrage-backfires-as-christian-pro-america-ranch-that-refused-muslim-halal-requests-cant-fill-orders-fast-enough/",
+      "summary": "A Christian, pro-America ranch in New York state has become a national sensation after publicly taking a stand to reject an Islamic form of butchering animals. Owned by the husband and wife team of Dana and Lauren Cavalea, Freedom Farms became a viral…",
+      "outlet": "Charisma News",
+      "outlet_url": "",
+      "source_feed": "Charisma News",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-30T20:15:26Z",
+      "first_seen": "2026-12-30T22:16:36Z",
+      "image": {
+        "url": "https://mycharisma.com/wp-content/uploads/2026/10/Demon-Slayer-Devotional-428x600.jpg",
+        "via": "content:encoded"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "e27ee5f9de9cd494",
+      "title": "Mexican Cardinal Arizmendi dies at 86",
+      "link": "https://www.ewtnnews.com/world/americas/mexican-cardinal-felipe-arizmendi-esquivel-defender-of-indigenous-peoples-dies",
+      "summary": "Cardinal Felipe Arizmendi, bishop emeritus of San Cristóbal de las Casas, Mexico, died following several weeks of hospitalization.",
+      "outlet": "Catholic News Agency",
+      "outlet_url": "",
+      "source_feed": "Catholic News Agency",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-30T20:01:04Z",
+      "first_seen": "2026-12-30T22:16:36Z",
+      "image": {
+        "url": "https://cdn.ewtn.com/v1/6ac9d221-0b32-4fc9-be40-e2365dc8668c?f=auto",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
     {
       "id": "ab28d0b4552af54d",
       "title": "Dallas Jenkins Reveals His Children Haven’t Always Considered ‘The Chosen’ a Blessing Amid Wife’s Cancer Battle",
@@ -6473,7 +6642,7 @@
       "image": null,
       "breaking": true,
       "breaking_expires_at": "2026-12-28T07:54:32Z",
-      "image_tried": "2026-12-27T19:54:32Z"
+      "image_tried": "2026-12-30T22:16:36Z"
     },
     {
       "id": "5c1c733e3cd3ed2b",
@@ -6490,7 +6659,7 @@
       "image": null,
       "breaking": true,
       "breaking_expires_at": "2026-12-28T07:54:32Z",
-      "image_tried": "2026-12-27T19:54:32Z"
+      "image_tried": "2026-12-30T22:16:36Z"
     },
     {
       "id": "d25361e0a7062adc",
@@ -6600,7 +6769,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-27T19:54:32Z"
+      "image_tried": "2026-12-30T22:16:36Z"
     },
     {
       "id": "5e6aa505306bc750",
@@ -10927,171 +11096,6 @@
       "first_seen": "2026-12-24T23:39:29Z",
       "image": {
         "url": "https://cdn.ewtn.com/v1/3b553724-e3dc-4a09-b6f3-11be3e22149c?f=auto",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "e095c241bcef1fbc",
-      "title": "Brighter Christmas festivities come to Bethlehem this year",
-      "link": "https://www.ewtnnews.com/world/middle-east/christmas-eve-festivities-underway-in-bethlehem",
-      "summary": "Unlike the past three years, when public Christmas festivities in Bethlehem were at first canceled and then permitted but in a more restrained way, the mood this year was more festive and hopeful.",
-      "outlet": "Catholic News Agency",
-      "outlet_url": "",
-      "source_feed": "Catholic News Agency",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-24T18:57:56Z",
-      "first_seen": "2026-12-25T18:13:16Z",
-      "image": {
-        "url": "https://cdn.ewtn.com/v1/3b553724-e3dc-4a09-b6f3-11be3e22149c?f=auto",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "99395e811e3fa7da",
-      "title": "Donnie Wahlberg Gets Emotional at Christmas Remembering Four Family Members He Has Lost",
-      "link": "https://www.jubileecast.com/articles/42234/20261224/donnie-wahlberg-gets-emotional-at-christmas-remembering-four-family-members-he-has-lost.htm",
-      "summary": "Donnie Wahlberg Gets Emotional at Christmas Remembering Four Family Members He Has Lost",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-24T18:55:43Z",
-      "first_seen": "2026-12-24T19:03:09Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33211/donnie-wahlberg.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "b8b25d59739e7151",
-      "title": "What Netflix Didn’t Tell You About Jim Bakker and Jimmy Swaggart — Christian Watchdog Raises Disturbing Questions",
-      "link": "https://www.jubileecast.com/articles/42233/20261224/what-netflix-didn-t-tell-you-about-jim-bakker-and-jimmy-swaggart-—-christian-watchdog-raises-disturbing-questions.htm",
-      "summary": "What Netflix Didn’t Tell You About Jim Bakker and Jimmy Swaggart — Christian Watchdog Raises Disturbing Questions",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-24T18:44:58Z",
-      "first_seen": "2026-12-24T19:03:09Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32866/primetime-preacher.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "dc285147391c0924",
-      "title": "Brandon Lake Apologizes After Fans Accuse Him of Wearing ‘Satanic’ Coat at Chiefs Game",
-      "link": "https://www.jubileecast.com/articles/42232/20261224/brandon-lake-apologizes-after-fans-accuse-him-of-wearing-satanic-coat-at-chiefs-game.htm",
-      "summary": "Brandon Lake Apologizes After Fans Accuse Him of Wearing ‘Satanic’ Coat at Chiefs Game",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-24T18:39:19Z",
-      "first_seen": "2026-12-24T19:03:09Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/31581/brandon-lake.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "1024801f20ac2253",
-      "title": "Hegseth’s religious takeover of the Pentagon has a long back story",
-      "link": "https://religionnews.com/2026/12/24/putting-hegseths-religious-regime-in-context/",
-      "summary": "Defense Secretary Pete Hegseth's effort to infuse religion into the military is part of an evangelical campaign that began 80 years ago.",
-      "outlet": "Religion News Service",
-      "outlet_url": "",
-      "source_feed": "Religion News Service",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-24T18:17:40Z",
-      "first_seen": "2026-12-24T19:03:09Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-27T19:54:32Z"
-    },
-    {
-      "id": "2f619840bbeb92b3",
-      "title": "Grammy-Winning Gospel Icon Yolanda Adams to Champion Texas Southern University's Historic Centennial Celebration",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPamszcU44c05DQXRrSXFYTUtodzhGNG5ybUZHSTh1bTI1dmlXYnZlM0RZRC1Jc2FTdzdBTnZJOWN2Z05DUUphZWlmRDdIZ211YnVhdVJieF9YZG1PVUxIXzZSd2ZEbWJHUHA1RE51Y2lBcTNFSnpnd2traEloQkdRX2xJUXVTOHZnc0Ytc1BsQTZHcmVzMmp3V2Z4algxU2RfOTFKdA?oc=5",
-      "summary": "Grammy-Winning Gospel Icon Yolanda Adams to Champion Texas Southern University's Historic Centennial Celebration Yahoo Finance",
-      "outlet": "Yahoo Finance",
-      "outlet_url": "https://finance.yahoo.com",
-      "source_feed": "Google News: gospel music",
-      "tier": 1,
-      "category": "gospel",
-      "published": "2026-12-24T18:00:00Z",
-      "first_seen": "2026-12-24T19:03:09Z",
-      "image": null,
-      "breaking": true,
-      "breaking_expires_at": "2026-12-25T07:03:09Z",
-      "image_tried": "2026-12-27T19:54:32Z"
-    },
-    {
-      "id": "68a6f10879c2e86d",
-      "title": "Letters to My Young Adult Children, Part 1: A Father’s Letters to His Children — and to a Woke, Deceived, and Unloved Generation",
-      "link": "https://blackchristiannews.com/letters-to-my-young-adult-children-part-1-a-fathers-letters-to-his-children-and-to-a-woke-deceived-and-unloved-generation/?utm_source=rss&utm_medium=rss&utm_campaign=letters-to-my-young-adult-children-part-1-a-fathers-letters-to-his-children-and-to-a-woke-deceived-and-unloved-generation",
-      "summary": "Letters to My Young Adult Children, Part 1, by Daniel Whyte III, is now ready: the Introduction and Letters 1-10, for worried parents and for a woke, deceived, and unloved generation. $2.99 minimum, $4.99 suggested. The post Letters to My Young Adult…",
-      "outlet": "Black Christian News Network",
-      "outlet_url": "",
-      "source_feed": "Black Christian News Network",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-24T17:48:28Z",
-      "first_seen": "2026-12-24T19:03:09Z",
-      "image": {
-        "url": "https://blackchristiannews.com/wp-content/uploads/2026/12/letters-part1-cover-full.jpg",
-        "via": "content:encoded"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "84debbc2b86b80df",
-      "title": "Lil Rel Howery's \"Church Anniversary\" Series: What We Know",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS2pINy1PdlRac3B1NlI2WE1WS3NjcG4zSzZkZGdwY2pJeVY3cGhTQTFSaW1RUkZEMUkxaUNzRTZ1UUZfdURVVGxJcWhGaUR4VWt0WHg1VUN2enZ1U0lYMW94RVgwUEZEVjlIdmZoZkhhVUlmVVdSVVF1XzNuT2xxaFNZb2llY0xfRmxjQWRTSmNFd2NKb3Z4TkVjTndwTW5K?oc=5",
-      "summary": "Lil Rel Howery's \"Church Anniversary\" Series: What We Know EEW Magazine",
-      "outlet": "EEW Magazine",
-      "outlet_url": "https://www.eewmagazineonline.com",
-      "source_feed": "Google News: Black church",
-      "tier": 1,
-      "category": "church",
-      "published": "2026-12-24T16:57:13Z",
-      "first_seen": "2026-12-24T19:03:09Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-27T19:54:32Z"
-    },
-    {
-      "id": "6dc1f30f36f2f7e7",
-      "title": "From Forrest Frank to Dolly Parton: 8 stories that shaped Christian entertainment in 2026",
-      "link": "https://www.christianpost.com/news/8-stories-that-shaped-christian-entertainment-in-2026.html",
-      "summary": "From the continued box-office success of faith-based films like “Young Washington” and “Zero A.D.” to the growing visibility of Christianity in mainstream music and television, 2026 was a consequential year for faith and entertainment.",
-      "outlet": "The Christian Post",
-      "outlet_url": "",
-      "source_feed": "The Christian Post",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-24T16:03:03Z",
-      "first_seen": "2026-12-24T19:03:09Z",
-      "image": {
-        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/31/273156_w_550_367_293_88.jpg?v=20261224110629",
         "via": "media:content"
       },
       "breaking": false,
