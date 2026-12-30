@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T23:51:44Z",
+  "generated_at": "2026-12-30T01:06:40Z",
   "story_count": 600,
-  "with_photo": 442,
+  "with_photo": 441,
   "items": [
     {
       "id": "a72aed13a5fffd79",
@@ -110,6 +110,23 @@
       },
       "breaking": false,
       "breaking_expires_at": null
+    },
+    {
+      "id": "fa2d314e9f6f78ab",
+      "title": "Falls Church Boys Varsity Basketball vs. TJST",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNNnhzc2lGeldXeVpNUjg3alpmUnpuRUk4TE96c3V4VmJhcFlXNUFVSGJfci1HZV9sNVhiaWgzZk9mYVlQUWJOR3gzSTFnUGlUZmN0Y2ZjUkdNdlFMXzRtM1lTSlMxUlh1MkluVnRTdGpBY3ZiTGJwNmk2ZjRWVC1zWmtGeTBxc1c2YXVUbnI4NUFMTXZ5VWlKREx5TUt3RF9ENlJNZ1VSRkdDX1RMSjZyWVZ4emU4QVZ4MGpkWll4c1NNN2pqaGc4SW80Z2hTRUYwZmd6d25PNFBpN0J6ZnVEMkxwbFdvT3BXN2I3MjFYQjhlZWZLNG4wNjhn?oc=5",
+      "summary": "Falls Church Boys Varsity Basketball vs. TJST MaxPreps",
+      "outlet": "MaxPreps",
+      "outlet_url": "https://www.maxpreps.com",
+      "source_feed": "Google News: church technology",
+      "tier": 1,
+      "category": "tech",
+      "published": "2026-12-29T21:29:50Z",
+      "first_seen": "2026-12-30T01:06:40Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-30T01:06:40Z"
     },
     {
       "id": "3f519f60cc5b112f",
@@ -5586,7 +5603,7 @@
       "image": null,
       "breaking": true,
       "breaking_expires_at": "2026-12-27T11:52:20Z",
-      "image_tried": "2026-12-26T23:52:20Z"
+      "image_tried": "2026-12-30T01:06:40Z"
     },
     {
       "id": "29838f71c9ccda63",
@@ -10339,7 +10356,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-26T23:52:20Z"
+      "image_tried": "2026-12-30T01:06:40Z"
     },
     {
       "id": "276e32b527e15f69",
@@ -10504,7 +10521,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-26T23:52:20Z"
+      "image_tried": "2026-12-30T01:06:40Z"
     },
     {
       "id": "0e4c00f1bdce3e3f",
@@ -10559,7 +10576,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-26T23:52:20Z"
+      "image_tried": "2026-12-30T01:06:40Z"
     },
     {
       "id": "64925a74c4d7d35e",
@@ -11063,25 +11080,6 @@
       "first_seen": "2026-12-23T18:33:46Z",
       "image": {
         "url": "https://cdn.ewtn.com/v1/ewtn-news/en/WhatsApp_Image_2026-09-18_at_1.05.34_PM_uz2egh?f=auto",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "d06c6284b8a862fe",
-      "title": "Confused by Avengers: Doomsday? Disney+'s 4-Part Marvel Recap Explains 5 Key Characters",
-      "link": "https://www.jubileecast.com/articles/42189/20261223/disney-plus-marvel-recap-avengers-doomsday-characters-explained.htm",
-      "summary": "Confused by Avengers: Doomsday? Disney+'s 4-Part Marvel Recap Explains 5 Key Characters",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-23T17:38:32Z",
-      "first_seen": "2026-12-23T18:33:46Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32707/avengers-doomsday.jpeg",
         "via": "media:content"
       },
       "breaking": false,
