@@ -11,17 +11,18 @@
     },
     "Google News: Black church": {
       "consecutive_zero": 0,
-      "consecutive_error": 0,
+      "consecutive_error": 1,
       "flagged": false,
-      "last_checked": "2026-12-30T13:55:28Z",
-      "last_item_count": 100,
-      "last_status": "ok"
+      "last_checked": "2026-12-30T16:21:13Z",
+      "last_item_count": 0,
+      "last_status": "error",
+      "last_error": "HTTP 429"
     },
     "Google News: megachurch": {
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:55:32Z",
+      "last_checked": "2026-12-30T16:21:14Z",
       "last_item_count": 100,
       "last_status": "ok",
       "flagged_since": "2026-12-19T23:51:17Z"
@@ -30,7 +31,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:55:37Z",
+      "last_checked": "2026-12-30T16:21:22Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -38,7 +39,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:55:41Z",
+      "last_checked": "2026-12-30T16:21:31Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -46,7 +47,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:55:45Z",
+      "last_checked": "2026-12-30T16:21:39Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -54,7 +55,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:55:50Z",
+      "last_checked": "2026-12-30T16:21:47Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -62,7 +63,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:55:54Z",
+      "last_checked": "2026-12-30T16:21:54Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -70,7 +71,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:55:58Z",
+      "last_checked": "2026-12-30T16:22:02Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -78,7 +79,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:56:02Z",
+      "last_checked": "2026-12-30T16:22:09Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -86,7 +87,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:56:07Z",
+      "last_checked": "2026-12-30T16:22:18Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -94,7 +95,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:56:12Z",
+      "last_checked": "2026-12-30T16:22:25Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -102,7 +103,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:56:17Z",
+      "last_checked": "2026-12-30T16:22:32Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -110,7 +111,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:56:21Z",
+      "last_checked": "2026-12-30T16:22:39Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -118,7 +119,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:56:25Z",
+      "last_checked": "2026-12-30T16:22:47Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -126,7 +127,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:56:30Z",
+      "last_checked": "2026-12-30T16:22:54Z",
       "last_item_count": 73,
       "last_status": "ok"
     },
@@ -134,7 +135,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:56:34Z",
+      "last_checked": "2026-12-30T16:23:01Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -142,16 +143,16 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:56:38Z",
-      "last_item_count": 58,
+      "last_checked": "2026-12-30T16:23:08Z",
+      "last_item_count": 59,
       "last_status": "ok"
     },
     "Google News: Ricky Dillard": {
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:56:42Z",
-      "last_item_count": 66,
+      "last_checked": "2026-12-30T16:23:16Z",
+      "last_item_count": 65,
       "last_status": "ok",
       "flagged_since": "2026-11-17T05:00:25Z"
     },
@@ -159,7 +160,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:56:46Z",
+      "last_checked": "2026-12-30T16:23:23Z",
       "last_item_count": 68,
       "last_status": "ok"
     },
@@ -167,7 +168,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:56:51Z",
+      "last_checked": "2026-12-30T16:23:30Z",
       "last_item_count": 87,
       "last_status": "ok",
       "flagged_since": "2026-11-17T05:00:35Z"
@@ -176,7 +177,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:56:55Z",
+      "last_checked": "2026-12-30T16:23:37Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -184,7 +185,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:56:59Z",
+      "last_checked": "2026-12-30T16:23:44Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -192,7 +193,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:57:03Z",
+      "last_checked": "2026-12-30T16:23:51Z",
       "last_item_count": 51,
       "last_status": "ok"
     },
@@ -200,7 +201,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:57:08Z",
+      "last_checked": "2026-12-30T16:23:59Z",
       "last_item_count": 100,
       "last_status": "ok",
       "flagged_since": "2026-11-17T05:01:05Z"
@@ -209,7 +210,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:57:13Z",
+      "last_checked": "2026-12-30T16:24:06Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -217,7 +218,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:57:18Z",
+      "last_checked": "2026-12-30T16:24:13Z",
       "last_item_count": 100,
       "last_status": "ok",
       "flagged_since": "2026-09-26T15:43:20Z"
@@ -226,7 +227,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:57:22Z",
+      "last_checked": "2026-12-30T16:24:22Z",
       "last_item_count": 100,
       "last_status": "ok",
       "flagged_since": "2026-09-26T15:43:28Z"
@@ -235,7 +236,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:57:27Z",
+      "last_checked": "2026-12-30T16:24:29Z",
       "last_item_count": 100,
       "last_status": "ok",
       "flagged_since": "2026-09-26T15:43:35Z"
@@ -244,7 +245,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:57:31Z",
+      "last_checked": "2026-12-30T16:24:36Z",
       "last_item_count": 47,
       "last_status": "ok",
       "flagged_since": "2026-09-26T15:43:43Z"
@@ -253,7 +254,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:57:34Z",
+      "last_checked": "2026-12-30T16:24:43Z",
       "last_item_count": 48,
       "last_status": "ok",
       "flagged_since": "2026-09-26T15:43:50Z"
@@ -262,7 +263,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:57:39Z",
+      "last_checked": "2026-12-30T16:24:51Z",
       "last_item_count": 100,
       "last_status": "ok",
       "flagged_since": "2026-09-26T15:44:00Z"
@@ -271,7 +272,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:57:43Z",
+      "last_checked": "2026-12-30T16:24:58Z",
       "last_item_count": 100,
       "last_status": "ok",
       "flagged_since": "2026-09-26T15:44:06Z"
@@ -280,25 +281,26 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:57:47Z",
+      "last_checked": "2026-12-30T16:25:06Z",
       "last_item_count": 100,
       "last_status": "ok",
       "flagged_since": "2026-09-26T15:44:11Z"
     },
     "Google News: Lauren Daigle": {
       "consecutive_zero": 0,
-      "consecutive_error": 0,
+      "consecutive_error": 1,
       "flagged": false,
-      "last_checked": "2026-12-30T13:57:51Z",
-      "last_item_count": 100,
-      "last_status": "ok",
-      "flagged_since": "2026-09-26T15:44:20Z"
+      "last_checked": "2026-12-30T16:25:13Z",
+      "last_item_count": 0,
+      "last_status": "error",
+      "flagged_since": "2026-09-26T15:44:20Z",
+      "last_error": "HTTP 429"
     },
     "Religion News Service": {
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:57:55Z",
+      "last_checked": "2026-12-30T16:25:14Z",
       "last_item_count": 10,
       "last_status": "ok",
       "flagged_since": "2026-10-14T19:58:55Z"
@@ -307,7 +309,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:57:55Z",
+      "last_checked": "2026-12-30T16:25:15Z",
       "last_item_count": 10,
       "last_status": "ok"
     },
@@ -315,7 +317,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:57:56Z",
+      "last_checked": "2026-12-30T16:25:17Z",
       "last_item_count": 30,
       "last_status": "ok"
     },
@@ -323,7 +325,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:57:59Z",
+      "last_checked": "2026-12-30T16:25:21Z",
       "last_item_count": 50,
       "last_status": "ok",
       "flagged_since": "2026-09-20T09:11:20Z"
@@ -332,7 +334,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:58:02Z",
+      "last_checked": "2026-12-30T16:25:25Z",
       "last_item_count": 25,
       "last_status": "ok",
       "flagged_since": "2026-11-19T02:45:40Z"
@@ -341,7 +343,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:58:02Z",
+      "last_checked": "2026-12-30T16:25:25Z",
       "last_item_count": 50,
       "last_status": "ok"
     },
@@ -349,7 +351,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:58:03Z",
+      "last_checked": "2026-12-30T16:25:26Z",
       "last_item_count": 50,
       "last_status": "ok"
     },
@@ -357,7 +359,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:58:04Z",
+      "last_checked": "2026-12-30T16:25:26Z",
       "last_item_count": 10,
       "last_status": "ok",
       "flagged_since": "2026-09-20T09:11:20Z"
@@ -374,7 +376,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:58:04Z",
+      "last_checked": "2026-12-30T16:25:27Z",
       "last_item_count": 10,
       "last_status": "ok"
     },
@@ -382,7 +384,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:58:04Z",
+      "last_checked": "2026-12-30T16:25:27Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -390,7 +392,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:58:05Z",
+      "last_checked": "2026-12-30T16:25:27Z",
       "last_item_count": 10,
       "last_status": "ok",
       "flagged_since": "2026-09-18T12:45:12Z"
@@ -399,7 +401,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:58:05Z",
+      "last_checked": "2026-12-30T16:25:28Z",
       "last_item_count": 100,
       "last_status": "ok",
       "flagged_since": "2026-12-23T18:38:45Z"
@@ -408,7 +410,7 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:58:06Z",
+      "last_checked": "2026-12-30T16:25:29Z",
       "last_item_count": 100,
       "last_status": "ok"
     },
@@ -416,8 +418,8 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:58:06Z",
-      "last_item_count": 75,
+      "last_checked": "2026-12-30T16:25:29Z",
+      "last_item_count": 74,
       "last_status": "ok",
       "flagged_since": "2026-12-19T13:56:56Z"
     },
@@ -425,12 +427,12 @@
       "consecutive_zero": 0,
       "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2026-12-30T13:58:07Z",
+      "last_checked": "2026-12-30T16:25:30Z",
       "last_item_count": 100,
       "last_status": "ok",
       "flagged_since": "2026-12-23T18:39:14Z"
     }
   },
-  "updated_at": "2026-12-30T13:55:27Z",
+  "updated_at": "2026-12-30T16:21:13Z",
   "flagged_feeds": []
 }
