@@ -1,8 +1,63 @@
 {
-  "generated_at": "2026-12-30T22:16:36Z",
+  "generated_at": "2026-12-30T23:52:10Z",
   "story_count": 600,
   "with_photo": 449,
   "items": [
+    {
+      "id": "ad0b7747793c7631",
+      "title": "‘Leave the church open’: In new handbook, Polish bishops prepare parishes for war",
+      "link": "https://www.ewtnnews.com/world/europe/leave-the-church-open-in-new-handbook-polish-bishops-prepare-parishes-for-war",
+      "summary": "In a new parish crisis guide, priests are told how to respond if an emergency interrupts Mass, while church basements may be used as temporary shelters for civilians.",
+      "outlet": "Catholic News Agency",
+      "outlet_url": "",
+      "source_feed": "Catholic News Agency",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-30T22:46:33Z",
+      "first_seen": "2026-12-30T23:52:10Z",
+      "image": {
+        "url": "https://cdn.ewtn.com/v1/324767eb-ecc7-478c-a2fa-1693bcb38965?f=auto",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "e618fd8ed80d8b13",
+      "title": "Legendary Music Producer Rick Rubin Says Asbury Revival Inspired Him To Start Attending Church Every Week",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSGNyVUNYcFFpMFliLTBLdlJmYkxtM2lhSzR4SjU3alo2Y28tNlM3bDFoRmoxVERQeU9jSEdITmxEZFEwTGN4SHlDVkV0RG0wOHFGY0RNMUJ0bm1WZWs1dGpwZW5rZjZ3WHV6OVFsWWw0MFJ4YXFaQzQ1VTNlNUw2cmI0cy1yVUx4dTVOcGpfazFnYkVzUEVKb2hXS1NNWlpP?oc=5",
+      "summary": "Legendary Music Producer Rick Rubin Says Asbury Revival Inspired Him To Start Attending Church Every Week ChurchLeaders",
+      "outlet": "ChurchLeaders",
+      "outlet_url": "https://churchleaders.com",
+      "source_feed": "Google News: Christian music",
+      "tier": 1,
+      "category": "christian-music",
+      "published": "2026-12-30T22:03:52Z",
+      "first_seen": "2026-12-30T23:52:10Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-30T23:52:10Z"
+    },
+    {
+      "id": "c208aedb96774ee0",
+      "title": "Archbishop of Canterbury Sarah Mullally stokes outrage for remarks about Mozambique martyrs",
+      "link": "https://www.christianpost.com/news/sarah-mullally-stokes-outrage-over-remarks-on-mozambique-martyrs.html",
+      "summary": "Archbishop of Canterbury Sarah Mullally drew criticism for what some described as an inappropriately vague sermon that addressed the recent violent Christian martyrdoms in Mozambique at the hands of Islamic State jihadists.",
+      "outlet": "The Christian Post",
+      "outlet_url": "",
+      "source_feed": "The Christian Post",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-30T21:55:00Z",
+      "first_seen": "2026-12-30T23:52:10Z",
+      "image": {
+        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273288_w_550_369_658_336.jpg?v=20261230170953",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
     {
       "id": "baf69196c5701da7",
       "title": "Lyon, France, church fire: 2 suspects sought after blaze damages Catholic parish",
@@ -323,6 +378,23 @@
       },
       "breaking": false,
       "breaking_expires_at": null
+    },
+    {
+      "id": "0639ac47e984cf06",
+      "title": "CeCe Winans’ Son Steps Down Over ‘Personal Failures,’ Father Returns to Lead Nashville Church",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNR3d6N3A4X056Z0p5elA2SlJfd1c4TVlmSzJwRlFUUmlXMjRJUzc4Nm5WVFBjcGw2a2ZoTjJTMDZ5RjVnaHVjUmx1akRTMHduVnlYcTZ5U3VuYVFzM2RoUjB2RU9GVGVQRWxXa1RUanJaQUJjeUVEM2pMT3dkOTI2VHpsRHVMdjVCQ1FBZm8yRHN2SnFTRExOUk9nb0pzQXM3REQzWUdoRW5Ld0syMEliemxtRU9HLWR1alFGVEpVck5meGRiNkkxeDZ0aXZqbTVLb3pWQ3JHbEFtWVJ1cU5WSTFkd201QnpId2I1STh4dEJGV2U0?oc=5",
+      "summary": "CeCe Winans’ Son Steps Down Over ‘Personal Failures,’ Father Returns to Lead Nashville Church Crosswalk.com",
+      "outlet": "Crosswalk.com",
+      "outlet_url": "https://www.crosswalk.com",
+      "source_feed": "Google News: CeCe Winans",
+      "tier": 1,
+      "category": "artist",
+      "published": "2026-12-30T19:15:00Z",
+      "first_seen": "2026-12-30T23:52:10Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2026-12-30T23:52:10Z"
     },
     {
       "id": "fd5153ddeccce870",
@@ -6479,7 +6551,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-27T22:44:59Z"
+      "image_tried": "2026-12-30T23:52:10Z"
     },
     {
       "id": "8d3a2d481f5931ec",
@@ -6510,10 +6582,12 @@
       "category": "gospel-trade",
       "published": "2026-12-27T20:30:43Z",
       "first_seen": "2026-12-27T22:44:59Z",
-      "image": null,
+      "image": {
+        "url": "https://blackchristiannews.com/wp-content/uploads/2026/12/card-latest.jpg",
+        "via": "og:image"
+      },
       "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-27T22:44:59Z"
+      "breaking_expires_at": null
     },
     {
       "id": "aa96fec4f481ac48",
@@ -11022,80 +11096,6 @@
       "first_seen": "2026-12-24T23:39:29Z",
       "image": {
         "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32920/ben-sasse.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "1aaa545069125278",
-      "title": "960 Years Ago Today, Soldiers Set Buildings on Fire After Mistaking Christmas Church Cheers for an Attack",
-      "link": "https://www.jubileecast.com/articles/42235/20261224/960-years-ago-today-soldiers-set-buildings-on-fire-after-mistaking-christmas-church-cheers-for-an-attack.htm",
-      "summary": "960 Years Ago Today, Soldiers Set Buildings on Fire After Mistaking Christmas Church Cheers for an Attack",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-24T19:04:06Z",
-      "first_seen": "2026-12-24T19:03:09Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33212/westminster-abbey.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "63692c54389ae155",
-      "title": "Lenox: MLK tribute concert to feature gospel music",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMlFSdXFyR0VHWmpZdGgyN0hlMUdLMm93RjlUeElzY1p1ckFUbWtWeW1yd2VQRnN2YlFCdjJZczdCdHUzRnJRMW9xNVlkd2J5M1pwdV9PM0F1Nm1EU205LUFHSFNlcDRnN1k1Wm0xVG1oSVg3SVVMdk5TM1FwNVg2NzJLdG1zTzhENlVvTGdJb0NvaV9RVkotTUZOUnIwMkpzQTNHNXdn?oc=5",
-      "summary": "Lenox: MLK tribute concert to feature gospel music Berkshire Eagle",
-      "outlet": "Berkshire Eagle",
-      "outlet_url": "https://www.berkshireeagle.com",
-      "source_feed": "Google News: gospel music",
-      "tier": 1,
-      "category": "gospel",
-      "published": "2026-12-24T19:03:00Z",
-      "first_seen": "2026-12-24T19:56:51Z",
-      "image": null,
-      "breaking": true,
-      "breaking_expires_at": "2026-12-25T07:56:51Z",
-      "image_tried": "2026-12-27T22:44:59Z"
-    },
-    {
-      "id": "ed43cc673e2d8856",
-      "title": "'Jesus Christ won't be erased': Minn. Democrats restore recognition of Easter on legislative calendar after backlash",
-      "link": "https://www.christianpost.com/news/minnesota-democrats-restore-recognition-of-easter-on-calendar.html",
-      "summary": "Minnesota Democratic lawmakers restored recognition of Easter to the state’s 2027 legislative calendar this week after backlash over its initial omission from an official schedule that named breaks for other religious holidays.",
-      "outlet": "The Christian Post",
-      "outlet_url": "",
-      "source_feed": "The Christian Post",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-24T19:02:30Z",
-      "first_seen": "2026-12-24T23:39:29Z",
-      "image": {
-        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273229_w_550_367_597_756.jpg?v=20261224140946",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "c9def9ba45c59d90",
-      "title": "Brighter Christmas festivities this year in Bethlehem",
-      "link": "https://www.ewtnnews.com/world/christmas-eve-festivities-underway-in-bethlehem",
-      "summary": "Unlike the past three years, when public Christmas festivities Bethlehem were at first cancelled and then permitted but in a more restrained way, the mood this year was more festive and hopeful.",
-      "outlet": "Catholic News Agency",
-      "outlet_url": "",
-      "source_feed": "Catholic News Agency",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-24T18:57:56Z",
-      "first_seen": "2026-12-24T23:39:29Z",
-      "image": {
-        "url": "https://cdn.ewtn.com/v1/3b553724-e3dc-4a09-b6f3-11be3e22149c?f=auto",
         "via": "media:content"
       },
       "breaking": false,
