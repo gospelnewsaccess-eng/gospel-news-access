@@ -1,8 +1,27 @@
 {
-  "generated_at": "2026-12-31T02:52:59Z",
+  "generated_at": "2026-12-31T03:52:07Z",
   "story_count": 600,
-  "with_photo": 450,
+  "with_photo": 451,
   "items": [
+    {
+      "id": "0cc1ace1bac6fd19",
+      "title": "‘Marlboro Man’ Peter Walker Dies at 99 — How a Struggling Actor Became a Cigarette Icon",
+      "link": "https://www.jubileecast.com/articles/42445/20261230/marlboro-man-peter-walker-dies-at-99-—-how-a-struggling-actor-became-a-cigarette-icon.htm",
+      "summary": "‘Marlboro Man’ Peter Walker Dies at 99 — How a Struggling Actor Became a Cigarette Icon",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2026-12-31T03:22:14Z",
+      "first_seen": "2026-12-31T03:52:07Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33293/peter-walker.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
     {
       "id": "1fc126855a2b1f82",
       "title": "Nine Women Reported Abuse at Jeffrey Epstein’s Ranch. Why Did Federal Prosecutors Tell Investigators to Stop?",
@@ -11080,23 +11099,6 @@
       "tier": 1,
       "category": "gospel",
       "published": "2026-12-24T22:21:00Z",
-      "first_seen": "2026-12-24T23:39:29Z",
-      "image": null,
-      "breaking": true,
-      "breaking_expires_at": "2026-12-25T11:39:29Z",
-      "image_tried": "2026-12-31T02:52:59Z"
-    },
-    {
-      "id": "3e7cde463d65943a",
-      "title": "A Houston gospel legend returns to Texas Southern for historic role",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNmR3VXlrV0pCMWRFQ1FHU1pnMzB6NEVUQkhnNzFTZzY2REhZemY4QWQwek8yT3ZMVl9ZMUFDYjBzUUdlTllDNGhVYnJteTdQUWpoUHZ2cFk0b0dKT3FfMmlpWk80MFhOY2lYejFVXzUxbU1jU0htUm5uaTBtUElBTnhwN01JWjktVkF0T0V5ZXFqZHpXOGt2S3h3T01vZFg5a0hn?oc=5",
-      "summary": "A Houston gospel legend returns to Texas Southern for historic role Yahoo",
-      "outlet": "Yahoo",
-      "outlet_url": "https://www.yahoo.com",
-      "source_feed": "Google News: gospel music",
-      "tier": 1,
-      "category": "gospel",
-      "published": "2026-12-24T22:09:32Z",
       "first_seen": "2026-12-24T23:39:29Z",
       "image": null,
       "breaking": true,
