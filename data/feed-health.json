@@ -198,9 +198,9 @@
     },
     "Google News: The Clark Sisters": {
       "consecutive_zero": 0,
-      "consecutive_error": 2,
+      "consecutive_error": 3,
       "flagged": true,
-      "last_checked": "2026-12-31T19:55:57Z",
+      "last_checked": "2026-12-31T20:01:18Z",
       "last_item_count": 0,
       "last_status": "error",
       "flagged_since": "2026-11-17T05:01:05Z",
@@ -432,7 +432,7 @@
       "flagged_since": "2026-12-23T18:39:14Z"
     }
   },
-  "updated_at": "2026-12-31T19:53:17Z",
+  "updated_at": "2026-12-31T20:01:18Z",
   "flagged_feeds": [
     "Google News: The Clark Sisters"
   ]
