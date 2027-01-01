@@ -4225,7 +4225,6 @@
     "Different languages, different songs, one habit: give the first minute of the year to God. “Forget the former things; do not dwell on the past. See, I am doing a new thing!” (Isaiah 43:18-19).",
     "## At a glance",
     "Watch Night roots: December 31, 1862. Passion 2027: Arlington, December 29 to 31; Atlanta, February 5 and 6. Orthodox Christmas in the Holy Land: January 7. Armenian Christmas in the Holy Land: January 18 and 19.",
-    "Does your church, choir or ministry have a story for 2027? See how to share it with our readers at https://gospelnewsaccess.com/advertise.html.",
     "Your turn: tell us where you prayed the new year in, and one thing you are believing God for. Leave it in our Facebook and Instagram comments.",
     "Sources: National Museum of African American History and Culture, WCTV, The Friar, JNS, Passion, Urbanicity, Within Nigeria. Attendance figures for the December 31 events were not available when we published. Written independently by Gospel News Access in our own words."
    ],
@@ -4241,7 +4240,26 @@
      "poster": "assets/img/happy-new-year-2027-gna-cover.jpg",
      "caption": "Watch: how the church rang in 2027. Video and original music: Gospel News Access."
     }
-   ]
+   ],
+   "service_box": {
+    "title": "Your good news belongs here too",
+    "text": "A new album. A church anniversary. A conference, a revival, a new pastor, a building paid off. Gospel News Access can publish your press release for $99, or write your story with you as a sponsored article for $350. Each one gets its own permanent link to share with your congregation and the press.",
+    "links": [
+     {
+      "label": "Send a press release, $99",
+      "url": "https://buy.stripe.com/6oU6oGezsff8fxE2stebu07?client_reference_id=gospel-news-access"
+     },
+     {
+      "label": "Tell your story, $350",
+      "url": "https://buy.stripe.com/dRmdR89f8aYSdpw6IJebu0g?client_reference_id=gospel-news-access"
+     },
+     {
+      "label": "See how it works",
+      "url": "advertise.html#book"
+     }
+    ],
+    "note": "Paid stories are always labeled. Payment never buys news coverage or a chart position."
+   }
   }
  ]
 }

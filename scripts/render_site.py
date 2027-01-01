@@ -1648,6 +1648,19 @@ def render_originals() -> list[dict]:
                          '<p>Our full <a href="../corrections.html">corrections '
                          'policy</a>.</p></div>' % items)
 
+        # "service_box": a clearly separate box under the story that says how to
+        # work with us. Links may only go to our own pages or Stripe checkout.
+        svc_html = ""
+        sb = a.get("service_box") or {}
+        if sb:
+            btns = "".join(
+                '<a class="btn%s" href="%s" rel="noopener" style="margin:6px 8px 0 0;text-decoration:none;color:#fff">%s</a>'
+                % ("" if i == 0 else " btn--ghost", g.esc(_src(x["url"])), g.esc(x["label"]))
+                for i, x in enumerate(sb.get("links", []))
+                if _re.fullmatch(r"https://buy\.stripe\.com/[A-Za-z0-9]+(\?client_reference_id=[a-z-]+)?|[a-z-]+\.html(#[a-z]+)?", x.get("url", "")))
+            svc_html = ('<div class="note note--rule"><h3>%s</h3><p>%s</p><p>%s</p><p><small>%s</small></p></div>'
+                        % (g.esc(sb.get("title", "")), g.esc(sb.get("text", "")), btns, g.esc(sb.get("note", ""))))
+
         vid_html = ""
         if a.get("videos"):
             import re as _re
@@ -1708,6 +1721,7 @@ def render_originals() -> list[dict]:
 {img_html}
 {facts_html}
 {body_html}
+{svc_html}
 {vid_html}
 {credits_html}
 {corr_html}

@@ -68,11 +68,26 @@ def css(v):
             "--mk-c:%(c)s;--mk-m:%(m)s;--mk-h:%(h)s}\n" % v) + CSS
 
 
+# Stripe payment links (the same ones the sister sites use). The reference makes
+# the payment say "gospel-news-access", so we know which site it came from.
+def _pay(code, text):
+    return ('<p style="margin-top:10px"><a class="inl" href="https://buy.stripe.com/%s?client_reference_id=gospel-news-access" '
+            'rel="noopener" style="font-weight:700;text-decoration:underline">%s &rarr;</a></p>' % (code, text))
+
+
+PAY = {
+    "Homepage takeover / banner": _pay("dRmcN48b43wq2KS5EFebu0h", "Book 1 week, $250"),
+    "Sponsored article": _pay("dRmdR89f8aYSdpw6IJebu0g", "Book it, $350"),
+    "Sponsored social post package": _pay("5kQbJ0ajc1oidpw9UVebu0i", "Book it, $150"),
+    "Press-release distribution": _pay("6oU6oGezsff8fxE2stebu07", "Pay &amp; book, $99"),
+}
+
+
 def _card(title, price, unit, body, label, starting=True):
     return ('<div class="mk-card"><h3>%s</h3><div><span class="mk-from">%s</span>'
             '<span class="mk-price">%s<small>%s</small></span></div><p>%s</p>'
-            '<span class="mk-tag">Labeled: %s</span></div>'
-            % (title, "Starting rate" if starting else "From", price, unit, body, label))
+            '<span class="mk-tag">Labeled: %s</span>%s</div>'
+            % (title, "Starting rate" if starting else "From", price, unit, body, label, PAY.get(title, "")))
 
 
 def advertise(site):
@@ -138,8 +153,9 @@ def advertise(site):
 <h2 id="book">How to book</h2>
 <ol class="mk-steps">
 <li><b>Tell us what you need.</b> The format, your dates, and a link to what you are promoting.</li>
-<li><b>We confirm and invoice.</b> We check the dates, confirm the package and price in writing, and send an invoice.</li>
-<li><b>We publish and report.</b> Once the invoice is paid, your placement goes live on schedule and you receive the live links.</li>
+<li><b>Pay online, or ask for an invoice.</b> The booking links above are secure card checkout by Stripe, processed by PR STARPOWER. Full refund if an editor cannot accept your release or booking.</li>
+<li><b>Send us the details.</b> Email your text, photos you have the right to use, and a contact name to <a class="inl" href="mailto:info@worldnewswirepress.com?subject=Gospel%%20News%%20Access">info@worldnewswirepress.com</a>, the desk at our partner wire, World Newswire Press. Put &ldquo;Gospel News Access&rdquo; in the subject line. We confirm the dates in writing.</li>
+<li><b>We publish and report.</b> Once payment is in, your placement goes live on schedule and you receive the live links.</li>
 </ol>
 
 <h2 id="promise">Our promise to readers and advertisers</h2>
@@ -153,7 +169,7 @@ def advertise(site):
 <div class="mk-contact" id="contact">
 %(contact)s
 </div>
-<p class="mk-fine">Payment: we confirm and invoice. Press releases can also be submitted through our <a class="inl" href="%(pressroom)s">Press Room</a>.</p>
+<p class="mk-fine">Payment: by card online, or we confirm and invoice. See releases we have published in our <a class="inl" href="%(pressroom)s">Press Room</a>.</p>
 </div>""" % {
         "name": n, "lede": site["lede"], "audience": site["audience"], "reach": site["reach"],
         "cards": "\n".join(cards), "privacy": site.get("privacy_href", "privacy.html"),

@@ -582,3 +582,5 @@ a:hover{text-decoration:underline;}
 .mk-toc a:hover{border-color:var(--mk-a);color:var(--mk-a)}
 .mk code{background:var(--ink-3);padding:1px 5px;border-radius:3px;font-size:.9em}
 main.wrap > .mk{padding-left:0;padding-right:0}
+/* long web addresses in a story must wrap on phones */
+.prose p{overflow-wrap:anywhere}
