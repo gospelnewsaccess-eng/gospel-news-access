@@ -1,8 +1,329 @@
 {
-  "generated_at": "2027-01-01T09:31:40Z",
+  "generated_at": "2027-01-01T12:04:06Z",
   "story_count": 600,
-  "with_photo": 454,
+  "with_photo": 456,
   "items": [
+    {
+      "id": "1ae9d8c7b3e4f830",
+      "title": "We Are Witnessing One Of The Worst Winter Storms In California History, And This Could Be Just The Beginning Of An Absolutely Epic Disaster",
+      "link": "https://mycharisma.com/news/we-are-witnessing-one-of-the-worst-winter-storms-in-california-history-and-this-could-be-just-the-beginning-of-an-absolutely-epic-disaster/",
+      "summary": "The gigantic atmospheric river that is currently pummeling the living daylights out of California will be followed by several more gigantic atmospheric rivers over the next couple of weeks. The most powerful Super El Niño in recorded history is supercharging…",
+      "outlet": "Charisma News",
+      "outlet_url": "",
+      "source_feed": "Charisma News",
+      "tier": 2,
+      "category": "faith",
+      "published": "2027-01-01T12:00:00Z",
+      "first_seen": "2027-01-01T12:04:06Z",
+      "image": {
+        "url": "https://mycharisma.com/wp-content/uploads/2026/09/Screenshot-2026-09-11-104613.png",
+        "via": "content:encoded"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "5271c6bcb7d5dd12",
+      "title": "EWTN relaunches Holy Habits at SEEK 2027 with AI-powered path to sainthood",
+      "link": "https://www.ewtnnews.com/world/us/ewtn-relaunches-holy-habits-at-seek-2027-with-ai-powered-path-to-sainthood",
+      "summary": "Holy Habits will relaunch at SEEK 2027. Using AI, the habit-tracking app uses Church teaching and the lives of the saints to help users take practical daily steps toward holiness.",
+      "outlet": "Catholic News Agency",
+      "outlet_url": "",
+      "source_feed": "Catholic News Agency",
+      "tier": 2,
+      "category": "faith",
+      "published": "2027-01-01T12:00:00Z",
+      "first_seen": "2027-01-01T12:04:06Z",
+      "image": {
+        "url": "https://cdn.ewtn.com/v1/603ff39f-1137-4c21-9c9a-8c18fde92411?f=auto",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "cce8b8537c90dbed",
+      "title": "Pope Leo XIV: Salvation calls us to fight modern forms of slavery",
+      "link": "https://www.ewtnnews.com/vatican/pope-leo-xiv-salvation-calls-us-to-fight-modern-forms-of-slavery",
+      "summary": "At his first Mass of 2027, Pope Leo XIV said humanity has a profound need for salvation that neither the pursuit of power nor technological progress can satisfy.",
+      "outlet": "Catholic News Agency",
+      "outlet_url": "",
+      "source_feed": "Catholic News Agency",
+      "tier": 2,
+      "category": "faith",
+      "published": "2027-01-01T11:42:21Z",
+      "first_seen": "2027-01-01T12:04:06Z",
+      "image": {
+        "url": "https://cdn.ewtn.com/v1/aebedd9c-01f8-4419-9ff4-4ff413ce1848?f=auto",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "09d29759e8484169",
+      "title": "Pope at Angelus: With Mary, let us say ‘yes’ to God’s gift of peace",
+      "link": "https://www.vaticannews.va/en/pope/news/2027-01/pope-at-angelus-with-mary-let-us-say-yes-to-god-s-gift.html",
+      "summary": "On the Solemnity of Mary, Mother of God, and the 60th World Day of Peace, Pope Leo XIV recalls that peace is already God’s gift to humanity and invites the faithful to bear witness in their everyday lives to the new story that began with Christ. Read all",
+      "outlet": "Vatican News",
+      "outlet_url": "",
+      "source_feed": "Vatican News",
+      "tier": 2,
+      "category": "faith",
+      "published": "2027-01-01T11:10:00Z",
+      "first_seen": "2027-01-01T12:04:06Z",
+      "image": {
+        "url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2027/01/01/2027-01-01-angelus/1798802212540.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "6627088030567c02",
+      "title": "Cyber 'incident' may have exposed personal data of 'congregants and donors' at megachurches in Texas, Tenn.",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNzNkb3ROSFJTQUt4WjJSUVVvbWF0N0JZLXZsTzhMTi1lU2Y1ODI0aHFobDRMSmk1dkhiZ0YwQldEWmltYTVVaml5bTZ2bURTM3BYdHNKZndoaTgzRDZaYlFhZVlzbDNaVDJtU1AtYlpITE1RREkzdWdhSlFIQjgwN3BMVFFUcllRQnJKdFRxY0xiaHVDNmVOeWNWUmFBWEo5MVE?oc=5",
+      "summary": "Cyber 'incident' may have exposed personal data of 'congregants and donors' at megachurches in Texas, Tenn. Christian Post",
+      "outlet": "Christian Post",
+      "outlet_url": "https://www.christianpost.com",
+      "source_feed": "Google News: megachurch",
+      "tier": 1,
+      "category": "church",
+      "published": "2027-01-01T11:04:55Z",
+      "first_seen": "2027-01-01T12:04:06Z",
+      "image": {
+        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/33/273302_w_550_367_561_225.jpg?v=20270101060455",
+        "via": "media:content"
+      },
+      "breaking": true,
+      "breaking_expires_at": "2027-01-02T00:04:06Z"
+    },
+    {
+      "id": "6a7a9c83db034742",
+      "title": "'I never saw anything like it': Rick Rubin shares fascination with Asbury revival, Christian worship music",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcXRUSmpMWEgzbVdYV2dJNlltOXV4UUVmX3dCMnJZd09zVTJGZlk3Z09aVUNlcW5sLVlRS1ZsRE5WMnYxanFEdDlkQ3hEUllzdE41WndjbUptWDZmVHdWNHFMM2ViOG9MUnVuZWtBOW5TMTEyOVItYlVNaWJPZmF5ZUtPSmc3ZnYzSFhkZDdoSTd1TG9UMTZlaUhXVDY1ckJJWGt1dlRn?oc=5",
+      "summary": "'I never saw anything like it': Rick Rubin shares fascination with Asbury revival, Christian worship music Christian Post",
+      "outlet": "Christian Post",
+      "outlet_url": "https://www.christianpost.com",
+      "source_feed": "Google News: Christian music",
+      "tier": 1,
+      "category": "christian-music",
+      "published": "2027-01-01T11:01:20Z",
+      "first_seen": "2027-01-01T12:04:06Z",
+      "image": {
+        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/33/273301_w_550_422.jpg?v=20270101060120",
+        "via": "media:content"
+      },
+      "breaking": true,
+      "breaking_expires_at": "2027-01-02T00:04:06Z"
+    },
+    {
+      "id": "e08a879a25065365",
+      "title": "Crossings Community Church picks 2 lead pastors to follow Marty Grubbs",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWlBqMk11cHlUOGNMVU52b3otZ2kxN25wWWt4eWpBdXFsY2Zpb0gyaG9FcV9GaUFUVmxTZk9SOFdyMnR5V3B5R2VtMllyVWw1YzVuVFd4clBlZU1fMFVNUnR3MHRBWVcxMENzOWpUUHlYRnRtRjQyV2UtS2RXZ3NmY05XX01yTU16dkg0NDRPMDduUkNMbEhGQUo2Qm9nRzA2c1g5M2QyeEJwYjNFUG1WZzJ4M2ZGY0E?oc=5",
+      "summary": "Crossings Community Church picks 2 lead pastors to follow Marty Grubbs The Oklahoman",
+      "outlet": "The Oklahoman",
+      "outlet_url": "https://www.oklahoman.com",
+      "source_feed": "Google News: megachurch",
+      "tier": 1,
+      "category": "church",
+      "published": "2027-01-01T11:01:00Z",
+      "first_seen": "2027-01-01T12:04:06Z",
+      "image": null,
+      "breaking": true,
+      "breaking_expires_at": "2027-01-02T00:04:06Z",
+      "image_tried": "2027-01-01T12:04:06Z"
+    },
+    {
+      "id": "9fb8c94b982e22cb",
+      "title": "Israel Preps Civilians as Trump Weighs Iran Strikes",
+      "link": "https://mycharisma.com/news/israel-preps-civilians-as-trump-weighs-iran-strikes/",
+      "summary": "Israel’s top military brass plan to update Defense Minister Avigdor Liberman this Thursday on how ready the armed forces are should the standoff with Iran turn into a full-scale conflict. “A decision to launch a US strike on Iran would affect Israel directly…",
+      "outlet": "Charisma News",
+      "outlet_url": "",
+      "source_feed": "Charisma News",
+      "tier": 2,
+      "category": "faith",
+      "published": "2027-01-01T11:00:00Z",
+      "first_seen": "2027-01-01T12:04:06Z",
+      "image": {
+        "url": "https://mycharisma.com/wp-content/uploads/2026/09/Screenshot-2026-09-11-104613.png",
+        "via": "content:encoded"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "dd3eb087e5940b8b",
+      "title": "Your guide to building the Sagrada Família Lego set",
+      "link": "https://www.ewtnnews.com/world/us/your-guide-to-building-the-sagrada-familia-lego-set",
+      "summary": "The largest-ever Lego set pays homage to the world’s largest church, the Sagrada Família, designed by devout Catholic Antoni Gaudí.",
+      "outlet": "Catholic News Agency",
+      "outlet_url": "",
+      "source_feed": "Catholic News Agency",
+      "tier": 2,
+      "category": "faith",
+      "published": "2027-01-01T11:00:00Z",
+      "first_seen": "2027-01-01T12:04:06Z",
+      "image": {
+        "url": "https://cdn.ewtn.com/v1/a095766f-57fe-4424-9b2a-cadef7a52b09?f=auto",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "0a00b6d1e93aebc0",
+      "title": "‘La Bamba’ Legend Louie Pérez Dies on New Year’s Eve at 73, Leaving Los Lobos Heartbroken",
+      "link": "https://www.jubileecast.com/articles/42485/20270101/la-bamba-legend-louie-pérez-dies-on-new-year-s-eve-at-73-leaving-los-lobos-heartbroken.htm",
+      "summary": "‘La Bamba’ Legend Louie Pérez Dies on New Year’s Eve at 73, Leaving Los Lobos Heartbroken",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2027-01-01T10:42:43Z",
+      "first_seen": "2027-01-01T12:04:06Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33311/louie-p-rez.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "b7defe3686f627cd",
+      "title": "Kelly Osbourne Thanks God for Carrying Her Through Devastating Year Following Father Ozzy Osbourne’s Death",
+      "link": "https://www.jubileecast.com/articles/42484/20270101/kelly-osbourne-thanks-god-for-carrying-her-through-devastating-year-following-father-ozzy-osbourne-s-death.htm",
+      "summary": "Kelly Osbourne Thanks God for Carrying Her Through Devastating Year Following Father Ozzy Osbourne’s Death",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2027-01-01T10:41:05Z",
+      "first_seen": "2027-01-01T12:04:06Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/31675/kelly-osbourne.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "ade2daaed6dc63b6",
+      "title": "TV Star Jose Manalo Thanks God After Being Unconscious for 26 Hours and Undergoing Emergency Brain Surgery",
+      "link": "https://www.jubileecast.com/articles/42483/20270101/tv-star-jose-manalo-thanks-god-after-being-unconscious-for-26-hours-and-undergoing-emergency-brain-surgery.htm",
+      "summary": "TV Star Jose Manalo Thanks God After Being Unconscious for 26 Hours and Undergoing Emergency Brain Surgery",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2027-01-01T10:39:38Z",
+      "first_seen": "2027-01-01T12:04:06Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33310/jose-manalo.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "63eb9252423cab4d",
+      "title": "‘I’ve Cried. I’ve Wept.’ Pastor Philip Anthony Mitchell Reveals the Pain Behind His Uncompromising Preaching After University Backlash",
+      "link": "https://www.jubileecast.com/articles/42482/20270101/i-ve-cried-i-ve-wept-pastor-philip-anthony-mitchell-reveals-the-pain-behind-his-uncompromising-preaching-after-university-backlash.htm",
+      "summary": "‘I’ve Cried. I’ve Wept.’ Pastor Philip Anthony Mitchell Reveals the Pain Behind His Uncompromising Preaching After University Backlash",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2027-01-01T10:25:51Z",
+      "first_seen": "2027-01-01T12:04:06Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33309/philip-anthony-mitchell.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "2fc2161919592316",
+      "title": "The Gospel Light Torch — Friday, January 1, 2027: ‘Two 24-Hour Gospel Radio Stations Are Now Broadcasting’ with Daniel Whyte III",
+      "link": "https://blackchristiannews.com/the-gospel-light-torch-friday-january-1-2027-two-24-hour-gospel-radio-stations-are-now-broadcasting-with-daniel-whyte-iii/?utm_source=rss&utm_medium=rss&utm_campaign=the-gospel-light-torch-friday-january-1-2027-two-24-hour-gospel-radio-stations-are-now-broadcasting-with-daniel-whyte-iii",
+      "summary": "THE GOSPEL LIGHT TORCH with Daniel Whyte III · Friday, January 1, 2027 Two 24-Hour Gospel Radio Stations Are Now The post The Gospel Light Torch — Friday, January 1, 2027: ‘Two 24-Hour Gospel Radio Stations Are Now Broadcasting’ with Daniel Whyte III appeared…",
+      "outlet": "Black Christian News Network",
+      "outlet_url": "",
+      "source_feed": "Black Christian News Network",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2027-01-01T10:02:38Z",
+      "first_seen": "2027-01-01T12:04:06Z",
+      "image": {
+        "url": "https://blackchristiannews.com/wp-content/uploads/2026/11/whyte-adult-children.jpg",
+        "via": "content:encoded"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "58722bfe1506ff02",
+      "title": "Kate Middleton and Princess Anne Face Backlash Over Treatment of 14-Year-Old Girl as Royal Christmas Video Hits 1.3 Million Views",
+      "link": "https://www.jubileecast.com/articles/42481/20270101/kate-middleton-and-princess-anne-face-backlash-over-treatment-of-14-year-old-girl-as-royal-christmas-video-hits-1-3-million-views.htm",
+      "summary": "Kate Middleton and Princess Anne Face Backlash Over Treatment of 14-Year-Old Girl as Royal Christmas Video Hits 1.3 Million Views",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2027-01-01T10:00:32Z",
+      "first_seen": "2027-01-01T12:04:06Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33308/kate-middleton.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "3d8ca10c128b820e",
+      "title": "Taylor Swift Surprises Fans on New Year's Eve as One Mysterious Word Sparks Speculation About New Music",
+      "link": "https://www.jubileecast.com/articles/42480/20270101/taylor-swift-surprises-fans-on-new-years-eve-as-one-mysterious-word-sparks-speculation-about-new-music.htm",
+      "summary": "Taylor Swift Surprises Fans on New Year's Eve as One Mysterious Word Sparks Speculation About New Music",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2027-01-01T09:54:41Z",
+      "first_seen": "2027-01-01T12:04:06Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32838/taylor-swift.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "43616a129665615a",
+      "title": "Pope at Mass: Winds of change deepen our desire for peace and freedom",
+      "link": "https://www.vaticannews.va/en/pope/news/2027-01/pope-leo-solemnity-mother-of-god-world-day-peace-new-year-peace.html",
+      "summary": "Pope Leo XIV celebrates Mass on the Solemnity of Mary, Mother of God, and the World Day of Peace, and underlines how Christ is the only one that can bring peace to our hearts and in our world and heal divisions. Read all",
+      "outlet": "Vatican News",
+      "outlet_url": "",
+      "source_feed": "Vatican News",
+      "tier": 2,
+      "category": "faith",
+      "published": "2027-01-01T09:35:00Z",
+      "first_seen": "2027-01-01T12:04:06Z",
+      "image": {
+        "url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2027/01/01/2027-01-01-santa-messa/1798795926424.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
     {
       "id": "ecfeb54931d02ca0",
       "title": "Jan. 1, the solemnity of Mary, Mother of God, is not a day of penance",
@@ -704,6 +1025,23 @@
       },
       "breaking": false,
       "breaking_expires_at": null
+    },
+    {
+      "id": "cb4be7f0212fd5ca",
+      "title": "Top Christian Rap Reels of 2026: 10 Most Viewed",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84UUdIUlVsTHB0a2tGUWdOTlJiX29VSDNvall2QVA0dWh3QXo2YUFPemhKOU5UbGV0LWlYQkNJVnR6QTZkOEl2emtLM1gxWU9kakNJaU51dE80YTZxMXlqZTFtQllDak1pREE?oc=5",
+      "summary": "Top Christian Rap Reels of 2026: 10 Most Viewed Rapzilla",
+      "outlet": "Rapzilla",
+      "outlet_url": "https://rapzilla.com",
+      "source_feed": "Google News: Christian music",
+      "tier": 1,
+      "category": "christian-music",
+      "published": "2026-12-31T18:35:46Z",
+      "first_seen": "2027-01-01T12:04:06Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2027-01-01T12:04:06Z"
     },
     {
       "id": "3f7b169c0eb36cd8",
@@ -5578,7 +5916,7 @@
       "image": null,
       "breaking": true,
       "breaking_expires_at": "2026-12-29T23:56:17Z",
-      "image_tried": "2026-12-29T11:56:17Z"
+      "image_tried": "2027-01-01T12:04:06Z"
     },
     {
       "id": "93ef5be362257bf6",
@@ -5595,7 +5933,7 @@
       "image": null,
       "breaking": true,
       "breaking_expires_at": "2026-12-29T23:56:17Z",
-      "image_tried": "2026-12-29T11:56:17Z"
+      "image_tried": "2027-01-01T12:04:06Z"
     },
     {
       "id": "43e82e00ab3b3aa2",
@@ -5650,7 +5988,7 @@
       "image": null,
       "breaking": true,
       "breaking_expires_at": "2026-12-29T23:56:17Z",
-      "image_tried": "2026-12-29T11:56:17Z"
+      "image_tried": "2027-01-01T12:04:06Z"
     },
     {
       "id": "c752a4cbd7215476",
@@ -5686,7 +6024,7 @@
       "image": null,
       "breaking": true,
       "breaking_expires_at": "2026-12-29T23:56:17Z",
-      "image_tried": "2026-12-29T11:56:17Z"
+      "image_tried": "2027-01-01T12:04:06Z"
     },
     {
       "id": "863df874393685a4",
@@ -5703,7 +6041,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-29T11:56:17Z"
+      "image_tried": "2027-01-01T12:04:06Z"
     },
     {
       "id": "1e08deb64857b8be",
@@ -5796,7 +6134,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-29T11:56:17Z"
+      "image_tried": "2027-01-01T12:04:06Z"
     },
     {
       "id": "bc0d5eaf1cee7927",
@@ -5849,7 +6187,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-29T11:56:17Z"
+      "image_tried": "2027-01-01T12:04:06Z"
     },
     {
       "id": "7ae15ca8694cd44c",
@@ -5866,7 +6204,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-29T11:56:17Z"
+      "image_tried": "2027-01-01T12:04:06Z"
     },
     {
       "id": "2224040ac48961c3",
@@ -5959,7 +6297,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-29T11:56:17Z"
+      "image_tried": "2027-01-01T12:04:06Z"
     },
     {
       "id": "917e6d86bbe4c473",
@@ -6088,7 +6426,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-29T11:56:17Z"
+      "image_tried": "2027-01-01T12:04:06Z"
     },
     {
       "id": "675c82770e6827a4",
@@ -10773,340 +11111,6 @@
       "first_seen": "2026-12-26T13:56:10Z",
       "image": {
         "url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2025/dicembre/26/Cathedral-65th-anniversary.-Cardinal-Brislin.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "3494e31d45c4e38e",
-      "title": "Congress Passes Act to Provide Equal Treatment for Home School Graduates: ‘This Is About Fairness’",
-      "link": "https://mycharisma.com/news/congress-passes-act-to-provide-equal-treatment-for-home-school-graduates-this-is-about-fairness/",
-      "summary": "Congress recently passed the Home School Graduation Recognition Act to acknowledge homeschoolers as high school graduates, providing equal access to higher education and federal benefits. Amendments that were added in 1998 to the Higher Education Act of 1965…",
-      "outlet": "Charisma News",
-      "outlet_url": "",
-      "source_feed": "Charisma News",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-26T12:00:00Z",
-      "first_seen": "2026-12-26T13:56:10Z",
-      "image": {
-        "url": "https://mycharisma.com/wp-content/uploads/2026/10/Demon-Slayer-Devotional-428x600.jpg",
-        "via": "content:encoded"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "2501984a485ab02f",
-      "title": "When does Christmas actually end? Here are the different views",
-      "link": "https://www.ewtnnews.com/world/us/when-does-christmas-actually-end-here-are-the-different-views",
-      "summary": "Just how many days is Christmas? When should you take the tree down and remove the decorations?",
-      "outlet": "Catholic News Agency",
-      "outlet_url": "",
-      "source_feed": "Catholic News Agency",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-26T12:00:00Z",
-      "first_seen": "2026-12-26T13:56:10Z",
-      "image": {
-        "url": "https://cdn.ewtn.com/v1/images/three-kings?f=auto",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "fdb0c95f376da197",
-      "title": "Pope Leo XIV: Martyrs shine as a light of hope and conversion",
-      "link": "https://www.ewtnnews.com/vatican/pope-leo-xiv-martyrs-shine-as-a-light-of-hope-and-conversion",
-      "summary": "At the Angelus on the feast of St. Stephen, the pope denounced the hypocrisy of those who call for peace but prefer war and urged Christians to persevere in their faith.",
-      "outlet": "Catholic News Agency",
-      "outlet_url": "",
-      "source_feed": "Catholic News Agency",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-26T11:33:55Z",
-      "first_seen": "2026-12-26T13:56:10Z",
-      "image": {
-        "url": "https://cdn.ewtn.com/v1/6c2e5fe6-fd52-41b6-858b-203094e704bd?f=auto",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "596cdcf0d4b0833e",
-      "title": "StopAntisemitism names NYC Mayor Zohran Mamdani ‘Antisemite of the Year’ for 2026",
-      "link": "https://mycharisma.com/news/stopantisemitism-names-nyc-mayor-zohran-mamdani-antisemite-of-the-year-for-2026/",
-      "summary": "StopAntisemitism, a nonprofit advocacy organization, has named New York City Mayor Zohran Mamdani its “Antisemite of the Year” for 2026, citing what it describes as his repeated use of antisemitic rhetoric, promotion of anti-Israel activists and policies it…",
-      "outlet": "Charisma News",
-      "outlet_url": "",
-      "source_feed": "Charisma News",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-26T11:30:00Z",
-      "first_seen": "2026-12-26T13:56:10Z",
-      "image": {
-        "url": "https://mycharisma.com/wp-content/uploads/2026/04/Screenshot-2026-04-22-122557.png",
-        "via": "content:encoded"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "3669c98a8a54f5f8",
-      "title": "Pope prays for perseverance for Christians facing persecution, hostility",
-      "link": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-angelus-prays-christians-facing-persecution.html",
-      "summary": "Pope Leo XIV invites Christians facing persecution and hostility to look to the example of the first martyr, St. Stephen, praying that we may all spread peace in the world. Read all",
-      "outlet": "Vatican News",
-      "outlet_url": "",
-      "source_feed": "Vatican News",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-26T11:21:00Z",
-      "first_seen": "2026-12-26T13:56:10Z",
-      "image": {
-        "url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/26/2026-12-26-angelus/1798283209724.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "e5bbec94dde68978",
-      "title": "Pope: St. Stephen’s martyrdom shows ‘God always brings good out of evil’",
-      "link": "https://www.vaticannews.va/en/pope/news/2026-12/pope-angelus-st-stephen-martyrdom-god-good-over-evil.html",
-      "summary": "On the feast day of the first deacon and martyr, Pope Leo XIV says St. Stephen’s death highlights how Christmas offers us a renewal, “which, through the power of Christ’s love, overcomes violence and death.” Read all",
-      "outlet": "Vatican News",
-      "outlet_url": "",
-      "source_feed": "Vatican News",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-26T11:14:00Z",
-      "first_seen": "2026-12-26T13:56:10Z",
-      "image": {
-        "url": "https://www.vaticannews.va/content/dam/vaticannews/agenzie/images/srv/2026/12/26/2026-12-26-angelus/1798283216030.JPG/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "a66b4739c09ae676",
-      "title": "King Charles says new technology must not 'eclipse' our humanity",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNXB5ejc0RjVxZF8tOU5SWXI0MzY4ektXZjVJTGFYY21kYi04My1qYmdOaHJ5MmtfNXduY204ZGZad0NGOEJ6UEJBNnFBRDN5bXZxdEZ2OXVvV1AzRjNZaUZyaF8zU2t0U3VQam9NWUlsU3N5ck9zSktrNm9TZ0M0N1lyTEZlNTR5N01rTFUxOHZGR3J5UlV0bA?oc=5",
-      "summary": "King Charles says new technology must not 'eclipse' our humanity eNCA",
-      "outlet": "eNCA",
-      "outlet_url": "https://www.enca.com",
-      "source_feed": "Google News: church technology",
-      "tier": 1,
-      "category": "tech",
-      "published": "2026-12-26T11:02:28Z",
-      "first_seen": "2026-12-26T16:34:39Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-29T19:36:36Z"
-    },
-    {
-      "id": "26e48b993af6931f",
-      "title": "Finding a voice as a Haitian American artist between two cultures",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNN0JZMmhpd1oxbS1vOXNjNzZtSEhTbEpyVHJvelBoT0ZuakZnMmwzV1pCVU51a2UzcW1PY2tRWmlvOXlRVjlVdFBTdVZBNGJfcWpvanZ1N28taVJXNlZwT0lCNlhyYUVISVRGTFE2eW02N0YyRzNYc3c4My1fVE05WG9pc1plOHJNZzgyWQ?oc=5",
-      "summary": "Finding a voice as a Haitian American artist between two cultures The Haitian Times",
-      "outlet": "The Haitian Times",
-      "outlet_url": "https://haitiantimes.com",
-      "source_feed": "Google News: gospel artist",
-      "tier": 1,
-      "category": "gospel",
-      "published": "2026-12-26T11:00:00Z",
-      "first_seen": "2026-12-26T13:56:10Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-29T19:36:36Z"
-    },
-    {
-      "id": "86e288c28e7ed5a5",
-      "title": "Libs Flip Out After Hegseth Leads Troops in Christmas Prayer George Washington Would Have Been Proud to Offer",
-      "link": "https://mycharisma.com/news/libs-flip-out-after-hegseth-leads-troops-in-christmas-prayer-george-washington-would-have-been-proud-to-offer/",
-      "summary": "War Secretary Pete Hegseth triggered a whirlwind of leftist anger and gnashing of teeth on Wednesday by leading a group of American troops at Fort Bliss, Texas, in prayer. According to Newsweek, he visited the facility “to serve Christmas meals to soldiers…",
-      "outlet": "Charisma News",
-      "outlet_url": "",
-      "source_feed": "Charisma News",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-26T11:00:00Z",
-      "first_seen": "2026-12-26T13:56:10Z",
-      "image": {
-        "url": "https://mycharisma.com/wp-content/uploads/2026/10/Demon-Slayer-Devotional-428x600.jpg",
-        "via": "content:encoded"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "2a47815f5b5ed083",
-      "title": "New Catholic dating app Zelie puts prayer at center of dating experience",
-      "link": "https://www.ewtnnews.com/world/us/new-catholic-dating-app-zelie-puts-prayer-at-center-of-dating-experience",
-      "summary": "A new Catholic dating app called Zelie puts prayer at the center of dating, helping singles build relationships rooted in faith and discernment.",
-      "outlet": "Catholic News Agency",
-      "outlet_url": "",
-      "source_feed": "Catholic News Agency",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-26T11:00:00Z",
-      "first_seen": "2026-12-26T13:56:10Z",
-      "image": {
-        "url": "https://cdn.ewtn.com/v1/images/shutterstock_66722119?f=auto",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "eaa65ef906509232",
-      "title": "The Gospel Light Torch — Saturday, December 26, 2026: ‘I’m Dreaming of a Black Christmas — The Movie, Coming Soon’ with Daniel Whyte III",
-      "link": "https://blackchristiannews.com/the-gospel-light-torch-saturday-december-26-2026-im-dreaming-of-a-black-christmas-the-movie-coming-soon-with-daniel-whyte-iii/?utm_source=rss&utm_medium=rss&utm_campaign=the-gospel-light-torch-saturday-december-26-2026-im-dreaming-of-a-black-christmas-the-movie-coming-soon-with-daniel-whyte-iii",
-      "summary": "THE GOSPEL LIGHT TORCH with Daniel Whyte III · Saturday, December 26, 2026 I’M DREAMING OF A BLACK CHRISTMAS — The post The Gospel Light Torch — Saturday, December 26, 2026: ‘I’m Dreaming of a Black Christmas — The Movie, Coming Soon’ with Daniel Whyte III…",
-      "outlet": "Black Christian News Network",
-      "outlet_url": "",
-      "source_feed": "Black Christian News Network",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-26T10:01:24Z",
-      "first_seen": "2026-12-26T10:27:04Z",
-      "image": {
-        "url": "https://blackchristiannews.com/wp-content/uploads/2026/11/whyte-adult-children.jpg",
-        "via": "content:encoded"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "6fff8244504c2f62",
-      "title": "Nonstop worship, Grammy wins, and generosity: February 2026 in review",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVDNWR1pXRENTdjN0NjJRZ2Iyb0xNMjBoRG9FOE5sQTM5TG1JYmVWSENFckVSMGI0UnV3eXdpdHBCWS1IWVJHMnR4ZjFpLUhmeDNCd0RQR0FCM3piYWg2TGRqeEd5dkdqRWhlSVI1OGxOeUpOV0RQR2dQaUF4d3U4XzFxQWh0Q0NsTTBqdVVmbHV6YmJhQXowNE9ydzN4dw?oc=5",
-      "summary": "Nonstop worship, Grammy wins, and generosity: February 2026 in review CHVN Radio",
-      "outlet": "CHVN Radio",
-      "outlet_url": "https://chvnradio.com",
-      "source_feed": "Google News: CeCe Winans",
-      "tier": 1,
-      "category": "artist",
-      "published": "2026-12-26T09:04:24Z",
-      "first_seen": "2026-12-26T10:27:04Z",
-      "image": null,
-      "breaking": true,
-      "breaking_expires_at": "2026-12-26T22:27:04Z",
-      "image_tried": "2026-12-29T11:56:17Z"
-    },
-    {
-      "id": "c5ab77472ad2ef37",
-      "title": "St. Stephen: Visiting the spot where the first martyr died",
-      "link": "https://www.ewtnnews.com/world/europe/st-stephen-visiting-the-spot-where-the-first-martyr-died",
-      "summary": "A chapel of one form or another memorializing Stephen’s martyrdom has existed at the site since at least the fifth century.",
-      "outlet": "Catholic News Agency",
-      "outlet_url": "",
-      "source_feed": "Catholic News Agency",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-26T09:00:00Z",
-      "first_seen": "2026-12-26T10:27:04Z",
-      "image": {
-        "url": "https://cdn.ewtn.com/v1/9eb8d72a-b16f-4cae-b42a-ec2ab89a4c01?f=auto",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "f47f118c3afac1a9",
-      "title": "Lord's Day Reflection: Filled with wisdom!",
-      "link": "https://www.vaticannews.va/en/church/news/2026-12/gospel-reflection-holy-family-sunday.html",
-      "summary": "As the Church celebrates the Feast of the Holy Family of Jesus, Mary, and Joseph, Fr. Edmund Power reflects on the theme: “Filled with wisdom!\" Read all",
-      "outlet": "Vatican News",
-      "outlet_url": "",
-      "source_feed": "Vatican News",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-26T09:00:00Z",
-      "first_seen": "2026-12-26T10:27:04Z",
-      "image": {
-        "url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2022/09/30/Sunday-Gospel-Reflection1AEM.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "dca37b2b27df4f49",
-      "title": "This Time by Kirk Franklin (featuring GloRilla)",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwUGpyQnk4dmhFVGRkZFNfLW1OWm9XRVNucktSSXZoRWs0N2tjZW9paERDdHhUSVVKYW9YYWs2TXBDbDdaZDB6ZG4tSTYxdmNvWjFTVXN6a3A4TEZPOUFLSmwybFBLUQ?oc=5",
-      "summary": "This Time by Kirk Franklin (featuring GloRilla) Songfacts",
-      "outlet": "Songfacts",
-      "outlet_url": "https://www.songfacts.com",
-      "source_feed": "Google News: Kirk Franklin",
-      "tier": 1,
-      "category": "artist",
-      "published": "2026-12-26T08:27:03Z",
-      "first_seen": "2026-12-26T10:27:04Z",
-      "image": null,
-      "breaking": false,
-      "breaking_expires_at": null,
-      "image_tried": "2026-12-29T11:56:17Z"
-    },
-    {
-      "id": "8e7e0832e3f51482",
-      "title": "Barbara Mandrell Walked Away From Country Music 29 Years Ago — Now Garth Brooks and Wynonna Judd Are Bringing Her Biggest Hits Back to National Television",
-      "link": "https://www.jubileecast.com/articles/42283/20261226/barbara-mandrell-walked-away-from-country-music-29-years-ago-—-now-garth-brooks-and-wynonna-judd-are-bringing-her-biggest-hits-back-to-national-television.htm",
-      "summary": "Barbara Mandrell Walked Away From Country Music 29 Years Ago — Now Garth Brooks and Wynonna Judd Are Bringing Her Biggest Hits Back to National Television",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-26T07:56:07Z",
-      "first_seen": "2026-12-26T10:27:04Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33229/barbara-mandrell.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "5fb280febb9c9e99",
-      "title": "Donny Osmond Brings “I Am a Child of God” to Hollywood as CBS Airs Extraordinary Faith-Filled Concert Tonight",
-      "link": "https://www.jubileecast.com/articles/42282/20261226/donny-osmond-brings-i-am-a-child-of-god-to-hollywood-as-cbs-airs-extraordinary-faith-filled-concert-tonight.htm",
-      "summary": "Donny Osmond Brings “I Am a Child of God” to Hollywood as CBS Airs Extraordinary Faith-Filled Concert",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-26T07:52:47Z",
-      "first_seen": "2026-12-26T10:27:04Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33228/donny-osmond.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "6970ff975b59ddfb",
-      "title": "6 Shocking Secrets About Clint Eastwood Revealed Following His Death",
-      "link": "https://www.jubileecast.com/articles/42281/20261226/6-shocking-secrets-about-clint-eastwood-revealed-following-his-death.htm",
-      "summary": "6 Shocking Secrets About Clint Eastwood Revealed Following His Death",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-26T07:43:59Z",
-      "first_seen": "2026-12-26T10:27:04Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33186/clint-eastwood.jpg",
         "via": "media:content"
       },
       "breaking": false,
