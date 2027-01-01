@@ -1,8 +1,177 @@
 {
-  "generated_at": "2027-01-01T12:04:06Z",
+  "generated_at": "2027-01-01T13:53:34Z",
   "story_count": 600,
-  "with_photo": 456,
+  "with_photo": 453,
   "items": [
+    {
+      "id": "3a423fc051afa5a3",
+      "title": "Northwest Religion News: AI, Gun Laws and Warming Shelters",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MSVp5SmJEUVlqcXpIcHZuVDVaYUViLUs3OU1NeDVWc3dKTy1uUmpVSUd2TVBaVjR6WkdjNzJhVXk2R3BkNW9vVERTcHZ1ZG44NFZPSlVDRDkzS3lZUGYxNVJMU0JTbUstWk8yY3BvbHhaR1ZoNmc?oc=5",
+      "summary": "Northwest Religion News: AI, Gun Laws and Warming Shelters FāVS News",
+      "outlet": "FāVS News",
+      "outlet_url": "https://favs.news",
+      "source_feed": "Google News: faith and AI",
+      "tier": 1,
+      "category": "tech",
+      "published": "2027-01-01T13:40:00Z",
+      "first_seen": "2027-01-01T13:53:34Z",
+      "image": null,
+      "breaking": true,
+      "breaking_expires_at": "2027-01-02T01:53:34Z",
+      "image_tried": "2027-01-01T13:53:34Z"
+    },
+    {
+      "id": "c7766e37f70f486c",
+      "title": "Will Three Spider-Men Reunite? Doctor Doom's List Fuels Avengers: Secret Wars Speculation",
+      "link": "https://www.jubileecast.com/articles/42490/20270101/three-spider-men-avengers-secret-wars-tobey-maguire-andrew-garfield-tom-holland.htm",
+      "summary": "Will Three Spider-Men Reunite? Doctor Doom's List Fuels Avengers: Secret Wars Speculation",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2027-01-01T13:33:17Z",
+      "first_seen": "2027-01-01T13:53:34Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33315/andrew-garfield-tom-holland-and-tobey-maguire.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "dd2f327e428a6ab5",
+      "title": "Robert Downey Jr.'s Doctor Doom Christmas List Sparks Avengers: Secret Wars Speculation",
+      "link": "https://www.jubileecast.com/articles/42489/20270101/robert-downey-jr-doctor-doom-christmas-list-secret-wars.htm",
+      "summary": "Robert Downey Jr.'s Doctor Doom Christmas List Sparks Avengers: Secret Wars Speculation",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2027-01-01T13:27:53Z",
+      "first_seen": "2027-01-01T13:53:34Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33314/robert-downey-jr.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "eb9b5b365e2573ff",
+      "title": "Ghana: Diocese of Donkorkrom celebrates Holy Childhood Day",
+      "link": "https://www.vaticannews.va/en/africa/news/2027-01/ghana-diocese-of-donkorkrom-celebrates-holy-childhood-day.html",
+      "summary": "Bishop John Alphonse Asiedu, SVD, Bishop of the Catholic Diocese of Donkorkrom in Ghana’s eastern region, recently celebrated the annual missionary day for children in the diocese. Over 400 children from the various parishes within the Diocese of Donkorkrom…",
+      "outlet": "Vatican News",
+      "outlet_url": "",
+      "source_feed": "Vatican News",
+      "tier": 2,
+      "category": "faith",
+      "published": "2027-01-01T13:13:00Z",
+      "first_seen": "2027-01-01T13:53:34Z",
+      "image": {
+        "url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/30/img-20261229-wa0008aem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "83a587df521c5d46",
+      "title": "Who Is Hosting the 2027 Grammys? Alicia Keys Returns, and Christian Music Has a Lot at Stake",
+      "link": "https://www.jubileecast.com/articles/42488/20270101/who-is-hosting-grammys-2027-alicia-keys.htm",
+      "summary": "Who Is Hosting the 2027 Grammys? Alicia Keys Returns, and Christian Music Has a Lot at Stake",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2027-01-01T13:12:56Z",
+      "first_seen": "2027-01-01T13:53:34Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33313/alicia-keys.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "046ad2fa699c0360",
+      "title": "Smashing Pumpkins Ring In 2027 in Chicago, and Billy Corgan's Faith Is Worth Knowing",
+      "link": "https://www.jubileecast.com/articles/42487/20270101/smashing-pumpkins-new-years-eve-2027-billy-corgan-faith.htm",
+      "summary": "Smashing Pumpkins Ring In 2027 in Chicago, and Billy Corgan's Faith Is Worth Knowing",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2027-01-01T13:04:01Z",
+      "first_seen": "2027-01-01T13:53:34Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33312/smashing-pumpkins.jpg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "52c088209cea5ed5",
+      "title": "Thousands of youth gather in Poland for Taizé European Youth Meeting",
+      "link": "https://www.ewtnnews.com/world/europe/thousands-of-youth-gather-in-poland-for-taize-european-youth-meeting",
+      "summary": "Philippine bishops’ leader calls for defense of life; Kyrgyzstan investigates surrogacy cases; two French priests die in crash; and more in this week’s world news roundup.",
+      "outlet": "Catholic News Agency",
+      "outlet_url": "",
+      "source_feed": "Catholic News Agency",
+      "tier": 2,
+      "category": "faith",
+      "published": "2027-01-01T13:00:00Z",
+      "first_seen": "2027-01-01T13:53:34Z",
+      "image": {
+        "url": "https://cdn.ewtn.com/v1/images/lichtergottesdienst-taize?f=auto",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "a5de81177d08405a",
+      "title": "8 Things You Need to Know About Lainey Wilson’s Surprise New Album ‘Golden West’",
+      "link": "https://www.jubileecast.com/articles/42486/20270101/8-things-you-need-to-know-about-lainey-wilson-s-surprise-new-album-golden-west.htm",
+      "summary": "8 Things You Need to Know About Lainey Wilson’s Surprise New Album ‘Golden West’",
+      "outlet": "JubileeCast",
+      "outlet_url": "",
+      "source_feed": "JubileeCast",
+      "tier": 3,
+      "category": "gospel-trade",
+      "published": "2027-01-01T12:19:03Z",
+      "first_seen": "2027-01-01T13:53:34Z",
+      "image": {
+        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33053/lainey-wilson.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "a1fcacbf058155d7",
+      "title": "Pope Leo XIV deplores attacks on Christians in Mozambique",
+      "link": "https://www.ewtnnews.com/vatican/pope-leo-xiv-deplores-attacks-on-christians-in-mozambique",
+      "summary": "The pontiff appealed to authorities to protect religious freedom following deadly attacks on Christian communities in northern Mozambique.",
+      "outlet": "Catholic News Agency",
+      "outlet_url": "",
+      "source_feed": "Catholic News Agency",
+      "tier": 2,
+      "category": "faith",
+      "published": "2027-01-01T12:08:37Z",
+      "first_seen": "2027-01-01T13:53:34Z",
+      "image": {
+        "url": "https://cdn.ewtn.com/v1/2b5a3579-d5bc-40af-8a60-5328218e16a0?f=auto",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
     {
       "id": "1ae9d8c7b3e4f830",
       "title": "We Are Witnessing One Of The Worst Winter Storms In California History, And This Could Be Just The Beginning Of An Absolutely Epic Disaster",
@@ -36,6 +205,61 @@
       "first_seen": "2027-01-01T12:04:06Z",
       "image": {
         "url": "https://cdn.ewtn.com/v1/603ff39f-1137-4c21-9c9a-8c18fde92411?f=auto",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "afadd040a78a95be",
+      "title": "Alvin Love III resigns from Nashville Life Church",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcThmTzItVjgwNFNOeHpQSFBVMnIxOXFYU3JhTUhaTWVCR0V5NG40elk5SWRrWnZMNVZROGwtVklKUkR4WDNDOEdUeG5YSjlaSkNBdjhYbGFzWmJIamlNdkVndFZCWUVWUDRKeFk5QkZsdXVEelpRcDdwSkp3c0ItbHRR?oc=5",
+      "summary": "Alvin Love III resigns from Nashville Life Church Nashville Banner",
+      "outlet": "Nashville Banner",
+      "outlet_url": "https://nashvillebanner.com",
+      "source_feed": "Google News: CeCe Winans",
+      "tier": 1,
+      "category": "artist",
+      "published": "2027-01-01T12:00:00Z",
+      "first_seen": "2027-01-01T13:53:34Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2027-01-01T13:53:34Z"
+    },
+    {
+      "id": "3f0417d072e65d21",
+      "title": "53 dialogue processes seek to restore peace around the world",
+      "link": "https://www.vaticannews.va/en/world/news/2027-01/53-dialogue-processes-seek-to-restore-peace-around-world.html",
+      "summary": "A research centre in Catalonia, Spain, studies the causes of armed conflicts that shake communities in so many countries, with the aim of strengthening efforts not only to bring hostilities to an end but also to prevent renewed fighting or new outbreaks of…",
+      "outlet": "Vatican News",
+      "outlet_url": "",
+      "source_feed": "Vatican News",
+      "tier": 2,
+      "category": "faith",
+      "published": "2027-01-01T12:00:00Z",
+      "first_seen": "2027-01-01T13:53:34Z",
+      "image": {
+        "url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/30/monumento-da-paz-na-cidade-do-luenaaem.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "4c3ba545b3dac17e",
+      "title": "Pope appeals for safeguarding of Christian communities in northern Mozambique",
+      "link": "https://www.vaticannews.va/en/pope/news/2027-01/pope-appeals-for-protection-of-christian-communities-mozambique.html",
+      "summary": "Following the Angelus prayer on New Year’s Day, Pope Leo XIV expresses his sorrow over recent attacks against Christian communities in northern Mozambique and appeals to authorities to protect the right to life and religious freedom. Meanwhile, the country’s…",
+      "outlet": "Vatican News",
+      "outlet_url": "",
+      "source_feed": "Vatican News",
+      "tier": 2,
+      "category": "faith",
+      "published": "2027-01-01T11:53:00Z",
+      "first_seen": "2027-01-01T13:53:34Z",
+      "image": {
+        "url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/31/jira-04.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
         "via": "media:content"
       },
       "breaking": false,
@@ -228,6 +452,23 @@
       },
       "breaking": false,
       "breaking_expires_at": null
+    },
+    {
+      "id": "0fa2bc203afb62dd",
+      "title": "Whose Values Should Shape AI? Doha Debates Releases Town Hall on Faith and Artificial Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xZzNiYVZ5NnZpS0RjYzl6ZHh1UUNfSzFvdHc3RXdLVXFQaThjSGNDMzcwX0ljc0JGLVQ1WkNqTEhzVEFrVFNKb3NjNA?oc=5",
+      "summary": "Whose Values Should Shape AI? Doha Debates Releases Town Hall on Faith and Artificial Intelligence AFP.com",
+      "outlet": "AFP.com",
+      "outlet_url": "https://www.afp.com",
+      "source_feed": "Google News: faith and AI",
+      "tier": 1,
+      "category": "tech",
+      "published": "2027-01-01T10:32:26Z",
+      "first_seen": "2027-01-01T13:53:34Z",
+      "image": null,
+      "breaking": false,
+      "breaking_expires_at": null,
+      "image_tried": "2027-01-01T13:53:34Z"
     },
     {
       "id": "63eb9252423cab4d",
@@ -801,6 +1042,25 @@
       "category": "faith",
       "published": "2026-12-31T22:14:47Z",
       "first_seen": "2026-12-31T23:20:13Z",
+      "image": {
+        "url": "https://cdn.ewtn.com/v1/aci-africa-news-photos-2026-05-02t081400_1777706986_pknffc?f=auto",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
+    {
+      "id": "63b02c3a109fef98",
+      "title": "Mozambique Ministry of Defense condemns ‘religious persecution’ after 34 Christians beheaded.",
+      "link": "https://www.ewtnnews.com/world/africa/mozambique-ministry-of-national-defense-condemns-religious-persecution-after-34-christians",
+      "summary": "Mozambique, the U.S., and the U.N. have condemned the terrorist attack. Religious freedom advocates warn of the rising Islamist insurgency in the northern part of the country.",
+      "outlet": "Catholic News Agency",
+      "outlet_url": "",
+      "source_feed": "Catholic News Agency",
+      "tier": 2,
+      "category": "faith",
+      "published": "2026-12-31T22:14:47Z",
+      "first_seen": "2027-01-01T13:53:34Z",
       "image": {
         "url": "https://cdn.ewtn.com/v1/aci-africa-news-photos-2026-05-02t081400_1777706986_pknffc?f=auto",
         "via": "media:content"
@@ -6551,7 +6811,7 @@
       "image": null,
       "breaking": false,
       "breaking_expires_at": null,
-      "image_tried": "2026-12-29T13:52:09Z"
+      "image_tried": "2027-01-01T13:53:34Z"
     },
     {
       "id": "72e0e97a54890050",
@@ -10845,272 +11105,6 @@
       "first_seen": "2026-12-26T13:56:10Z",
       "image": {
         "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33234/david-corenswet-and-isabel-may.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "85e84aad534c82fe",
-      "title": "Pope Leo mourns Cardinal Rigali, Philadelphia archbishop who gave ‘years of service’ to Church",
-      "link": "https://www.ewtnnews.com/world/us/pope-leo-mourns-cardinal-rigali-philadelphia-archbishop-who-gave-years-of-service-to-church",
-      "summary": "The long-serving prelate died on Christmas Day at 91.",
-      "outlet": "Catholic News Agency",
-      "outlet_url": "",
-      "source_feed": "Catholic News Agency",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-26T13:38:51Z",
-      "first_seen": "2026-12-26T13:56:10Z",
-      "image": {
-        "url": "https://cdn.ewtn.com/v1/a550b104-1da6-48a5-80c7-a85defe7ce07?f=auto",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "03ae48b636c98ecc",
-      "title": "Ariana Grande Takes Center Stage in Swarovski's Theatrical 2026 Holiday Campaign",
-      "link": "https://www.jubileecast.com/articles/42290/20261226/ariana-grande-swarovski-joy-holiday-campaign-2026.htm",
-      "summary": "Ariana Grande Takes Center Stage in Swarovski's Theatrical 2026 Holiday Campaign",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-26T13:35:37Z",
-      "first_seen": "2026-12-26T13:56:10Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33233/ariana-grande.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "01bc37266ad96d8c",
-      "title": "Why Aren't Storm and Jean Grey in \"Avengers: Doomsday\"? The Russo Brothers Explain",
-      "link": "https://www.jubileecast.com/articles/42289/20261226/why-storm-jean-grey-not-in-avengers-doomsday-russo-brothers.htm",
-      "summary": "Why Aren't Storm and Jean Grey in \"Avengers: Doomsday\"? The Russo Brothers Explain",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-26T13:25:28Z",
-      "first_seen": "2026-12-26T13:56:10Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33232/xmen-avengers-doomsday.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "f1eabc203a3000e8",
-      "title": "Bonhoeffer Returns to Theaters for Limited Re-Release in January",
-      "link": "https://rapzilla.com/2026-12-bonhoeffer-returns-to-theaters-for-limited-re-release-in-january/",
-      "summary": "Bonhoeffer returns to theaters Jan. 24-27, 2027, with a new Eric Metaxas conversation, ending on International Holocaust Remembrance Day. The post Bonhoeffer Returns to Theaters for Limited Re-Release in January appeared first on Rapzilla .",
-      "outlet": "Rapzilla",
-      "outlet_url": "",
-      "source_feed": "Rapzilla",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-26T13:25:17Z",
-      "first_seen": "2026-12-26T13:56:10Z",
-      "image": {
-        "url": "http://cdn.rapzilla.com/wp-content/uploads/2026/12/21212443/Bonhoeffer-1000x600-1.jpg",
-        "via": "og:image"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "981e1d1ceb77d72d",
-      "title": "Michael Jackson's \"Thriller\" Hits 300 Weeks, and It's Not His Only Album Still Charting",
-      "link": "https://www.jubileecast.com/articles/42288/20261226/michael-jackson-thriller-300-weeks-uk-albums-chart.htm",
-      "summary": "Michael Jackson's \"Thriller\" Hits 300 Weeks, and It's Not His Only Album Still Charting",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-26T13:14:14Z",
-      "first_seen": "2026-12-26T13:56:10Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/9750/michael-jackson.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "e30749478ddf1e62",
-      "title": "Is \"Mr. Irrelevant\" Worth Watching? Christmas Audiences Give the John Tuggle Movie an A",
-      "link": "https://www.jubileecast.com/articles/42287/20261226/is-mr-irrelevant-worth-watching-cinemascore-runtime-john-tuggle.htm",
-      "summary": "Is \"Mr. Irrelevant\" Worth Watching? Christmas Audiences Give the John Tuggle Movie an A",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-26T13:08:35Z",
-      "first_seen": "2026-12-26T13:56:10Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/32739/mr-irrelevant.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "8ee786b8c59f9372",
-      "title": "The Boss Of ChatGPT Is Constructing A $30 Million Survival Compound To Prepare For A Coming Apocalypse",
-      "link": "https://mycharisma.com/news/the-boss-of-chatgpt-is-constructing-a-30-million-survival-compound-to-prepare-for-a-coming-apocalypse/",
-      "summary": "ChatGPT has been bombarding us with annoying commercials that are intended to convince us that AI can make our lives so much more wonderful. Meanwhile, the boss of the company that owns and develops ChatGPT is spending 30 million dollars to build an…",
-      "outlet": "Charisma News",
-      "outlet_url": "",
-      "source_feed": "Charisma News",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-26T13:00:00Z",
-      "first_seen": "2026-12-26T13:56:10Z",
-      "image": {
-        "url": "https://mycharisma.com/wp-content/uploads/2026/10/Demon-Slayer-Devotional-428x600.jpg",
-        "via": "content:encoded"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "ce25db5193f3886c",
-      "title": "Silent nights in Lebanon’s mountains: The Monastery of the Divine Nativity",
-      "link": "https://www.ewtnnews.com/world/middle-east/a-place-of-silence-in-lebanon-s-mountains-the-monastery-of-the-divine-nativity",
-      "summary": "The monastery bears a message in its name that reaches beyond its location: The mystery of the Incarnation remains a renewed proclamation of God’s closeness to humanity.",
-      "outlet": "Catholic News Agency",
-      "outlet_url": "",
-      "source_feed": "Catholic News Agency",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-26T13:00:00Z",
-      "first_seen": "2026-12-26T13:56:10Z",
-      "image": {
-        "url": "https://cdn.ewtn.com/v1/dabef9d1-f6bd-4616-8668-8793d3d50114?f=auto",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "f42aa983e1e3858b",
-      "title": "Brooke Sterling's Christmas Day Anthem Has Fans Talking: Who Is She?",
-      "link": "https://www.jubileecast.com/articles/42286/20261226/who-sang-national-anthem-bears-packers-christmas-brooke-sterling.htm",
-      "summary": "Brooke Sterling's Christmas Day Anthem Has Fans Talking: Who Is She?",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-26T12:58:24Z",
-      "first_seen": "2026-12-26T13:56:10Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33231/brooke-sterling.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "75aaf7d5f0c76e51",
-      "title": "Hilary Swank Welcomes Baby No. 3 at 52 and Shares First Photos From Home",
-      "link": "https://www.jubileecast.com/articles/42285/20261226/did-hilary-swank-have-her-baby-third-child-christmas-2026.htm",
-      "summary": "Hilary Swank Welcomes Baby No. 3 at 52 and Shares First Photos From Home",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-26T12:50:14Z",
-      "first_seen": "2026-12-26T13:56:10Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/33230/hilary-swank.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "d2871e0165db817f",
-      "title": "Who Returns in \"Avengers: Secret Wars\"? The Russo Brothers Explain That \"Doomsday\" Cliffhanger",
-      "link": "https://www.jubileecast.com/articles/42284/20261226/avengers-secret-wars-return-explained-russo-brothers-doomsday-ending.htm",
-      "summary": "Who Returns in \"Avengers: Secret Wars\"? The Russo Brothers Explain That \"Doomsday\" Cliffhanger",
-      "outlet": "JubileeCast",
-      "outlet_url": "",
-      "source_feed": "JubileeCast",
-      "tier": 3,
-      "category": "gospel-trade",
-      "published": "2026-12-26T12:41:43Z",
-      "first_seen": "2026-12-26T13:56:10Z",
-      "image": {
-        "url": "https://jubileecast-29b4.kxcdn.com/data/images/full/31876/avengers-doomsday.jpg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "0b2c083f9f7fe539",
-      "title": "2 Murdered During San Francisco Bible Study, Police Recover Manifesto from Alleged Killer",
-      "link": "https://mycharisma.com/news/2-murdered-during-san-francisco-bible-study-police-recover-manifesto-from-alleged-killer/",
-      "summary": "Two people were killed during a recent Bible study in San Francisco in an attack in which a manifesto aimed at one victim was later recovered. San Francisco District Attorney Brooke Jenkins said Ronald Joseph Lafaye, 64, of San Francisco, faces two counts of…",
-      "outlet": "Charisma News",
-      "outlet_url": "",
-      "source_feed": "Charisma News",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-26T12:30:00Z",
-      "first_seen": "2026-12-26T13:56:10Z",
-      "image": {
-        "url": "https://mycharisma.com/wp-content/uploads/2026/10/Demon-Slayer-Devotional-428x600.jpg",
-        "via": "content:encoded"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "dddca34f88cd7632",
-      "title": "Pope Leo expresses gratitude for life of US Cardinal Justin Rigali",
-      "link": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-mourns-cardinal-justin-rigali-death.html",
-      "summary": "Pope Leo XIV expresses his sadness to learn of the death of Cardinal Justin Rigali, Archbishop Emeritus of Philadelphia, who died on Christmas Day at the age of 91. Read all",
-      "outlet": "Vatican News",
-      "outlet_url": "",
-      "source_feed": "Vatican News",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-26T12:16:00Z",
-      "first_seen": "2026-12-26T13:56:10Z",
-      "image": {
-        "url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2026/dicembre/26/06.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "40836866585c266c",
-      "title": "Cardinal Brislin echoes Pope Leo’s call to protect children",
-      "link": "https://www.vaticannews.va/en/africa/news/2026-12/cardinal-brislin-echoes-pope-leo-s-call-to-protect-children.html",
-      "summary": "In his homily on Christmas Day in Johannesburg, the South African Cardinal called for prayers for children affected by war, violence and exploitation, echoing Pope Leo XIV’s appeal for humanity to awaken to its responsibility towards the most vulnerable. Read…",
-      "outlet": "Vatican News",
-      "outlet_url": "",
-      "source_feed": "Vatican News",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-26T12:12:00Z",
-      "first_seen": "2026-12-26T13:56:10Z",
-      "image": {
-        "url": "https://www.vaticannews.va/content/dam/vaticannews/multimedia/2025/dicembre/26/Cathedral-65th-anniversary.-Cardinal-Brislin.jpg/_jcr_content/renditions/cq5dam.thumbnail.cropped.750.422.jpeg",
         "via": "media:content"
       },
       "breaking": false,
