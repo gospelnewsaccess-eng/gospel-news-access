@@ -5,6 +5,10 @@
      deliberately never listed here. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+  <url><loc>https://gospelnewsaccess.com/story/beijing-house-church-14-christians-missing-house-of-cypress-feng-xuewei-christmas-crackdown.html</loc>
+    <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
+    <news:publication_date>2027-01-01T03:49:00Z</news:publication_date>
+    <news:title>They Were Taken the Sunday Before Christmas. Fourteen Members of a Beijing House Church Are Still Missing</news:title></news:news></url>
   <url><loc>https://gospelnewsaccess.com/story/sterling-glass-blind-boys-of-alabama-survives-church-parking-lot-crash-greensboro.html</loc>
     <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
     <news:publication_date>2026-12-31T23:52:00Z</news:publication_date>
@@ -33,8 +37,4 @@
     <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
     <news:publication_date>2026-12-30T13:55:00Z</news:publication_date>
     <news:title>‘More Urgent Than Ever’: Pope Leo Speaks Out on the Cuba Strike and Asks Both Sides to Talk</news:title></news:news></url>
-  <url><loc>https://gospelnewsaccess.com/story/philomena-lee-dies-93-irish-mother-son-anthony-convent-philomenas-law-forgive.html</loc>
-    <news:news><news:publication><news:name>Gospel News Access</news:name><news:language>en</news:language></news:publication>
-    <news:publication_date>2026-12-30T03:50:00Z</news:publication_date>
-    <news:title>‘She Never Lost Her Ability to Love, Laugh or Forgive’: Philomena Lee, Mother Who Searched 50 Years for Her Son, Dies at 93</news:title></news:news></url>
 </urlset>
