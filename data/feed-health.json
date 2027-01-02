@@ -11,12 +11,11 @@
     },
     "Google News: Black church": {
       "consecutive_zero": 0,
-      "consecutive_error": 1,
+      "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2027-01-02T13:43:46Z",
-      "last_item_count": 0,
-      "last_status": "error",
-      "last_error": "HTTP 429"
+      "last_checked": "2027-01-02T13:55:43Z",
+      "last_item_count": 100,
+      "last_status": "ok"
     },
     "Google News: megachurch": {
       "consecutive_zero": 0,
@@ -166,13 +165,12 @@
     },
     "Google News: Todd Dulaney": {
       "consecutive_zero": 0,
-      "consecutive_error": 1,
+      "consecutive_error": 0,
       "flagged": false,
-      "last_checked": "2027-01-02T13:46:06Z",
-      "last_item_count": 0,
-      "last_status": "error",
-      "flagged_since": "2026-11-17T05:00:35Z",
-      "last_error": "HTTP 429"
+      "last_checked": "2027-01-02T13:55:48Z",
+      "last_item_count": 84,
+      "last_status": "ok",
+      "flagged_since": "2026-11-17T05:00:35Z"
     },
     "Google News: Jonathan McReynolds": {
       "consecutive_zero": 0,
@@ -433,6 +431,6 @@
       "flagged_since": "2026-12-23T18:39:14Z"
     }
   },
-  "updated_at": "2027-01-02T13:43:45Z",
+  "updated_at": "2027-01-02T13:55:42Z",
   "flagged_feeds": []
 }
