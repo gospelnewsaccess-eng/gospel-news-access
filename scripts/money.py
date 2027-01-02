@@ -154,7 +154,7 @@ def advertise(site):
 <ol class="mk-steps">
 <li><b>Tell us what you need.</b> The format, your dates, and a link to what you are promoting.</li>
 <li><b>Pay online, or ask for an invoice.</b> The booking links above are secure card checkout by Stripe, processed by PR STARPOWER. Full refund if an editor cannot accept your release or booking.</li>
-<li><b>Send us the details.</b> Email your text, photos you have the right to use, and a contact name to <a class="inl" href="mailto:info@worldnewswirepress.com?subject=Gospel%%20News%%20Access">info@worldnewswirepress.com</a>, the desk at our partner wire, World Newswire Press. Put &ldquo;Gospel News Access&rdquo; in the subject line. We confirm the dates in writing.</li>
+<li><b>Send us the details.</b> Email your text, photos you have the right to use, and a contact name to <a class="inl" href="mailto:info@gospelnewsaccess.com?subject=My%%20booking">info@gospelnewsaccess.com</a>. Use the same email address you paid with, so we can match your order. We confirm the dates in writing.</li>
 <li><b>We publish and report.</b> Once payment is in, your placement goes live on schedule and you receive the live links.</li>
 </ol>
 
