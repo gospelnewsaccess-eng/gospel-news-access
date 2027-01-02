@@ -13,6 +13,7 @@ import sys
 
 sys.path.insert(0, __file__.rsplit("/", 1)[0])
 import gnalib as g  # noqa: E402
+import story_pages as sp  # noqa: E402
 
 SITE = g.SITE_URL
 NAME = g.SITE_NAME
@@ -77,7 +78,8 @@ def rel(depth: int, path: str) -> str:
 
 def head(title: str, description: str, canonical: str, depth: int = 0,
          schema_blocks: list[str] | None = None, image: str | None = None,
-         page_type: str = "WebPage", ads: bool = True) -> str:
+         page_type: str = "WebPage", ads: bool = True,
+         robots: str = "index, follow, max-image-preview:large, max-snippet:-1") -> str:
     """
     The <head> of every page: what it is called, what it is about, how it
     looks when shared, and the machine-readable description search engines
@@ -101,7 +103,7 @@ def head(title: str, description: str, canonical: str, depth: int = 0,
 <title>{g.esc(full_title)}</title>
 <meta name="description" content="{g.esc(description)}">
 <link rel="canonical" href="{g.esc(canonical)}">
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="robots" content="{g.esc(robots)}">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{g.esc(NAME)}">
@@ -145,7 +147,7 @@ def breaking_banner(stories: list[dict], depth: int = 0) -> str:
     return f"""<div class="breaking">
   <div class="wrap">
     <span class="breaking__tag">Breaking</span>
-    <span class="breaking__hd"><a href="{g.esc(s['link'])}" rel="noopener">{g.esc(s['title'])}</a></span>
+    <span class="breaking__hd"><a href="{g.esc(sp.href(s, depth))}"{sp.attrs()}>{g.esc(s['title'])}</a></span>
   </div>
 </div>
 """
@@ -225,8 +227,8 @@ def footer(depth: int = 0) -> str:
     </div>
     <div class="foot__legal">
       <p><strong>Gospel News Access</strong> is an independent gospel, Christian and
-      faith news wire. Headlines on the wire link to the publication that reported
-      them; photographs are displayed from the original publisher and credited to
+      faith news wire. Headlines on the wire credit and link to the publication that
+      reported them; photographs are displayed from the original publisher and credited to
       them. Copyright in that material remains with its owner.</p>
       <p>Gospel News Access does not accept payment for news coverage, for chart
       consideration, or for chart position. See our
@@ -257,6 +259,10 @@ def _byline(story: dict, now) -> str:
     bits.append('<span class="byline__src">%s</span>' % g.esc(story.get("outlet") or "Wire"))
     bits.append('<span class="byline__dot">&bull;</span>')
     bits.append("<time datetime=\"%s\">%s</time>" % (g.esc(story["published"]), g.esc(g.human_age(published, now))))
+    if sp.STORY_PAGES:
+        # The small direct way out, for readers who want to skip our page.
+        bits.append('<a class="byline__out" href="%s" rel="noopener" target="_blank">Read at source &#8599;</a>'
+                    % g.esc(story["link"]))
     return '<p class="byline">%s</p>' % "".join(bits)
 
 
@@ -281,20 +287,20 @@ def card(story: dict, now=None) -> str:
     """
     now = now or g.now_utc()
     img = story.get("image")
-    link = g.esc(story["link"])
+    link, attrs = g.esc(sp.href(story)), sp.attrs()
     title = g.esc(story["title"])
     dek = ('<p class="card__dek">%s</p>' % g.esc(story["summary"])) if story.get("summary") else ""
 
     if img:
         return f"""<article class="card">
-  <figure class="card__fig"><a href="{link}" rel="noopener" target="_blank"><img src="{g.esc(img['url'])}" alt="" loading="lazy" referrerpolicy="no-referrer"></a><figcaption class="card__credit">{g.esc(_photo_credit(story))}</figcaption></figure>
-  <h3 class="card__hd"><a href="{link}" rel="noopener" target="_blank">{title}</a></h3>
+  <figure class="card__fig"><a href="{link}"{attrs}><img src="{g.esc(img['url'])}" alt="" loading="lazy" referrerpolicy="no-referrer"></a><figcaption class="card__credit">{g.esc(_photo_credit(story))}</figcaption></figure>
+  <h3 class="card__hd"><a href="{link}"{attrs}>{title}</a></h3>
   {dek}
   {_byline(story, now)}
 </article>
 """
     return f"""<article class="card card--text">
-  <h3 class="card__hd"><a href="{link}" rel="noopener" target="_blank">{title}</a></h3>
+  <h3 class="card__hd"><a href="{link}"{attrs}>{title}</a></h3>
   {dek}
   {_byline(story, now)}
 </article>
@@ -326,18 +332,18 @@ def original_card(article: dict, depth: int = 0, now=None) -> str:
 def hero(story: dict, now=None) -> str:
     now = now or g.now_utc()
     img = story.get("image")
-    link = g.esc(story["link"])
+    link, attrs = g.esc(sp.href(story)), sp.attrs()
     title = g.esc(story["title"])
     dek = ('<p class="hero__dek">%s</p>' % g.esc(story["summary"])) if story.get("summary") else ""
     if img:
         credit = "Photo: %s" % g.esc(story.get("outlet") or "original publisher")
         return f"""<article class="hero">
   <figure class="hero__fig">
-    <a href="{link}" rel="noopener" target="_blank"><img src="{g.esc(img['url'])}" alt="" referrerpolicy="no-referrer"></a>
+    <a href="{link}"{attrs}><img src="{g.esc(img['url'])}" alt="" referrerpolicy="no-referrer"></a>
     <figcaption class="hero__credit">{credit}</figcaption>
   </figure>
   <div>
-    <h2 class="hero__hd"><a href="{link}" rel="noopener" target="_blank">{title}</a></h2>
+    <h2 class="hero__hd"><a href="{link}"{attrs}>{title}</a></h2>
     {dek}
     {_byline(story, now)}
   </div>
@@ -345,7 +351,7 @@ def hero(story: dict, now=None) -> str:
 """
     return f"""<article class="hero hero--text">
   <div>
-    <h2 class="hero__hd"><a href="{link}" rel="noopener" target="_blank">{title}</a></h2>
+    <h2 class="hero__hd"><a href="{link}"{attrs}>{title}</a></h2>
     {dek}
     {_byline(story, now)}
   </div>

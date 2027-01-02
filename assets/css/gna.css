@@ -584,3 +584,31 @@ a:hover{text-decoration:underline;}
 main.wrap > .mk{padding-left:0;padding-right:0}
 /* long web addresses in a story must wrap on phones */
 .prose p{overflow-wrap:anywhere}
+
+/* Story pages (s/): our page between a wire headline and the outlet's story.
+   Written by scripts/story_pages.py. */
+.byline__out{margin-left:auto;padding:6px 0;color:var(--paper-2);font-weight:700}
+.sp{max-width:760px;margin:0 auto;overflow-wrap:break-word}
+.sp__crumb{font-size:12px;color:var(--paper-2);margin:18px 0 12px}
+.sp__crumb a{color:var(--blue)}
+.sp h1{font-family:var(--serif);font-size:clamp(28px,6vw,42px);line-height:1.12;letter-spacing:-.015em;margin:0 0 12px}
+.sp__fig{margin:18px 0}
+.sp__fig img{width:100%;max-height:520px;object-fit:contain;background:var(--ink-3)}
+.sp__fig figcaption{font-size:12px;color:var(--paper-2);padding-top:6px}
+.sp__brief{border-left:3px solid var(--gold);background:var(--ink-2);padding:16px 18px;margin:18px 0}
+.sp__brief h2{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin:0 0 8px}
+.sp__brief p{font-size:17px;line-height:1.6;margin:0}
+.sp__cta{margin:22px 0 8px}
+.sp__cta .btn{display:block;text-align:center;padding:17px 18px;font-size:15px;letter-spacing:.04em}
+.sp__cta small{display:block;text-align:center;color:var(--paper-2);font-size:13px;margin-top:9px}
+.sp__ours{display:grid;gap:14px;background:var(--ink-2);border:1px solid var(--line);padding:14px}
+.sp__ours img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.sp__ours b{display:block;font-family:var(--serif);font-size:20px;line-height:1.2;margin-bottom:6px}
+.sp__ours em{display:block;font-style:normal;font-size:14px;color:var(--paper-2)}
+@media (min-width:640px){.sp__ours{grid-template-columns:240px 1fr}}
+.sp__more{list-style:none;margin:0;padding:0}
+.sp__more li{border-bottom:1px solid var(--line);padding:12px 0}
+.sp__more a{display:block;font-weight:700;font-size:16px;line-height:1.3}
+.sp__more span{display:block;font-size:12px;color:var(--paper-2);margin-top:5px}
+.sp__ad{text-align:center;border:1px solid var(--line);padding:16px;margin:28px 0 40px;font-size:14px;color:var(--paper-2)}
+.sp__ad a{color:var(--gold);font-weight:700}

@@ -23,6 +23,7 @@ from datetime import timedelta
 
 sys.path.insert(0, __file__.rsplit("/", 1)[0])
 import gnalib as g          # noqa: E402
+import story_pages as sp  # noqa: E402
 import layout as L          # noqa: E402
 
 SITE = g.SITE_URL
@@ -1553,7 +1554,7 @@ marked and dated; they are not the same thing and we do not use one word to hide
 the other.</p>
 
 <h2>Wire stories</h2>
-<p>Most headlines on our front page are from other publications and link to them.
+<p>Most headlines on our front page are from other publications. Tapping one opens a short page here that credits the publication and links to its full story.
 If one of those stories is wrong, the correction has to come from the publication
 that wrote it &mdash; we cannot correct somebody else&rsquo;s reporting. Tell us
 anyway: if a story is seriously wrong we will remove it from our wire.</p>
@@ -2007,6 +2008,7 @@ def render_all() -> None:
     render_eeat()
     arts = render_originals()
     render_press()
+    print("  story pages: %d live, %d written, %d removed" % sp.render(stories(), arts))
     render_sitemaps(arts)
     render_feed(arts)
     render_404()
