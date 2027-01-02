@@ -318,7 +318,7 @@ def original_card(article: dict, depth: int = 0, now=None) -> str:
     return f"""<article class="card card--text">
   <h3 class="card__hd"><a href="{g.esc(link)}">{g.esc(article['title'])}</a></h3>
   {dek}
-  <p class="byline"><span class="byline__src">Gospel News Access</span><span class="byline__dot">&bull;</span><time datetime="{g.esc(article['published'])}">{g.esc(g.human_age(published, now))}</time></p>
+  <p class="byline"><span class="byline__src">{'Sponsored' if article.get('sponsored') else 'Gospel News Access'}</span><span class="byline__dot">&bull;</span><time datetime="{g.esc(article['published'])}">{g.esc(g.human_age(published, now))}</time></p>
 </article>
 """
 

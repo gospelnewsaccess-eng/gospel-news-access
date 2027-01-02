@@ -138,7 +138,7 @@ def article_schema(a: dict) -> str:
     """NewsArticle — used ONLY on original reporting that we actually wrote."""
     obj = {
         "@context": "https://schema.org",
-        "@type": "NewsArticle",
+        "@type": "AdvertiserContentArticle" if a.get("sponsored") else "NewsArticle",
         "headline": a["title"],
         "datePublished": a["published"],
         "dateModified": a.get("updated") or a["published"],
@@ -269,11 +269,12 @@ def featured_html(ours: list[dict]) -> tuple[str, str]:
         html = (
             '<section class="feature%s" aria-label="Featured story">'
             '<a class="feature__img" href="%s"><img src="%s"%s alt="%s"></a>'
-            '<div class="feature__copy"><p class="feature__tag">Featured</p>'
+            '<div class="feature__copy"><p class="feature__tag">%s</p>'
             '<h2><a href="%s">%s</a></h2><p class="feature__dek">%s</p>'
             '<p class="feature__by">%s</p></div></section>'
             % (" feature--portrait" if a.get("feature_layout") == "portrait" else "",
-               href, g.esc(img), style, g.esc(a.get("image_alt", "")), href,
+               href, g.esc(img), style, g.esc(a.get("image_alt", "")),
+               "Sponsored feature" if a.get("sponsored") else "Featured", href,
                g.esc(a["title"]), g.esc(a.get("standfirst", "")), g.esc(a.get("byline", ""))))
         return html, a["slug"]
     return "", ""
@@ -601,15 +602,17 @@ def render_video() -> None:
 # ---------------------------------------------------------------------------
 def prose_page(path: str, nav_key: str, title: str, description: str,
                body: str, depth: int = 0, crumbs=None, extra_schema=None,
-               ads: bool = True) -> None:
+               ads: bool = True, image: str | None = None) -> None:
     url = SITE + "/" + path
+    # The photo Facebook and others show when the page is shared.
+    image = (SITE + "/" + image) if image and not image.startswith("http") else image
     schema = []
     if crumbs:
         schema.append(L.breadcrumbs(crumbs))
     if extra_schema:
         schema.extend(extra_schema)
     html = [
-        L.head(title, description, url, depth, schema, ads=ads),
+        L.head(title, description, url, depth, schema, image, ads=ads),
         L.breaking_banner(stories(), depth),
         L.header(depth),
         L.nav(nav_key, depth),
@@ -1593,6 +1596,17 @@ def originals() -> list[dict]:
     return arts
 
 
+def links_block(links, paid=False, heading="More information") -> str:
+    """Outside links in a box. Links in paid content carry rel="sponsored"."""
+    good = [l for l in (links or []) if str(l.get("url", "")).startswith("https://") and l.get("label")]
+    if not good:
+        return ""
+    rel = "sponsored noopener" if paid else "noopener"
+    return ('<div class="note note--rule"><h3>%s</h3><ul>%s</ul></div>'
+            % (g.esc(heading), "".join('<li><a href="%s" rel="%s">%s</a></li>' % (g.esc(l["url"]), rel, g.esc(l["label"]))
+                                       for l in good)))
+
+
 def render_originals() -> list[dict]:
     arts = originals()
     for a in arts:
@@ -1715,14 +1729,21 @@ def render_originals() -> list[dict]:
                         % (g.esc(_src(a["image"])), g.esc(a.get("image_alt", "")),
                            g.esc(a.get("image_credit", ""))))
 
-        body = f"""<h1>{g.esc(a['title'])}</h1>
+        # "sponsored": true = a client paid. The label sits above the headline and
+        # the disclosure under it; the page carries no third-party ads and stays
+        # out of the Google News sitemap and the feed.
+        spon_top = '<p class="kicker"><strong>Sponsored</strong></p>' if a.get("sponsored") else ""
+        spon_note = ('<p class="dateline">%s</p>' % g.esc(a.get("disclosure", "Sponsored content."))) if a.get("sponsored") else ""
+        body = f"""{spon_top}<h1>{g.esc(a['title'])}</h1>
 <p class="lede">{g.esc(a.get('standfirst',''))}</p>
 <p class="dateline">{g.esc(' · '.join(dateline_bits))} · By {g.esc(byline)}</p>
+{spon_note}
 {img_html}
 {facts_html}
 {body_html}
-{svc_html}
+{links_block(a.get('listen'), a.get('sponsored'), 'Listen now')}
 {vid_html}
+{svc_html}
 {credits_html}
 {corr_html}
 """
@@ -1730,7 +1751,7 @@ def render_originals() -> list[dict]:
                    a.get("standfirst") or a["title"], body, 1,
                    [("Front Page", SITE + "/"), ("News", SITE + "/news.html"),
                     (a["title"], "%s/story/%s.html" % (SITE, a["slug"]))],
-                   [article_schema(a)])
+                   [article_schema(a)], ads=not a.get("sponsored"), image=a.get("image"))
     return arts
 
 
@@ -1814,8 +1835,10 @@ def render_press() -> list[dict]:
                 if str(l.get("url", "")).startswith("https://") and l.get("label")]
         if good:
             links = ('<div class="note"><h3>More information</h3><ul>%s</ul></div>'
-                     % "".join('<li><a href="%s" rel="noopener">%s</a></li>' % (g.esc(l["url"]), g.esc(l["label"]))
+                     % "".join('<li><a href="%s" rel="%s">%s</a></li>' % (g.esc(l["url"]), "sponsored noopener" if r.get("paid") else "noopener", g.esc(l["label"]))
                                for l in good))
+        if r.get("paid"):
+            links += '<p class="dateline">%s</p>' % g.esc(r.get("disclosure", "Paid press release."))
         body = (
             '<p class="kicker">Press release</p>'
             '<h1>%s</h1><p class="lede">%s</p>'
@@ -1828,7 +1851,7 @@ def render_press() -> list[dict]:
         prose_page("press/%s.html" % r["slug"], "about", r["title"],
                    r.get("subhead") or r["title"], body, 1,
                    [("Front Page", SITE + "/"), ("Press Room", SITE + "/pressroom.html"),
-                    (r["title"], SITE + "/press/%s.html" % r["slug"])], ads=False)
+                    (r["title"], SITE + "/press/%s.html" % r["slug"])], ads=False, image=r.get("image"))
 
     items = "".join(
         '<li><p class="dateline">%s</p><h3><a href="press/%s.html">%s</a></h3><p>%s</p></li>'
@@ -1850,6 +1873,10 @@ def render_sitemaps(arts: list[dict]) -> None:
         urls.append("  <url><loc>%s</loc><lastmod>%s</lastmod>"
                     "<changefreq>%s</changefreq><priority>%s</priority></url>"
                     % (g.esc(loc), today, freq, pri))
+    # Client landing pages: hand-made pages at the site root, one per paid launch.
+    for path in (g.read_json("data/client-pages.json", {"pages": []}) or {}).get("pages", []):
+        urls.append("  <url><loc>%s/%s</loc><lastmod>%s</lastmod>"
+                    "<changefreq>weekly</changefreq><priority>0.7</priority></url>" % (SITE, g.esc(path), today))
     for r in press_releases():
         urls.append("  <url><loc>%s/press/%s.html</loc><lastmod>%s</lastmod>"
                     "<changefreq>monthly</changefreq><priority>0.6</priority></url>"
@@ -1869,7 +1896,7 @@ def render_sitemaps(arts: list[dict]) -> None:
     # else's reporting as our own is how a publisher gets removed from Google
     # News entirely.
     cutoff = g.now_utc() - timedelta(hours=48)
-    recent = [a for a in arts if (g.parse_dt(a["published"]) or g.now_utc()) >= cutoff]
+    recent = [a for a in arts if not a.get("sponsored") and (g.parse_dt(a["published"]) or g.now_utc()) >= cutoff]
     news_urls = []
     for a in recent:
         news_urls.append(
@@ -1909,7 +1936,7 @@ def render_sitemaps(arts: list[dict]) -> None:
 def render_feed(arts: list[dict]) -> None:
     """An RSS feed of our OWN reporting only, for the same reason."""
     items = []
-    for a in arts[:40]:
+    for a in [x for x in arts if not x.get("sponsored")][:40]:
         pub = g.parse_dt(a["published"]) or g.now_utc()
         items.append(
             "    <item><title>%s</title>"
