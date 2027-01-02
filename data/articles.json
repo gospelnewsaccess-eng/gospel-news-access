@@ -1,8 +1,44 @@
 {
-  "generated_at": "2027-01-02T01:24:53Z",
+  "generated_at": "2027-01-02T03:43:35Z",
   "story_count": 600,
-  "with_photo": 455,
+  "with_photo": 454,
   "items": [
+    {
+      "id": "cddf51d9be25d39e",
+      "title": "#KirkFranklin talks about his energy for 2027! 🗣️ (📸: @gettyimages) ✍🏾: #TSRStaffLG",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsb09ReVRyUXhIaVg0dGs4NzJydXRFXzJQbkhQZnVMc3lnZkh1aGs2UWpVd05XMm51WW95N1haQmFSX0F4bGx0S0YxMklncEZwcnc?oc=5",
+      "summary": "#KirkFranklin talks about his energy for 2027! 🗣️ (📸: @gettyimages) ✍🏾: #TSRStaffLG Instagram",
+      "outlet": "Instagram",
+      "outlet_url": "https://www.instagram.com",
+      "source_feed": "Google News: Kirk Franklin",
+      "tier": 1,
+      "category": "artist",
+      "published": "2027-01-02T02:38:49Z",
+      "first_seen": "2027-01-02T03:43:35Z",
+      "image": null,
+      "breaking": true,
+      "breaking_expires_at": "2027-01-02T15:43:35Z",
+      "image_tried": "2027-01-02T03:43:35Z"
+    },
+    {
+      "id": "79430d24e930d306",
+      "title": "A ‘race against time’ to save the Bible’s paper trail",
+      "link": "https://www.christianpost.com/news/a-race-against-time-to-save-the-bibles-paper-trail.html",
+      "summary": "In 2015, Bible scholar Dan Wallace came across a colophon at the end of a New Testament manuscript that was no doubt painstakingly recorded by the scribe who added, “The hand that wrote this is rotting in the grave, but the words that are written will last…",
+      "outlet": "The Christian Post",
+      "outlet_url": "",
+      "source_feed": "The Christian Post",
+      "tier": 2,
+      "category": "faith",
+      "published": "2027-01-02T01:00:12Z",
+      "first_seen": "2027-01-02T03:43:35Z",
+      "image": {
+        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/33/273314_w_550_363_601_316.jpg?v=20270101200121",
+        "via": "media:content"
+      },
+      "breaking": false,
+      "breaking_expires_at": null
+    },
     {
       "id": "34e9dfa511a68880",
       "title": "CeCe Winans Reveals What She Wants to Happen After She’s Gone",
@@ -11071,44 +11107,6 @@
       "first_seen": "2026-12-27T06:14:56Z",
       "image": {
         "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273250_w_550_367_533_340.jpg?v=20261226234159",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "6a8565705e9c3852",
-      "title": "How AI surveillance could quietly erode Christian witness",
-      "link": "https://www.christianpost.com/voices/how-ai-surveillance-could-quietly-erode-christian-witness.html",
-      "summary": "Surveillance can shape how people act, but it can't produce holiness. As digital technology watches us more closely, Christians face a quiet temptation to settle for what the world finds agreeable.",
-      "outlet": "The Christian Post",
-      "outlet_url": "",
-      "source_feed": "The Christian Post",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-27T05:03:21Z",
-      "first_seen": "2026-12-27T06:14:56Z",
-      "image": {
-        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273248_w_550_367_559_324.jpg?v=20261226234249",
-        "via": "media:content"
-      },
-      "breaking": false,
-      "breaking_expires_at": null
-    },
-    {
-      "id": "07c7db6204aca4f2",
-      "title": "Travel: Christmas in Muslim Turkey, the heartland of ancient Christianity",
-      "link": "https://www.christianpost.com/news/christmas-in-turkey-the-heartland-of-ancient-christianity.html",
-      "summary": "Why would a Christian travel to a Muslim country to celebrate Christmas?",
-      "outlet": "The Christian Post",
-      "outlet_url": "",
-      "source_feed": "The Christian Post",
-      "tier": 2,
-      "category": "faith",
-      "published": "2026-12-27T05:01:18Z",
-      "first_seen": "2026-12-27T06:14:56Z",
-      "image": {
-        "url": "https://cdn.christianpost.com/files/cache/thumbnail/27/32/273257_w_550_367.jpg?v=20261226234123",
         "via": "media:content"
       },
       "breaking": false,
